@@ -1,10 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/hdfc-bank-regains-13-trillion-market-cap-stock-hits-8-month-high-126112000503_1.html",
-    "https://www.business-standard.com/markets/news/brent-seen-at-75-85-in-2027-as-oil-surplus-builds-mirae-asset-sharekhan-126112000518_1.html",
-    "https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-amid-stronger-dollar-hawkish-fed-signals-126112000502_1.html",
-    "https://www.business-standard.com/markets/interviews/allocation-rebalancing-key-to-wealth-creation-over-3-5-yrs-than-single-investment-call-sandeep-jethwani-dezerv-126112000461_1.html",
-    "https://www.business-standard.com/markets/news/nifty-bank-hits-new-high-hdfc-bank-icici-bank-rally-up-to-21-in-november-126112000367_1.html",
     "https://www.business-standard.com/markets/news/paytm-snaps-2-day-losing-run-on-singapore-investment-plan-nomura-retains-buy-126112000373_1.html",
     "https://www.business-standard.com/markets/news/rupee-rises-past-93-usd-hits-7-month-high-on-fpi-inflows-softer-oil-126112000354_1.html",
     "https://www.business-standard.com/markets/news/nse-shares-jump-3-to-fresh-high-jm-financial-sees-msci-entry-in-march-126112000339_1.html",
@@ -499,15 +494,19 @@
     "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html",
     "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html",
     "https://www.business-standard.com/markets/cryptocurrency/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-126112800208_1.html",
-    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html"
+    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-pnb-cipla-aditya-birla-real-estate-shares-by-ganesh-dongre-of-anand-rathi-targets-stoploss-11795927770126.html",
+    "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-nov-check-expected-returns-stop-loss-target-price-11795923196432.html",
+    "https://www.livemint.com/market/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels-11795911987196.html",
+    "https://www.business-standard.com/markets/news/mrugesh-trading-shares-surge-285-in-6-months-market-cap-nears-9-670-cr-126112701256_1.html",
+    "https://www.business-standard.com/markets/news/options-traders-turn-cautious-as-indian-stocks-lead-global-gains-in-nov-126112900108_1.html",
+    "https://www.business-standard.com/markets/ipo/assam-chhattisgarh-haryana-gujarat-weigh-listing-their-power-utilities-126112900600_1.html"
   ],
   "last_fii_dii_post_date": "2026-11-27",
   "news_posted": {
     "date": "2026-11-29",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Gold rates today 10 Nov Tuesday: Can price rise to  \u20b91.48 lakh per 10 gm? What experts say about rally as crude cools",
     "Asian stocks ride tech rally higher as oil falls",
     "Retail investors shed stocks, but crowd into Reliance, HDFC Bank",
     "NSE new BKC Mumbai building design: First look! See pics, video of new landmark architecture of National Stock Exchange",
@@ -586,7 +585,8 @@
     "Sebi looking into Tata Steel-APL Apollo deal, says minority interests key",
     "Top stocks to watch on Monday, Nov 30: Suzlon, Zee, Tata Group stocks, KEC, Bosch, APL Apollo, among 10 shares in focus",
     "Suzlon Energy shares: Down 36% in 6 months! Will it rebound after winning wind repowering project from Tata Group?",
-    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss"
+    "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+    "Assam, Chhattisgarh, Haryana, Gujarat weigh listing their power utilities"
   ],
   "reels_posted": {
     "date": "2026-11-27",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1795935391.0314903,
+    "fetched_at": 1795968533.8584483,
     "symbols": [
       "angelone",
       "ashokley",
