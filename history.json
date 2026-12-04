@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-share-price-live-updates-03-dec-2026/liveblog/136401225.cms",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html"
   ],
-  "last_fii_dii_post_date": "2026-12-03",
+  "last_fii_dii_post_date": "2026-12-04",
   "news_posted": {
     "date": "2026-12-04",
     "count": 1
@@ -589,7 +589,7 @@
     "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December"
   ],
   "reels_posted": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-04",
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 1,
+  "fii_cta_index": 2,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26"
 }
