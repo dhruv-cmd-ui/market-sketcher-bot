@@ -140,6 +140,7 @@ NEWS_WINDOW_START_HOUR = int(os.getenv("NEWS_WINDOW_START_HOUR", "6"))
 NEWS_WINDOW_END_HOUR = int(os.getenv("NEWS_WINDOW_END_HOUR", "23"))
 # Items posted per 30-minute check. Telegram has no daily cap; Reels are limited
 # by MAX_REELS_PER_DAY instead.
-MAX_NEWS_PER_RUN = int(os.getenv("MAX_NEWS_PER_RUN", "1"))
+NEWS_MIN_GAP_MINUTES = int(os.getenv("NEWS_MIN_GAP_MINUTES", "60"))
+MAX_NEWS_PER_RUN =int(os.getenv("MAX_NEWS_PER_RUN", "1"))
 # Items older than this are skipped (e.g. the overnight backlog at 6 AM).
 NEWS_MAX_AGE_HOURS = float(os.getenv("NEWS_MAX_AGE_HOURS", "12"))

@@ -258,6 +258,12 @@ def run() -> None:
 
     today = now.date().isoformat()
 
+    # Min gap between news posts: lets the frequent FII/DII dispatch runs also drive
+    # news (GitHub drops most scheduled runs) without flooding the channel.
+    last_ts = history_store.get_value("last_news_post_ts") or 0
+    if time.time() - last_ts < config.NEWS_MIN_GAP_MINUTES * 60:
+        return
+
     logger.info("News Catcher: checking feeds...")
     candidates = _collect_candidates()
     if not candidates:
@@ -272,5 +278,6 @@ def run() -> None:
         try:
             if _process_entry(entry):
                 history_store.increment_daily_count("news_posted", today)
+                history_store.set_value("last_news_post_ts", time.time())
         except Exception:
             logger.exception("News Catcher: failed to process entry %s", getattr(entry, "link", "?"))

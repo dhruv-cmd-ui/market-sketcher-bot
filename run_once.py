@@ -68,6 +68,13 @@ def main() -> int:
     else:
         from tasks import fii_dii_monitor
         fii_dii_monitor.run()
+        # The 5-min FII/DII dispatches are the only reliably-firing trigger (GitHub drops
+        # most cron runs), so they also run the news check; NEWS_MIN_GAP_MINUTES throttles it.
+        from tasks import news_catcher
+        try:
+            news_catcher.run()
+        except Exception:
+            logging.getLogger(__name__).exception("News check inside fii run failed.")
     return 0
 
 
