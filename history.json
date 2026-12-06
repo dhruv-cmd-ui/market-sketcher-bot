@@ -1,30 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/us-yields-little-changed-as-ai-rally-fades-11795550412000.html",
-    "https://www.livemint.com/market/stock-market-news/hewlett-packard-enterprise-shares-crash-16-set-for-biggest-1-day-fall-in-18-months-what-went-wrong-11795542211868.html",
-    "https://www.livemint.com/market/stock-market-news/nvidia-shares-tumble-9-after-biggest-rally-in-over-two-decades-as-ai-related-concerns-return-11795537721863.html",
-    "https://www.livemint.com/market/stock-market-news/beware-fraudsters-impersonating-as-sebi-registered-intermediaries-how-can-investors-avoid-traps-experts-explain-11795535116795.html",
-    "https://www.livemint.com/market/stock-market-news/anthropic-shares-crash-below-ipo-price-of-83-after-record-nasdaq-debut-down-31-from-peak-what-is-spooking-investors-11795533362689.html",
-    "https://www.livemint.com/market/stock-market-news/who-is-lori-huang-how-jensen-huang-s-wife-holds-the-keys-to-nvidia-founder-s-109-billion-fortune-through-family-trusts-11795533775799.html",
-    "https://www.livemint.com/market/stock-market-news/south-indian-bank-shares-in-focus-as-rbi-approves-sbi-mutual-fund-to-acquire-up-to-9-99-stake-stock-up-612-in-5-years-11795526894476.html",
-    "https://www.business-standard.com/markets/ipo/iifcl-ipo-govt-to-part-sale-stake-company-to-issue-fresh-shares-126112400446_1.html",
-    "https://www.business-standard.com/markets/news/us-markets-slide-asian-markets-rebound-as-nvidia-rally-fizzles-out-126112401181_1.html",
-    "https://www.business-standard.com/markets/news/investors-become-richer-by-34-61-trillion-as-sensex-surges-in-november-126112400402_1.html",
-    "https://www.business-standard.com/markets/commodities/oil-prices-extend-losses-hover-near-three-month-lows-on-supply-concerns-126112400254_1.html",
-    "https://www.business-standard.com/markets/news/take-shares-rally-24-in-three-weeks-as-company-returns-to-profitability-126112300872_1.html",
-    "https://www.business-standard.com/markets/news/nvidia-shares-soar-31-as-jensen-huang-s-return-sparks-wall-street-rally-126112400047_1.html",
-    "https://www.business-standard.com/markets/news/asian-shares-rally-as-huang-returns-to-nvidia-sparking-wall-street-rebound-126112400069_1.html",
-    "https://www.livemint.com/market/stock-market-news/tata-steel-share-price-what-should-investors-do-after-apl-apollo-tubes-rs-5-825-crore-deal-buy-sell-or-hold-11795585659415.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-vanita-krishnakant-gandhi_105859.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
-    "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
-    "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/caution-to-investors-regarding-impersonation-of-sebi-registered-intermediaries-on-closed-user-groups-of-social-media-platforms_105944.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-under-certificate-no-5163-of-2022-_105925.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9326-of-2026-dated-november-20-2026-issued-to-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-services-_105921.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-5163-of-2022-dated-july-15-2022-issued-to-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-_105919.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-3834-of-2021-dated-june-16-2021-issued-to-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-_105917.html",
     "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-intelligent-money-managers-private-limited_105879.html",
     "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/sebi-hosts-iosco-s-asia-pacific-regional-committee-regulatory-roundtable-on-market-infrastructure-institutions_105848.html",
@@ -499,15 +474,39 @@
     "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
     "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
     "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
-    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+    "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
+    "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+    "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+    "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html",
+    "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
+    "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html",
+    "https://www.livemint.com/market/commodities/kerala-gold-rate-today-sovereign-price-jumps-rs-3-560-to-rs-96800-11796464067226.html",
+    "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html",
+    "https://www.livemint.com/market/stock-market-news/adani-power-irfc-castrol-india-mehul-kothari-of-anand-rathi-recommends-three-stocks-to-buy-under-rs-200-target-sl-11796457138211.html",
+    "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html",
+    "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html",
+    "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+    "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
+    "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
+    "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html"
   ],
   "last_fii_dii_post_date": "2026-12-04",
   "news_posted": {
-    "date": "2026-12-05",
-    "count": 2
+    "date": "2026-12-06",
+    "count": 1
   },
   "recent_titles": [
-    "Individual ownership in NSE-listed firms hits record 19.5% in Q2FY27",
     "Nasdaq futures dip as Nvidia woes persist; Anthropic IPO in focus: Stock Market Live Updates",
     "FPIs return to Dalal Street amid AI sell-off and oil slump; Can proposed tax cuts sustain inflows?",
     "OMC stocks: Brent slips below $90 to hit over 2-month low amid Iran peace hopes; Will HPCL, BPCL and IOC benefit?",
@@ -586,13 +585,14 @@
     "Exemption Order in the matter of Kirloskar Industries Limited",
     "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
     "Natural gas remains range-bound despite seasonal demand surge",
-    "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial"
+    "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
+    "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list"
   ],
   "reels_posted": {
     "date": "2026-12-04",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-05",
+  "meta_token_checked_on": "2026-12-06",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-11-09",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796488271.1726859,
+    "fetched_at": 1796540441.3432088,
     "symbols": [
       "canbk",
       "coffeeday",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796488321.047448
+  "last_news_post_ts": 1796540506.0059183
 }
