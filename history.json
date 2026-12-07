@@ -1,22 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7165-of-2026-filed-by-advocate-shashi-narayan-gupta_105823.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7164-of-2026-filed-by-dilip-srivastava_105822.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7163-of-2026-filed-by-ravi_105821.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7162-of-2026-filed-by-n-padmavathi_105819.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7161-of-2026-filed-by-ravi_105817.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7155-of-2026-filed-by-heera-lal-khatri_105816.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/cancellation-of-recovery-certificate-no-4948-of-2022-issued-against-l-muneashwari-abwpl2445f-l-naga-rama-krishna-adrpl5494m-and-m-s-kepler-information-systems-private-limited-aaeck5818r-in-the-_105873.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-8735-of-2025-dated-may-16-2025-issued-to-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-_105905.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15888-of-2026-dated-november-17-2026-against-sadhana-paresh-kariya-pan-ajhpk6018n-in-the-matter-of-anugrah-stock-and-bro-_105895.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15887-of-2026-dated-november-17-2026-against-sadhana-paresh-kariya-pan-ajhpk6018n-in-the-matter-of-anugrah-stock-and-broking-private-limited-und-_105893.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-under-recovery-certificate-no-8735-of-2025_105842.html",
-    "https://www.sebi.gov.in/legal/circulars/nov-2026/review-of-margin-framework-for-commodity-derivatives-segment_105799.html",
-    "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7156-of-2026-filed-by-b-venkataramani_105798.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-advice-against-mr-biplab-talukdar-pan-aeqpt3738n-mr-nirmalendu-bhowmik-pan-asfpb6456j-mr-pintu-roy-pan-akspr6350a-mr-santanu-chakraborty-pan-aegpc4802c-and-mr-v-_105907.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-16-11-2026-issued-under-rc-no-1060-of-2016-drawn-against-jigar-praful-ghoghari-in-the-matter-of-goldstone-technologies-limited-_105903.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-16-2026-issued-under-rc-no-9308-of-2026-drawn-against-niranjan-d-agarwal-in-the-matter-of-kalahridhaan-trendz-limited_105901.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/avenue-supermarts-among-3-stocks-showing-rsi-trending-up/slideshow/136177712.cms",
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-extends-losses-as-hot-us-inflation-cements-fed-hike-bets/articleshow/136176262.cms",
     "https://economictimes.indiatimes.com/markets/commodities/copper-slumps-to-lowest-in-11-months-as-investors-flee/articleshow/136172100.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/carlyle-pares-7-4-stake-in-piramal-pharma-for-over-rs-2211-crore/articleshow/136165837.cms",
@@ -499,15 +482,31 @@
     "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
     "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html",
     "https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html",
-    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html"
+    "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7172-of-2026-filed-by-chander-mohan-mehra_106086.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7173-of-2026-filed-by-amit-jain_106085.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7175-of-2026-filed-by-narendran-k_106083.html",
+    "https://www.sebi.gov.in/https://www.sebi.gov.in/documents/Appeal No. 7171 of 2026 filed by Varun Chikhale -415 -Late.pdf",
+    "https://economictimes.indiatimes.com/markets/stocks/news/bharti-airtel-eternal-among-8-largecap-stocks-axis-securities-sees-rising-up-to-23/slideshow/136496576.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/2026-in-crypto-what-changed-what-held-up-and-the-road-ahead-for-india/articleshow/136495657.cms",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-tumbles-below-42000-on-ai-driven-encryption-fears/articleshow/136493011.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
+    "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
+    "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
+    "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
+    "https://www.livemint.com/market/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week-11796553323065.html",
+    "https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms"
   ],
   "last_fii_dii_post_date": "2026-12-04",
   "news_posted": {
-    "date": "2026-12-06",
-    "count": 2
+    "date": "2026-12-07",
+    "count": 1
   },
   "recent_titles": [
-    "FPIs return to Dalal Street amid AI sell-off and oil slump; Can proposed tax cuts sustain inflows?",
     "OMC stocks: Brent slips below $90 to hit over 2-month low amid Iran peace hopes; Will HPCL, BPCL and IOC benefit?",
     "Nifty PSU Bank Index Performance: Bank of India, UCO Bank among 7 stocks rebound 15\u201356% from 1-yr lows - here\u2019s why",
     "The turn of the tide: Foreign investors return, signalling longer India bet",
@@ -586,13 +585,14 @@
     "Natural gas remains range-bound despite seasonal demand surge",
     "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
     "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
-    "Emerging-Market Investors Are Getting Less Afraid of the Dollar"
+    "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+    "India bonds seen rising as Treasury yields dip on weak US data"
   ],
   "reels_posted": {
     "date": "2026-12-04",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-06",
+  "meta_token_checked_on": "2026-12-07",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-11-09",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796573826.2148588,
+    "fetched_at": 1796629073.9327583,
     "symbols": [
-      "canbk",
-      "coffeeday",
-      "epackpeb",
-      "groww",
+      "ashokley",
+      "deltacorp",
+      "dharan",
+      "elitecon",
+      "gatech",
+      "goldbees",
       "idea",
-      "idfcfirstb",
-      "mol",
+      "itbees",
       "olaelec",
       "pcjeweller",
-      "pnb",
-      "renuka",
-      "shiprocket",
+      "sagility",
+      "saksoft",
       "silverbees",
       "suzlon",
-      "swiggy",
       "syncomf",
       "tatagold",
       "tatsilv",
-      "unionbank",
+      "vasconeq",
+      "vedpower",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796573882.7376227
+  "last_news_post_ts": 1796629123.3267765
 }
