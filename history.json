@@ -1,20 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-mulls-early-payout-of-up-to-80-of-sale-proceeds-to-fpos-in-commodity-derivatives-market/articleshow/136162861.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/rbi-may-opt-for-25-bps-rate-hike-as-oil-eases-inflation-risks-persist-baroda-bnp-paribas-mf-cio/articleshow/136162711.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/us-treasury-gains-lift-india-bonds-ahead-of-rbi-meet/articleshow/136161527.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-policymakers-at-odds-over-causes-of-high-inflation/articleshow/136160394.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/shapoor-mistry-lobbied-modi-twice-for-tata-sons-ipo-as-battle-over-listing-intensifies/articleshow/136160206.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/phonepe-resumes-ipo-process-targets-listing-in-feb-mar-at-usd-12-15-bn-valuation/articleshow/136160163.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-scales-8-month-high-after-holiday-as-foreign-flows-to-indian-equities-persist/articleshow/136158513.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-stock-price-today-live-25-nov-2026/liveblog/136151488.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-25-nov-2026/liveblog/136151420.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-are-investors-betting-on-abercrombies-growth-story/slideshow/136151161.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-inch-higher-as-oil-steadies-ahead-of-rbi-verdict/articleshow/136149265.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/hpe-shares-crash-17-stock-suffers-its-worst-ever-single-day-fall-heres-why/slideshow/136148964.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tcs-share-price-today-live-updates-25-nov-2026/liveblog/136148285.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-share-price-today-live-updates-25-nov-2026/liveblog/136148282.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-stock-price-today-live-25-nov-2026/liveblog/136148275.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-share-price-live-25-nov-2026/liveblog/136148274.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-stock-price-livestock-price-today-live-updates-25-nov-2026/liveblog/136148273.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-share-price-today-live-25-nov-2026/liveblog/136148268.cms",
@@ -499,15 +484,29 @@
     "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf",
     "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
     "https://www.livemint.com/market/stock-market-news/cybersecurity-stock-saksoft-jumps-13-extends-rally-for-third-straight-session-heres-why-check-returns-target-price-11796631173567.html",
-    "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html"
+    "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-72-in-6-months-stock-jumps-5-gold-prices-rebound-q2-profit-surge-in-focus-buy-or-sell-11796632846015.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-trading-activities-of-jatesh-jain-suspected-to-be-front-running-the-trades-of-big-client_106114.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-as-investors-assess-ai-bubble-fears-fed-outlook/articleshow/136511773.cms",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-7-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796603620913.html",
+    "https://www.livemint.com/market/mark-to-market/cement-price-hikes-demand-in-india-11796538623074.html",
+    "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-7-december-from-marketsmith-india-11796445724304.html",
+    "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html",
+    "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-7-december-11796447559446.html",
+    "https://www.livemint.com/market/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes-11796603041057.html",
+    "https://www.livemint.com/market/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount-11796602741130.html",
+    "https://www.livemint.com/market/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse-11796602678472.html",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-spicejet-adani-ports-ioc-brainbees-iex-vodafone-idea-and-10-others-in-focus-on-7-dec-11796608354042.html"
   ],
   "last_fii_dii_post_date": "2026-12-07",
   "news_posted": {
     "date": "2026-12-07",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "The turn of the tide: Foreign investors return, signalling longer India bet",
     "Gold holds near one-week low as hot US inflation boosts Fed hike bets",
     "India\u2019s rich pivot to real estate after stock returns falter",
     "Oil rises from two-month low as Hormuz shipping attacks offset Iran truce hopes",
@@ -586,7 +585,8 @@
     "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
     "India bonds seen rising as Treasury yields dip on weak US data",
     "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
-    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?"
+    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
+    "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec"
   ],
   "reels_posted": {
     "date": "2026-12-07",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796645175.2211156,
+    "fetched_at": 1796649137.0030518,
     "symbols": [
       "deltacorp",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796645215.7377956
+  "last_news_post_ts": 1796649152.919695
 }
