@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/why-is-sandisk-stock-falling-despite-surging-profits/slideshow/136179318.cms",
     "https://economictimes.indiatimes.com/markets/bonds/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million/articleshow/136178950.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-stock-price-live-updates-26-nov-2026/liveblog/136178775.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ent-stock-price-live-updates-26-nov-2026/liveblog/136178770.cms",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
-    "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html"
+    "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
   ],
   "last_fii_dii_post_date": "2026-12-07",
   "news_posted": {
     "date": "2026-12-08",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Ashoka Buildcon shares jump 15% on \u20b9866 crore NHAI expressway contract",
     "India bonds slip as Treasury rout offsets oil slide",
     "Railway stocks RVNL, RailTel gain up to 7%; experts see valuation comfort",
     "Railway stocks on fast track! RVNL, IRFC jump up to 10% amid Sensex, Nifty rise | What's behind momentum? Key levels",
@@ -586,7 +585,8 @@
     "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?",
     "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
-    "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?"
+    "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
+    "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
   ],
   "reels_posted": {
     "date": "2026-12-07",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796726436.8675447,
+    "fetched_at": 1796730680.713627,
     "symbols": [
       "adanipower",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796726987.6260161
+  "last_news_post_ts": 1796730761.123118
 }
