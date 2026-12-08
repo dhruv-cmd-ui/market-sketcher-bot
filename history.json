@@ -1,9 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/bonds/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million/articleshow/136178950.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-stock-price-live-updates-26-nov-2026/liveblog/136178775.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ent-stock-price-live-updates-26-nov-2026/liveblog/136178770.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-livestock-price-today-live-updates-26-nov-2026/liveblog/136178767.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-stock-price-livestock-price-today-live-updates-26-nov-2026/liveblog/136178766.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-enterprises-among-10-stocks-with-highest-fii-buying-in-q2-how-many-do-you-have/slideshow/136178864.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-share-price-today-live-updates-26-nov-2026/liveblog/136178760.cms",
@@ -499,15 +495,18 @@
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
     "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
+    "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html"
   ],
   "last_fii_dii_post_date": "2026-12-08",
   "news_posted": {
     "date": "2026-12-08",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "India bonds slip as Treasury rout offsets oil slide",
     "Railway stocks RVNL, RailTel gain up to 7%; experts see valuation comfort",
     "Railway stocks on fast track! RVNL, IRFC jump up to 10% amid Sensex, Nifty rise | What's behind momentum? Key levels",
     "Bajaj Finance to launch share sale worth up to Rs 11,700 cr this week: Report",
@@ -586,7 +585,8 @@
     "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
     "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
-    "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report"
+    "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+    "Tata Steel's  \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?"
   ],
   "reels_posted": {
     "date": "2026-12-08",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796730680.713627,
+    "fetched_at": 1796734597.3254235,
     "symbols": [
       "adanipower",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796730761.123118
+  "last_news_post_ts": 1796734645.8262799
 }
