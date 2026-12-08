@@ -1,21 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15894-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-brok-_105962.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15893-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-broking-private-limited-under-_105960.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15890-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-br-_105958.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15889-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-broking-private-limited-un-_105956.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15892-of-2026-dated-november-19-2026-against-anugrah-stock-and-broking-private-limited-pan-aaacw2920n-in-the-matter-of-a-_105954.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15891-of-2026-dated-november-19-2026-against-anugrah-stock-and-broking-private-limited-pan-aaacw2920n-in-the-matter-of-anugrah-stock-and-broking-_105952.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/bharat-coking-coal-among-5-stocks-showing-rsi-trending-up/slideshow/136208088.cms",
-    "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-jv-buys-10-acre-land-in-chennai-for-senior-living-project-eyes-rs-1100-cr-revenue/articleshow/136197134.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-tech-mahindra-angel-one-among-5-stock-recommendations-for-friday/slideshow/136196068.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tumble-as-brent-tops-95-per-barrel-rbi-flags-food-inflation-risks/articleshow/136193320.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-35-in-a-month/slideshow/136192775.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/spike-in-oil-prices-partly-reverses-rupee-rally-forward-premiums-surge/articleshow/136188127.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-26-nov-2026/liveblog/136181934.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-live-updates-26-nov-2026/liveblog/136181870.cms",
-    "https://economictimes.indiatimes.com/markets/forex/rupee-falls-20-paise-to-92-40-against-us-dollar-in-early-trade/articleshow/136179591.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tumble-as-brent-tops-95-per-barrel-rbi-flags-food-inflation-risks/articleshow/136179562.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/why-is-sandisk-stock-falling-despite-surging-profits/slideshow/136179318.cms",
     "https://economictimes.indiatimes.com/markets/bonds/adani-firms-plan-public-bond-sale-to-raise-at-least-220-million/articleshow/136178950.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-stock-price-live-updates-26-nov-2026/liveblog/136178775.cms",
@@ -499,15 +483,30 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-7-stocks-close-above-their-200-dma/slideshow/136514304.cms",
     "https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html",
-    "https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html"
+    "https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/dixon-technologies-among-6-stocks-showing-rsi-trending-up/slideshow/136547553.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+    "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/propstack-inks-pact-with-knight-frank-india-to-provide-data-on-office-warehousing-assets/articleshow/136529900.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
+    "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html"
   ],
   "last_fii_dii_post_date": "2026-12-07",
   "news_posted": {
-    "date": "2026-12-07",
-    "count": 7
+    "date": "2026-12-08",
+    "count": 1
   },
   "recent_titles": [
-    "Cochin Shipyard shares crash 8%: Defence PSU stock Q2 profit drops 50% but declares  \u20b93 dividend- Still a stock to buy?",
     "Ashoka Buildcon shares jump 15% on \u20b9866 crore NHAI expressway contract",
     "India bonds slip as Treasury rout offsets oil slide",
     "Railway stocks RVNL, RailTel gain up to 7%; experts see valuation comfort",
@@ -586,13 +585,14 @@
     "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
     "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?",
     "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
-    "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?"
+    "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
+    "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?"
   ],
   "reels_posted": {
     "date": "2026-12-07",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-07",
+  "meta_token_checked_on": "2026-12-08",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-11-09",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796660837.3825705,
+    "fetched_at": 1796726436.8675447,
     "symbols": [
-      "deltacorp",
-      "dharan",
+      "adanipower",
+      "canbk",
       "elitecon",
-      "gatech",
-      "goldbees",
+      "filatfash",
+      "hdfcbank",
+      "hscl",
       "idea",
-      "idfcfirstb",
-      "itbees",
+      "ifci",
+      "mahabank",
       "olaelec",
       "pcjeweller",
-      "sagility",
-      "saksoft",
+      "quickheal",
       "shukramed",
-      "silverbees",
       "suzlon",
       "syncomf",
       "tatagold",
+      "tatasteel",
       "tatsilv",
-      "vasconeq",
+      "vikramsolr",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796660864.5552044
+  "last_news_post_ts": 1796726987.6260161
 }
