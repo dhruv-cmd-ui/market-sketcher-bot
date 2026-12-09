@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/indigo-up-22-in-a-month-anand-rathi-sees-macro-tailwinds-aiding-recovery-126112600733_1.html",
     "https://www.business-standard.com/markets/news/nifty-realty-hits-52-week-high-up-3-led-by-brigade-enterprises-prestige-estates-126112600658_1.html",
     "https://www.business-standard.com/markets/news/lcc-projects-hits-10-upper-band-on-order-win-but-40-below-ipo-price-126112600648_1.html",
     "https://www.business-standard.com/markets/news/order-win-impact-multibagger-stock-welspun-corp-rises-5-up-178-ytd-126112600592_1.html",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms",
     "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-overcome-mounting-challenges-to-its-ai-growth-story/slideshow/136551433.cms",
-    "https://www.livemint.com/market/stock-market-news/swiggy-shares-crash-to-record-low-before-bouncing-10-whats-happening-instamarts-10-city-exit-sparks-jitters-buy-11796793929450.html"
+    "https://www.livemint.com/market/stock-market-news/swiggy-shares-crash-to-record-low-before-bouncing-10-whats-happening-instamarts-10-city-exit-sparks-jitters-buy-11796793929450.html",
+    "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html"
   ],
   "last_fii_dii_post_date": "2026-12-08",
   "news_posted": {
     "date": "2026-12-09",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "These 12 midcap stocks rally up to 30% in just one month",
     "PC Jeweller vs Kalyan Jewellers shares: Both delivered strong Q2 results but what to buy for better returns? Key levels",
     "Dollar firms as hot inflation, hawkish Fed talk lift rate-hike bets",
     "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026",
@@ -586,7 +585,8 @@
     "Tata Steel's  \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
     "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
     "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
-    "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?"
+    "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?",
+    "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?"
   ],
   "reels_posted": {
     "date": "2026-12-08",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796813608.102388,
+    "fetched_at": 1796817397.528812,
     "symbols": [
       "adanipower",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796813741.5421586
+  "last_news_post_ts": 1796817503.6120565
 }
