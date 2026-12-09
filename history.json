@@ -1,10 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/nifty-realty-hits-52-week-high-up-3-led-by-brigade-enterprises-prestige-estates-126112600658_1.html",
-    "https://www.business-standard.com/markets/news/lcc-projects-hits-10-upper-band-on-order-win-but-40-below-ipo-price-126112600648_1.html",
-    "https://www.business-standard.com/markets/news/order-win-impact-multibagger-stock-welspun-corp-rises-5-up-178-ytd-126112600592_1.html",
-    "https://www.business-standard.com/markets/news/greaves-cotton-hits-record-high-on-heavy-volume-stock-up-82-in-four-weeks-126112600531_1.html",
-    "https://www.business-standard.com/markets/news/sebi-tata-steel-apl-apollo-deal-minority-shareholders-tuhin-kanta-pandey-126112700466_1.html",
     "https://economictimes.indiatimes.com/markets/commodities/opec-set-to-keep-oil-production-targets-steady-report/articleshow/136232084.cms",
     "https://economictimes.indiatimes.com/markets/commodities/copper-sweeps-higher-as-china-offers-stock-market-support/articleshow/136232015.cms",
     "https://economictimes.indiatimes.com/markets/commodities/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136231951.cms",
@@ -499,15 +494,19 @@
     "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-rally-alongside-treasuries-as-oil-slips/articleshow/136550128.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-overcome-mounting-challenges-to-its-ai-growth-story/slideshow/136551433.cms",
     "https://www.livemint.com/market/stock-market-news/swiggy-shares-crash-to-record-low-before-bouncing-10-whats-happening-instamarts-10-city-exit-sparks-jitters-buy-11796793929450.html",
-    "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html"
+    "https://www.livemint.com/market/stock-market-news/eternal-shares-hit-52-week-high-becomes-22nd-largest-firm-by-m-cap-surpassing-itc-bajaj-auto-buy-sell-or-hold-11796812917259.html",
+    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-karnataka-information-technology-venture-capital-fund_106158.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-fall-ahead-of-fed-rate-decision-nvidia-woes-weigh-on-sentiment/articleshow/136576813.cms",
+    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf"
   ],
   "last_fii_dii_post_date": "2026-12-09",
   "news_posted": {
     "date": "2026-12-09",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "PC Jeweller vs Kalyan Jewellers shares: Both delivered strong Q2 results but what to buy for better returns? Key levels",
     "Dollar firms as hot inflation, hawkish Fed talk lift rate-hike bets",
     "Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026",
     "Yes Bank bondholders press for compliance with Supreme Court's AT-1 order",
@@ -586,7 +585,8 @@
     "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
     "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
     "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?",
-    "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?"
+    "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?",
+    "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission."
   ],
   "reels_posted": {
     "date": "2026-12-09",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796817397.528812,
+    "fetched_at": 1796821349.181936,
     "symbols": [
       "adanipower",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796817503.6120565
+  "last_news_post_ts": 1796821460.3969262
 }
