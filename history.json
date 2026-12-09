@@ -1,9 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/forex/rupee-rally-takes-a-hit-as-ai-trade-revival-dents-shares-currency-sees-weekly-dip/articleshow/136218142.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/can-spacexs-ai-ambitions-drive-further-upside-in-its-stock/slideshow/136213079.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ril-share-price-today-live-updates-27-nov-2026/liveblog/136212220.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-decline-ahead-of-fresh-debt-sale-as-elevated-oil-prices-fan-inflation-worries/articleshow/136211546.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-plunges-35-from-record-high-is-it-a-buying-opportunity/slideshow/136209377.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-today-live-27-nov-2026/liveblog/136209175.cms",
     "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tcs-share-price-live-updates-27-nov-2026/liveblog/136209164.cms",
@@ -499,15 +495,18 @@
     "https://economictimes.indiatimes.com/markets/us-stocks/news/bat-sees-profit-growth-at-lower-end-of-target-as-taxes-inflation-bite/articleshow/136578089.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/junk-bond-investors-call-it-a-year-after-suffering-bruising-losses/articleshow/136577788.cms",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise/articleshow/136577596.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-3-stocks-showing-white-marubozu-pattern/slideshow/136579635.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/crompton-greaves-among-4-stocks-closing-below-vwap/slideshow/136579529.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-multibaggers-of-2026-10-stocks-clock-gains-of-up-to-220/slideshow/136579456.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-ather-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
   ],
   "last_fii_dii_post_date": "2026-12-09",
   "news_posted": {
     "date": "2026-12-09",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Yes Bank bondholders press for compliance with Supreme Court's AT-1 order",
     "India bonds to stay hemmed in by oil, Treasury moves ahead of inflation data",
     "Thinking about buying the dip in HDFC Bank? Here are the pros and cons.",
     "Cupid shares jump 10% to record high on 133% Q2 PAT growth, higher guidance",
@@ -586,7 +585,8 @@
     "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?",
     "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
     "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
-    "Govt to sell SAIL stake worth up to $462 million via OFS: Report"
+    "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
+    "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns"
   ],
   "reels_posted": {
     "date": "2026-12-09",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796829096.6839488,
+    "fetched_at": 1796833296.729866,
     "symbols": [
       "adanipower",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-11-14",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796829599.456184
+  "last_news_post_ts": 1796833472.6207488
 }
