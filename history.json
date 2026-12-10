@@ -1,13 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/bosch-announces-record-date-for-stock-split-bonus-issue-key-details-126112700618_1.html",
-    "https://www.business-standard.com/markets/news/iifcl-uco-bank-eye-debut-dollar-debt-before-rbi-window-shuts-say-bankers-126112700586_1.html",
-    "https://www.business-standard.com/markets/news/zaggle-up-7-from-day-s-low-on-inking-deal-with-yokohama-wsfx-global-pay-126112700573_1.html",
-    "https://www.business-standard.com/markets/news/3rd-earnings-upgrade-in-2-decades-jefferies-lists-stocks-to-play-the-trend-126112700535_1.html",
-    "https://www.business-standard.com/markets/news/glenmark-pharma-hits-new-high-up-5th-straight-day-gains-35-from-oct-low-126112700518_1.html",
-    "https://www.business-standard.com/markets/news/brent-to-test-100-in-coming-days-says-mirae-asset-sharekhan-here-s-why-126112700506_1.html",
-    "https://www.business-standard.com/markets/news/jefferies-sees-telecom-tariff-hike-in-april-next-year-airtel-top-pick-126112700512_1.html",
-    "https://www.business-standard.com/markets/news/sebi-takes-minority-shareholders-rights-seriously-chairman-tuhin-pandey-126112700410_1.html",
     "https://www.business-standard.com/markets/news/mcx-market-cap-hits-1-trillion-stock-rallies-11-in-two-days-up-77-ytd-126112700430_1.html",
     "https://www.business-standard.com/markets/news/sensex-tanks-780-pts-intraday-after-2-day-rise-nifty-below-25-700-consolidation-here-to-stay-126112700425_1.html",
     "https://www.business-standard.com/markets/news/titan-tbz-jewellery-gold-financiers-stocks-rise-as-bullion-rebounds-2-126112700393_1.html",
@@ -499,15 +491,22 @@
     "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
     "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html",
     "https://www.business-standard.com/markets/news/nifty-remains-rangebound-nykaa-mofsl-among-3-stocks-ideas-by-ajit-mishra-126121000028_1.html",
-    "https://www.business-standard.com/markets/news/eternal-swiggy-shares-extend-rally-gain-up-to-8-in-weak-market-126121000549_1.html"
+    "https://www.business-standard.com/markets/news/eternal-swiggy-shares-extend-rally-gain-up-to-8-in-weak-market-126121000549_1.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms",
+    "https://www.business-standard.com/markets/news/lalbaba-engineering-ipo-check-price-band-review-and-key-other-details-126121000188_1.html",
+    "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-us-crude-inventories-rise-stronger-dollar-weighs-126121000098_1.html",
+    "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
+    "https://www.livemint.com/market/stock-market-news/quick-heal-technologies-share-price-skyrockets-55-in-just-1-week-whats-driving-the-rally-check-next-price-target-11796887488641.html"
   ],
   "last_fii_dii_post_date": "2026-12-10",
   "news_posted": {
     "date": "2026-12-10",
-    "count": 6
+    "count": 7
   },
   "recent_titles": [
-    "Rupee slips with traders clinging to equity cues, awaiting inflation data",
     "HDFC Bank, 18 other 'fallen angels' could be D-St's next winners: Elara",
     "Niveshak Shivir to be held on November 17, 2026 at New Delhi",
     "Up in 8 of last 10 sessions, HDFC Bank share price jumps 22% in this period - Why should you still buy the bank stock?",
@@ -586,7 +585,8 @@
     "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
     "List of Properties of Pancard Clubs Limited group",
     "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
-    "Eternal, Swiggy shares extend rally; gain up to 8% in weak market"
+    "Eternal, Swiggy shares extend rally; gain up to 8% in weak market",
+    "Quick Heal Technologies share price skyrockets 55% in just 1 week; what's driving the rally? Check next price target"
   ],
   "reels_posted": {
     "date": "2026-12-10",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796916128.351569,
+    "fetched_at": 1796919994.784949,
     "symbols": [
       "adanipower",
       "centralbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-10",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796916150.429562
+  "last_news_post_ts": 1796920156.0242817
 }
