@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-bse-sensex-nse-nifty-shares-indian-equities-technology-ai-11795785437907.html",
     "https://www.livemint.com/market/stock-market-news/sandisk-amd-and-broadcom-shares-rebound-as-investors-return-to-battered-ai-shares-what-changed-on-wall-street-11795793954207.html",
     "https://www.livemint.com/market/sebi-allows-fpis-to-trade-physically-settled-non-agri-commodity-derivatives-11795786275549.html",
     "https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-rebound-rs-8-345-in-two-sessions-set-to-snap-2-week-losing-streak-what-lifted-sentiment-11795791891588.html",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/deepinder-goyal-radhakishan-damani-among-huruns-top-10-self-made-entrepreneurs-who-else-made-it-to-the-list/slideshow/136595070.cms",
     "https://www.business-standard.com/world-news/trump-loses-over-100-million-in-a-day-as-family-fortune-hits-2026-low-126120900117_1.html",
     "https://www.business-standard.com/markets/news/blackstone-eyes-4-159-crore-mphasis-stake-sale-through-block-deal-126120901169_1.html",
-    "https://www.livemint.com/market/mark-to-market/swiggy-eternal-rally-is-quick-commerce-finally-turning-a-corner-11796885734005.html"
+    "https://www.livemint.com/market/mark-to-market/swiggy-eternal-rally-is-quick-commerce-finally-turning-a-corner-11796885734005.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms"
   ],
   "last_fii_dii_post_date": "2026-12-09",
   "news_posted": {
     "date": "2026-12-10",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Multibagger stock: Cupid shares jump 10% as profit soars 133% in Q2 results 2026; already up 262% in 2026 \u2014 What's next?",
     "Realty index surges 4%; Oberoi, Sobha, Lodha up 5%; DLF nears 52-week high",
     "What's Gold price future in India? Will it touch  \u20b91.50 lakh per 10 grams again by December 2026? Experts' view",
     "India's Next Billion-Dollar IPO? Coal India subsidiary Mahanadi Coalfields in line after Jio, NSE - key things to know",
@@ -586,7 +585,8 @@
     "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
     "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
     "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-    "Swiggy, Eternal rally: is quick commerce finally turning a corner?"
+    "Swiggy, Eternal rally: is quick commerce finally turning a corner?",
+    "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?"
   ],
   "reels_posted": {
     "date": "2026-12-10",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1796900527.604823,
+    "fetched_at": 1796904417.0778248,
     "symbols": [
       "adanipower",
       "centralbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-10",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796900566.3340611
+  "last_news_post_ts": 1796904443.4719505
 }
