@@ -501,7 +501,7 @@
     "https://www.livemint.com/market/stock-market-news/smallcap-stock-hpl-electric-power-share-price-soars-38-in-4-days-rallies-13-today-can-it-sustain-the-rally-11796968996361.html",
     "https://www.business-standard.com/markets/news/volume-shocker-hpl-electric-zooms-36-in-two-days-hits-4-month-high-126121100515_1.html"
   ],
-  "last_fii_dii_post_date": "2026-12-10",
+  "last_fii_dii_post_date": "2026-12-11",
   "news_posted": {
     "date": "2026-12-11",
     "count": 4
@@ -589,8 +589,8 @@
     "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high"
   ],
   "reels_posted": {
-    "date": "2026-12-10",
-    "count": 2
+    "date": "2026-12-11",
+    "count": 1
   },
   "meta_token_checked_on": "2026-12-11",
   "nse_holidays": {
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 0,
+  "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-10",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1796990822.4744415
