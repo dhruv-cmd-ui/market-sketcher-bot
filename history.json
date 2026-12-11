@@ -1,13 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
-    "https://www.livemint.com/market/commodities/gold-silver-rates-crash-silver-prices-dip-more-than-gold-what-should-investors-do-amid-rebound-from-15-month-low-11795941232517.html",
-    "https://www.livemint.com/market/stock-market-news/best-3-jewellery-stocks-to-buy-experts-pick-titan-blustone-kalyan-jewellers-as-gold-rate-jumps-ahead-of-us-fed-meet-11795938026727.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
-    "https://www.business-standard.com/markets/news/foreign-investors-return-to-far-bonds-invest-9-535-crore-in-november-126112900514_1.html",
-    "https://www.business-standard.com/markets/news/foreign-investors-crude-oil-rbi-policy-likely-to-drive-market-this-week-126112900317_1.html",
-    "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
     "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
     "https://www.livemint.com/market/stock-market-news/should-you-buy-tata-steel-apl-apollo-tubes-shares-stocks-jump-ahead-of-important-board-meeting-amid-sebi-review-news-11796013214382.html",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
@@ -499,15 +491,22 @@
     "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
     "https://www.business-standard.com/markets/commodities/oil-prices-fall-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-126121100092_1.html",
     "https://www.business-standard.com/markets/ipo/oyo-parent-prism-allots-1-507-cr-shares-to-anchor-investors-ahead-of-ipo-126121100017_1.html",
-    "https://www.livemint.com/market/stock-market-news/quick-heal-share-price-surges-66-in-8-sessions-up-4-today-whats-driving-the-sudden-rally-in-ai-cybersecurity-stock-11796962373823.html"
+    "https://www.livemint.com/market/stock-market-news/quick-heal-share-price-surges-66-in-8-sessions-up-4-today-whats-driving-the-sudden-rally-in-ai-cybersecurity-stock-11796962373823.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/graphite-india-among-4-stocks-closing-below-vwap/slideshow/136642038.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-credit-markets-brace-for-record-debt-supply-in-2027/articleshow/136641651.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
+    "https://www.livemint.com/market/what-happens-to-the-us-dollar-if-the-ai-bubble-bursts-3-reasons-deutsche-bank-is-worried-11796961321933.html",
+    "https://www.livemint.com/market/stock-market-news/gold-silver-rates-today-india-11-december-test-for-mcx-prices-as-soft-inflation-fails-to-ease-us-fed-rate-hike-buzz-11796956795916.html",
+    "https://www.business-standard.com/markets/news/carborundum-universal-surges-13-what-s-driving-murugappa-group-stock-126121100181_1.html",
+    "https://www.business-standard.com/markets/ipo/advent-backed-svatantra-microfin-sets-104-110-price-band-for-2-115-cr-ipo-126121100108_1.html",
+    "https://www.business-standard.com/markets/news/indian-investors-feel-the-heat-of-wall-street-s-ai-reversal-amid-selloff-126121101115_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-11",
   "news_posted": {
     "date": "2026-12-11",
-    "count": 7
+    "count": 8
   },
   "recent_titles": [
-    "Last chance to buy today ahead of record date! BN Agrochem announces split, stock delivers 28% return in 2 weeks",
     "Stocks to watch: ZEEL, Ola Electric, Vi, IHCL, Manappuram Finance, RPower",
     "Vodafone Idea shares decline 3.5% on wider-than-expected loss in Q2",
     "Hitachi Energy shares rally 12% on 86% rise in Q2 order inflows, PAT up 21%",
@@ -586,7 +585,8 @@
     "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
     "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
     "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
-    "Quick Heal share price surges 66% in 8 sessions, up 5% today: What's driving the sudden rally in AI cybersecurity stock?"
+    "Quick Heal share price surges 66% in 8 sessions, up 5% today: What's driving the sudden rally in AI cybersecurity stock?",
+    "Indian investors feel the heat of Wall Street's AI reversal amid selloff"
   ],
   "reels_posted": {
     "date": "2026-12-11",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797002522.6117098,
+    "fetched_at": 1797006382.1600013,
     "symbols": [
       "dharan",
       "goldadd",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-10",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797002566.7724478
+  "last_news_post_ts": 1797006430.2828348
 }
