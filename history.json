@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/mint-money-festival-rajeev-thakkar-s-naren-fiis-large-cap-stocks-11795859657012.html",
-    "https://www.livemint.com/market/stock-market-news/after-an-85-surge-in-6-months-hsbc-sees-another-28-upside-in-jewellery-stock-kalyan-jewellers-up-878-in-5-years-11795857586886.html",
-    "https://www.livemint.com/market/cryptocurrency/binances-bhutan-bet-and-richard-teng-on-the-6-3-bn-hack-11795861759307.html",
-    "https://www.livemint.com/market/china-spurs-biggest-stock-gain-since-2024-on-rare-midday-vow-11795861002507.html",
-    "https://www.livemint.com/market/commodities/copper-surges-most-in-seven-months-as-risk-appetite-returns-11795860874829.html",
-    "https://www.livemint.com/market/stock-market-news/mint-money-festival-investor-concerns-market-corrections-oil-prices-fund-managers-11795857586859.html",
-    "https://www.livemint.com/market/stock-market-news/top-defence-stock-to-buy-elara-capital-recommends-hal-share-with-31-upside-potential-check-target-rationale-11795856644724.html",
     "https://www.livemint.com/market/commodities/mint-money-festival-gold-asset-classes-world-gold-council-sachin-jain-11795856997724.html",
     "https://www.livemint.com/market/stock-market-news/tbz-pc-jewellers-kalyan-titan-gold-price-down-30-from-peak-but-these-jewellery-stocks-soar-up-to-244-in-2026-ytd-11795852433989.html",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-on-monday-30-nov-choice-brokings-kkunal-v-recommends-three-shares-for-next-week-target-stop-loss-11795851548679.html",
@@ -499,15 +492,21 @@
     "https://www.business-standard.com/markets/news/history-of-global-airline-failures-why-failed-status-of-new-entrants-126121000269_1.html",
     "https://www.business-standard.com/markets/news/hfcl-share-price-hits-5-upper-circuit-on-board-nod-for-hfcl-connectivity-demerger-126121000270_1.html",
     "https://www.business-standard.com/markets/news/defence-index-surges-2-hal-bdl-paras-data-patterns-zen-rally-up-to-5-126121000212_1.html",
-    "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html"
+    "https://www.business-standard.com/markets/news/stocks-to-watch-sail-adani-green-dcb-bank-au-sfb-gland-pharma-ola-126121001502_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-among-4-nifty-500-stocks-showing-rsi-trending-up/slideshow/136641911.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february/articleshow/136642536.cms",
+    "https://www.business-standard.com/markets/news/gold-silver-extend-losses-as-fed-raises-rates-signals-further-hikes-126121001177_1.html",
+    "https://www.business-standard.com/markets/ipo/atomberg-raises-596-41-crore-from-38-anchor-investors-ahead-of-its-ipo-126121001539_1.html",
+    "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-10",
   "news_posted": {
     "date": "2026-12-11",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Niveshak Shivir to be held on November 17, 2026 at New Delhi",
     "Up in 8 of last 10 sessions, HDFC Bank share price jumps 22% in this period - Why should you still buy the bank stock?",
     "How to invest abroad through GIFT City: A step-by-step guide",
     "October retail inflation surge may weigh on housing demand, raise rate hike concerns: Knight Frank, PHDCCI",
@@ -586,7 +585,8 @@
     "Small-cap textile stock Trident shares jump 19% in 2 sessions, just 7% away from 52-week high: Will the rally continue?",
     "Eternal, Swiggy shares extend rally; gain up to 8% in weak market",
     "Quick Heal Technologies share price skyrockets 55% in just 1 week; what's driving the rally? Check next price target",
-    "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola"
+    "Stocks to watch: SAIL, Adani Green, DCB Bank, AU SFB, Gland Pharma, Ola",
+    "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days"
   ],
   "reels_posted": {
     "date": "2026-12-10",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-10",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1796962313.475526
+  "last_news_post_ts": 1796976044.860357
 }
