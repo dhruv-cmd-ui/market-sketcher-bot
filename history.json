@@ -1,26 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bpcl-stock-price-today-live-03-dec-2026/liveblog/136405686.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-03-dec-2026/liveblog/136405663.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/why-did-salesforce-shares-plunge-11-despite-q3-earnings-beat/slideshow/136403707.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/snowflake-stock-jumps-8-after-q3-revenue-beat-8-key-things-to-know/slideshow/136403240.cms",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/state-owned-mahavitaran-files-drhp-for-ipo-worth-up-to-rs-10000-crore/slideshow/136403174.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-share-price-live-03-dec-2026/liveblog/136401253.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-today-live-updates-03-dec-2026/liveblog/136401251.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-today-live-03-dec-2026/liveblog/136401241.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-03-dec-2026/liveblog/136401239.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-share-price-live-updates-03-dec-2026/liveblog/136401226.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-share-price-live-updates-03-dec-2026/liveblog/136401225.cms",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
-    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
@@ -499,15 +478,35 @@
     "https://www.business-standard.com/markets/news/nse-share-price-extends-rally-gains-2-up-52-from-october-low-126121000723_1.html",
     "https://www.business-standard.com/markets/news/travelstack-tech-shares-list-on-tepid-note-down-0-6-vs-ipo-price-126121100217_1.html",
     "https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html",
-    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html"
+    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/europes-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/articleshow/136671864.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/articleshow/136671799.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/agrum-foods-plans-to-raise-rs-180-200-cr-via-ipo/articleshow/136658677.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
+    "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-sumeet-bagadia-recommends-asian-paints-eicher-motors-bajaj-finance-shares-target-stoploss-11797045329045.html",
+    "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html",
+    "https://www.livemint.com/market/sec-to-overhaul-short-seller-securities-lending-reporting-11797030926459.html",
+    "https://www.livemint.com/market/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30000s-11797026274759.html",
+    "https://www.livemint.com/market/gold-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss-11797016326431.html",
+    "https://www.livemint.com/market/wheat-sinks-to-contract-lows-on-fund-selling-corn-and-soy-also-down-11797014101552.html",
+    "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html",
+    "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
+    "https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html",
+    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-next-week-breakout-above-26-000-or-consolidation-support-resistance-rsi-11797000278487.html",
+    "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
+    "https://www.business-standard.com/content/press-releases-ani/wazirx-on-crypto-sliding-after-fed-hike-despite-etf-inflows-126121101083_1.html",
+    "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
+    "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms"
   ],
   "last_fii_dii_post_date": "2026-12-11",
   "news_posted": {
     "date": "2026-12-12",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Vodafone Idea shares decline 3.5% on wider-than-expected loss in Q2",
     "Hitachi Energy shares rally 12% on 86% rise in Q2 order inflows, PAT up 21%",
     "Zee Entertainment buyback: What happened with ZEEL stock after  \u20b9600 cr announcement? Check record date, price",
     "Manappuram Finance shares dip 4% even as brokerages upbeat; here's why",
@@ -586,7 +585,8 @@
     "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
     "Quick Heal share price surges 66% in 8 sessions, up 5% today: What's driving the sudden rally in AI cybersecurity stock?",
     "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
-    "Best 3 stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares"
+    "Best 3 stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
+    "Retail investors give SAIL OFS a miss; issue subscribed 16.5%"
   ],
   "reels_posted": {
     "date": "2026-12-12",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797038560.3214064,
+    "fetched_at": 1797091234.4310262,
     "symbols": [
       "dharan",
       "goldadd",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797038640.0977304
+  "last_news_post_ts": 1797091301.8870645
 }
