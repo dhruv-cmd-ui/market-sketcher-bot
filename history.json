@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/shree-renuka-sugars-shares-jump-7-today-gain-10-this-week-whats-driving-the-rally-despite-long-term-losses-11796377797721.html",
     "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
     "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
     "https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html",
@@ -499,15 +498,15 @@
     "https://www.business-standard.com/markets/news/cpi-wpi-inflation-crude-oil-prices-fii-flows-to-guide-markets-this-week-126121300399_1.html",
     "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html",
     "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html",
-    "https://www.livemint.com/market/stock-market-news/swiggy-shares-dip-4-after-three-straight-sessions-of-gains-opportunity-to-buy-experts-views-target-price-stoploss-11797221464888.html"
+    "https://www.livemint.com/market/stock-market-news/swiggy-shares-dip-4-after-three-straight-sessions-of-gains-opportunity-to-buy-experts-views-target-price-stoploss-11797221464888.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms"
   ],
   "last_fii_dii_post_date": "2026-12-11",
   "news_posted": {
     "date": "2026-12-14",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Manappuram Finance shares dip 4% even as brokerages upbeat; here's why",
     "Stock under \u20b9100: Turtlemint hits 5% upper circuit as Q2 loss narrows 67%",
     "Auto ancillary shares: Sharda Motor, Fiem, Automotive Axles zoom up to 17%",
     "Indian rupee snaps rising streak on hawkish Fed, oil rise",
@@ -586,7 +585,8 @@
     "Best 3 stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
     "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
     "India's $814 billion stock market comeback faces fresh tests in 2027",
-    "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss"
+    "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss",
+    "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?"
   ],
   "reels_posted": {
     "date": "2026-12-12",
@@ -629,33 +629,33 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797142800.4633532,
+    "fetched_at": 1797250306.418562,
     "symbols": [
+      "canbk",
       "dharan",
-      "goldadd",
-      "goldbees",
-      "hikal",
-      "hpl",
+      "gmrairport",
+      "gujvictory",
       "idea",
-      "jppower",
+      "mahabank",
       "olaelec",
+      "paradeep",
       "pateleng",
       "pcjeweller",
-      "quickheal",
+      "roto",
       "sail",
-      "silverbees",
+      "subexltd",
       "suzlon",
       "swiggy",
+      "syncomf",
       "tatagold",
       "tatsilv",
-      "trident",
       "yesbank",
-      "zetwerk"
+      "zeel"
     ]
   },
   "news_evening_reel_date": "2026-10-25",
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797246397.8620262
+  "last_news_post_ts": 1797250359.6186597
 }
