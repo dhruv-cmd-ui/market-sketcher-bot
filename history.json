@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
-    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
     "https://www.livemint.com/market/stock-market-news/rs-0-42-to-rs-85-67-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-04-crore-in-5-years-11796462509460.html",
     "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
     "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
@@ -499,15 +492,21 @@
     "https://www.business-standard.com/markets/news/stock-market-outlook-nifty-remains-range-bound-as-tug-of-war-for-control-persists-angel-one-126121400091_1.html",
     "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html",
     "https://www.business-standard.com/markets/news/consistent-gainers-9-nifty-stocks-that-have-risen-every-year-since-2022-126121400006_1.html",
-    "https://www.business-standard.com/markets/news/sebi-explores-pre-ipo-trading-framework-to-safeguard-public-listings-126121400742_1.html"
+    "https://www.business-standard.com/markets/news/sebi-explores-pre-ipo-trading-framework-to-safeguard-public-listings-126121400742_1.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136714332.cms",
+    "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html",
+    "https://www.livemint.com/market/stock-market-news/msci-rebalancing-nse-sail-to-enter-msci-india-index-3-stocks-eye-upgrade-icici-life-waaree-may-exit-details-here-11797236775563.html"
   ],
   "last_fii_dii_post_date": "2026-12-14",
   "news_posted": {
     "date": "2026-12-14",
-    "count": 4
+    "count": 5
   },
   "recent_titles": [
-    "Indian rupee snaps rising streak on hawkish Fed, oil rise",
     "Nifty PSU Bank logs biggest weekly surge in 7 months; PNB, Bank of India, Bank of Baroda among top performers",
     "Paytm shares cross  \u20b91,955 IPO listing-day high after nearly five years; what's boosting investor confidence?",
     "Warships, aircraft or missiles? GRSE vs HAL vs BDL: Which defence PSU wins the post-Q2 results race? Technical outlook",
@@ -586,7 +585,8 @@
     "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss",
     "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
     "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
-    "Sebi explores pre-IPO trading framework to safeguard public listings"
+    "Sebi explores pre-IPO trading framework to safeguard public listings",
+    "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here"
   ],
   "reels_posted": {
     "date": "2026-12-14",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797258097.6011531,
+    "fetched_at": 1797262602.204753,
     "symbols": [
       "canbk",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797258921.7009978
+  "last_news_post_ts": 1797262637.7766263
 }
