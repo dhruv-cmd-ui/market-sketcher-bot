@@ -1,13 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/rs-0-42-to-rs-85-67-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-04-crore-in-5-years-11796462509460.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
-    "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
-    "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
-    "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
-    "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
-    "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
-    "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
     "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
@@ -499,15 +491,22 @@
     "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
     "https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html",
     "https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html",
-    "https://www.livemint.com/market/stock-market-news/msci-rebalancing-nse-sail-to-enter-msci-india-index-3-stocks-eye-upgrade-icici-life-waaree-may-exit-details-here-11797236775563.html"
+    "https://www.livemint.com/market/stock-market-news/msci-rebalancing-nse-sail-to-enter-msci-india-index-3-stocks-eye-upgrade-icici-life-waaree-may-exit-details-here-11797236775563.html",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/jsw-energy-among-5-stocks-closing-above-vwap/slideshow/136715203.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/apollo-tyres-among-4-stocks-showing-white-marubozu-pattern/slideshow/136715028.cms",
+    "https://www.business-standard.com/markets/news/gujarat-victory-forging-shares-make-muted-debut-list-at-ipo-price-on-nse-126121400201_1.html",
+    "https://www.business-standard.com/markets/news/textile-stocks-gokaldas-indo-count-arvind-zoom-up-to-8-on-india-canada-trade-deal-126121400189_1.html",
+    "https://www.business-standard.com/markets/news/sun-pharma-rises-3-on-organon-acquisition-nomura-sees-move-as-positive-126121400200_1.html",
+    "https://www.business-standard.com/companies/news/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-126121400092_1.html",
+    "https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-fall-for-third-day-down-rs-2-000-per-10-grams-is-rs-1-23-lakh-the-next-crucial-support-11797265282980.html"
   ],
   "last_fii_dii_post_date": "2026-12-14",
   "news_posted": {
     "date": "2026-12-14",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Nifty PSU Bank logs biggest weekly surge in 7 months; PNB, Bank of India, Bank of Baroda among top performers",
     "Paytm shares cross  \u20b91,955 IPO listing-day high after nearly five years; what's boosting investor confidence?",
     "Warships, aircraft or missiles? GRSE vs HAL vs BDL: Which defence PSU wins the post-Q2 results race? Technical outlook",
     "Indian markets extend gains for 3rd straight week despite Nvidia crisis",
@@ -586,7 +585,8 @@
     "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
     "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
     "Sebi explores pre-IPO trading framework to safeguard public listings",
-    "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here"
+    "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
+    "MCX gold prices in India fall for third day, down  \u20b92,000 per 10 grams. Is  \u20b91.23 lakh the next crucial support?"
   ],
   "reels_posted": {
     "date": "2026-12-14",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797262602.204753,
+    "fetched_at": 1797266492.6406994,
     "symbols": [
       "canbk",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797262637.7766263
+  "last_news_post_ts": 1797266601.7236784
 }
