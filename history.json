@@ -501,7 +501,7 @@
     "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html",
     "https://www.business-standard.com/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html"
   ],
-  "last_fii_dii_post_date": "2026-12-14",
+  "last_fii_dii_post_date": "2026-12-15",
   "news_posted": {
     "date": "2026-12-15",
     "count": 3
@@ -589,7 +589,7 @@
     "Stocks to watch: Textile stocks, Vodafone Idea, Petronet LNG, UltraTech"
   ],
   "reels_posted": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-15",
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 2,
+  "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1797336450.0789237
