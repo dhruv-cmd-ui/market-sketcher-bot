@@ -1,9 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/wall-streets-23-hour-trading-shift-opportunity-or-a-risky-bet/videoshow/136483222.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
-    "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
     "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
     "https://www.livemint.com/market/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week-11796553323065.html",
@@ -499,15 +495,18 @@
     "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
     "https://www.business-standard.com/markets/news/stocks-to-buy-nam-india-balu-forge-among-top-3-stock-ideas-by-anand-james-this-week-126121500115_1.html",
     "https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html",
-    "https://www.livemint.com/market/stock-market-news/sjvn-share-price-zooms-12-percent-on-heavy-volumes-clocks-biggest-single-day-rally-in-months-time-to-buy-or-book-profit-11797322512182.html"
+    "https://www.livemint.com/market/stock-market-news/sjvn-share-price-zooms-12-percent-on-heavy-volumes-clocks-biggest-single-day-rally-in-months-time-to-buy-or-book-profit-11797322512182.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136745171.cms",
+    "https://www.business-standard.com/markets/news/here-s-why-kotak-neo-has-buy-rating-on-tata-motors-cv-add-on-cams-126121500127_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-traders-weigh-supply-surplus-against-geopolitical-risks-126121500112_1.html",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html"
   ],
   "last_fii_dii_post_date": "2026-12-15",
   "news_posted": {
     "date": "2026-12-15",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Three fast-growing water infra stocks",
     "Ramayana effect? Prime Focus Q2 results: Revenue rises to  \u20b91,410.17 crore; PAT climbs to  \u20b991.04 crore from  \u20b95.8 crore",
     "Nvidia has worst week since Trump tariff selloff as Huang exits",
     "Around 600% jump in 5 years: Citi maintains 'buy' on Maharatna defence PSU HAL for up to 28% - Check target, rationale",
@@ -586,7 +585,8 @@
     "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
     "Stocks to watch: Textile stocks, Vodafone Idea, Petronet LNG, UltraTech",
     "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-    "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?"
+    "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?",
+    "Review of Periodic Reporting format for Credit Rating Agencies"
   ],
   "reels_posted": {
     "date": "2026-12-15",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797340321.9277356,
+    "fetched_at": 1797348117.8865325,
     "symbols": [
       "cupid",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797344478.8168418
+  "last_news_post_ts": 1797348266.8460119
 }
