@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html",
     "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
     "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html",
     "https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html",
@@ -499,15 +498,15 @@
     "https://www.business-standard.com/markets/news/sebi-looks-to-ease-friction-in-mf-distribution-widen-scope-of-products-126121401206_1.html",
     "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html",
     "https://www.livemint.com/market/stock-market-news/swiggy-share-price-jumps-22-in-5-sessions-will-this-rally-continue-expert-view-target-price-stoploss-11797319859373.html",
-    "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html"
+    "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-14",
   "news_posted": {
     "date": "2026-12-15",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Indian markets extend gains for 3rd straight week despite Nvidia crisis",
     "Govt notifies commodity contracts as financial products at GIFT IFSC",
     "YES Bank files SC review plea over AT-1 bonds: What does it mean for investors after stock's 15% rebound?",
     "Three fast-growing water infra stocks",
@@ -586,7 +585,8 @@
     "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
     "MCX gold prices in India fall for third day, down  \u20b92,000 per 10 grams. Is  \u20b91.23 lakh the next crucial support?",
     "Swiggy share price jumps 22% in 5 sessions; will this rally continue? Expert view, target price, stop-loss",
-    "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook"
+    "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
+    "Stocks to watch: Textile stocks, Vodafone Idea, Petronet LNG, UltraTech"
   ],
   "reels_posted": {
     "date": "2026-12-14",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797332529.6133697,
+    "fetched_at": 1797336412.1900706,
     "symbols": [
       "cupid",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797332674.7778175
+  "last_news_post_ts": 1797336450.0789237
 }
