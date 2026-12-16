@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
     "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lg-electronics-tips-share-price-08-december-2026/liveblog/136545521.cms",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
     "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
-    "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html"
+    "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
+    "https://www.business-standard.com/markets/news/jai-balaji-inds-jumps-21-on-10k-cr-mou-with-maha-govt-for-steel-plant-126121600688_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-15",
   "news_posted": {
     "date": "2026-12-16",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Bitcoin's billion-dollar wipeouts becoming an increasingly familiar sight",
     "Up 325% in 4 years! Multibagger brewery stock with 1:10 stock split history declares Q2 Results 2026; revenue up 103%",
     "Bitcoin tumbles to four-month low as leveraged bets face mass liquidations",
     "Gold, silver prices ahead of wedding season: Down over 4% this week - Investors guide before US Fed Dec meeting",
@@ -586,7 +585,8 @@
     "Review of Periodic Reporting format for Credit Rating Agencies",
     "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 \u2014 what its 3 scenarios mean for investors",
     "Nifty's next bull run? ICICI Direct flags key signals for 2027",
-    "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?"
+    "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
+    "Jai Balaji Inds jumps 21% on \u20b910K-cr MoU with Maha govt for steel plant"
   ],
   "reels_posted": {
     "date": "2026-12-15",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797418942.333425,
+    "fetched_at": 1797423109.9499228,
     "symbols": [
       "bls",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797419293.1636324
+  "last_news_post_ts": 1797423161.6226187
 }
