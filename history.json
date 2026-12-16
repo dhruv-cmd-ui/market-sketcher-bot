@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/titan-kalyan-jewellers-pc-jeweller-to-thangamayil-jewellery-stocks-rise-ahead-of-us-fed-meeting-should-you-buy-11796721762702.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
     "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html",
@@ -499,15 +496,17 @@
     "https://www.business-standard.com/markets/ipo/anjali-labtech-to-launch-1-100-cr-ipo-on-dec-18-valuation-at-9-000-cr-126121500231_1.html",
     "https://www.business-standard.com/markets/news/india-us-trade-deal-could-fuel-further-gains-for-rupee-says-analyst-126121500282_1.html",
     "https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+    "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
+    "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html"
   ],
   "last_fii_dii_post_date": "2026-12-15",
   "news_posted": {
     "date": "2026-12-16",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Around 600% jump in 5 years: Citi maintains 'buy' on Maharatna defence PSU HAL for up to 28% - Check target, rationale",
     "Bitcoin's billion-dollar wipeouts becoming an increasingly familiar sight",
     "Up 325% in 4 years! Multibagger brewery stock with 1:10 stock split history declares Q2 Results 2026; revenue up 103%",
     "Bitcoin tumbles to four-month low as leveraged bets face mass liquidations",
@@ -586,7 +585,8 @@
     "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?",
     "Review of Periodic Reporting format for Credit Rating Agencies",
     "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 \u2014 what its 3 scenarios mean for investors",
-    "Nifty's next bull run? ICICI Direct flags key signals for 2027"
+    "Nifty's next bull run? ICICI Direct flags key signals for 2027",
+    "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?"
   ],
   "reels_posted": {
     "date": "2026-12-15",
@@ -629,26 +629,26 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797397034.4883566,
+    "fetched_at": 1797418942.333425,
     "symbols": [
-      "canbk",
+      "bls",
       "dharan",
       "idea",
+      "ina",
       "incrdfin",
       "jaibalaji",
       "jppower",
       "mahabank",
+      "motherson",
       "olaelec",
-      "paradeep",
       "pcjeweller",
-      "pnb",
-      "quickheal",
       "ricoauto",
+      "sadhnaniq",
+      "silverbees",
       "suzlon",
       "swiggy",
-      "syncomf",
       "tatagold",
-      "tatasteel",
+      "tatsilv",
       "ujjivansfb",
       "yesbank"
     ]
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797397284.7542417
+  "last_news_post_ts": 1797419293.1636324
 }
