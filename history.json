@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms/articleshow/136545694.cms",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-investors-await-fed-decision/articleshow/136545638.cms",
-    "https://www.livemint.com/market/stock-market-news/this-beaten-down-stock-under-rs-50-bags-orders-from-hdfc-bank-kanakia-should-investors-take-note-11796733723288.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-close-above-their-200-dma/slideshow/136546643.cms",
-    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/amid-fears-of-new-age-tech-bitcoin-recovers-from-3-year-low/articleshow/136546192.cms",
-    "https://www.livemint.com/market/stock-market-news/adani-power-shares-up-26-in-2026-bernstein-remains-bullish-with-outperform-rating-heres-what-it-said-11796735705904.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/nomura-goldman-sachs-jpmorgan-set-nifty-targets-for-2027-how-much-upside-do-they-see/slideshow/136549030.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/tesla-spacex-merger-talks-collapse-168-billion-wiped-out-in-record-stock-rout-whats-next-for-elon-musk/slideshow/136548842.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-ixigo-and-8-other-stocks-saw-sharpest-decline-in-fii-holdings-in-q2-check-full-list/slideshow/136548303.cms",
@@ -499,15 +492,21 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
     "https://www.business-standard.com/markets/mutual-fund/growthcap-ventures-launches-1-000-crore-fund-for-deep-tech-ai-fintech-126121501272_1.html",
-    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html"
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+    "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-rangebound-hcl-tech-coromandel-among-breakout-stocks-hdfc-securities-126121600096_1.html",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+    "https://www.business-standard.com/companies/news/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-its-revival-126121600169_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-16",
   "news_posted": {
     "date": "2026-12-16",
-    "count": 4
+    "count": 5
   },
   "recent_titles": [
-    "Bitcoin tumbles to four-month low as leveraged bets face mass liquidations",
     "Gold, silver prices ahead of wedding season: Down over 4% this week - Investors guide before US Fed Dec meeting",
     "Airtel, Voda Idea rally up to 3%; here's why telecom stocks are in demand",
     "Yes Bank among 4 stocks showing RSI Trending Up",
@@ -586,7 +585,8 @@
     "Nifty's next bull run? ICICI Direct flags key signals for 2027",
     "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
     "Jai Balaji Inds jumps 21% on \u20b910K-cr MoU with Maha govt for steel plant",
-    "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments"
+    "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+    "Swiggy's $1 billion rally needs profit proof to sustain its revival"
   ],
   "reels_posted": {
     "date": "2026-12-16",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797426982.9878967,
+    "fetched_at": 1797430924.202404,
     "symbols": [
       "bls",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797427004.904196
+  "last_news_post_ts": 1797431144.0122108
 }
