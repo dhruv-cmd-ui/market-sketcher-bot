@@ -1,15 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms",
-    "https://www.business-standard.com/markets/news/lalbaba-engineering-ipo-check-price-band-review-and-key-other-details-126121000188_1.html",
-    "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html",
-    "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-us-crude-inventories-rise-stronger-dollar-weighs-126121000098_1.html",
-    "https://www.business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html",
-    "https://www.livemint.com/market/stock-market-news/quick-heal-technologies-share-price-skyrockets-55-in-just-1-week-whats-driving-the-rally-check-next-price-target-11796887488641.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
-    "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
@@ -499,15 +489,24 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-eyes-17-billion-debt-for-nvidia-chips/articleshow/136807497.cms",
     "https://www.business-standard.com/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-stock-surges-on-expanded-apple-deal-ahead-of-earnings/slideshow/136809862.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/rs-1-17-lakh-crore-wipeout-tcs-adani-green-among-top-10-biggest-wealth-eroders-in-5-years/slideshow/136809731.cms",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/how-crypto-markets-evolved-between-2025-and-2026/articleshow/136809231.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/laurus-labs-among-5-stocks-close-crossing-below-vwap/slideshow/136808911.cms",
+    "https://www.business-standard.com/markets/news/kwality-wall-s-share-price-jumps-4-5-as-icemaker-acquires-go-zero-at-600-cr-valuation-126121700248_1.html",
+    "https://www.business-standard.com/markets/news/honasa-consumer-soars-8-on-block-deal-buzz-hits-new-high-up-100-ytd-126121700219_1.html",
+    "https://www.business-standard.com/markets/news/lalbaba-engineering-shares-list-at-a-strong-26-premium-over-ipo-price-126121700210_1.html",
+    "https://www.business-standard.com/markets/news/fibe-shares-make-weak-market-debut-list-at-2-discount-to-ipo-price-126121700207_1.html",
+    "https://www.business-standard.com/markets/news/carlsberg-ipo-review-strong-brands-growth-plans-drive-subscribe-calls-126121700186_1.html",
+    "https://www.livemint.com/market/hyundai-motor-india-shares-can-upcoming-suv-and-ev-launches-restore-lost-market-share-heres-what-motilal-oswal-says-11797518625459.html"
   ],
   "last_fii_dii_post_date": "2026-12-17",
   "news_posted": {
     "date": "2026-12-17",
-    "count": 6
+    "count": 7
   },
   "recent_titles": [
-    "Best 3 stocks to buy under  \u20b9100: IDFC First Bank, Jayaswal Neco Industries, Sagility by Sumeet Bagadia | Targets, SL",
     "Gold, silver, copper, aluminium, platinum to zinc: Why are metal prices crashing to multi-month lows? Key reasons",
     "Tata Steel divests tubes biz: Will it unlock value? What analysts say",
     "Top defence stocks to buy: Apollo Micro Systems, BEL, Data Patterns, GRSE, Zen Technologies - check Choice's top picks",
@@ -586,7 +585,8 @@
     "Small-cap stock under  \u20b9100 Jai Balaji shares gain 31% in 2 days on  \u20b910,000 cr Maharashtra steel plant plan; Buy?",
     "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
     "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
-    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints"
+    "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
+    "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says"
   ],
   "reels_posted": {
     "date": "2026-12-17",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797522722.964703,
+    "fetched_at": 1797528452.3880205,
     "symbols": [
       "bls",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797522994.021914
+  "last_news_post_ts": 1797528566.0449455
 }
