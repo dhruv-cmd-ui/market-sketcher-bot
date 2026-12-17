@@ -1,10 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms",
-    "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/PCL%20web_p.pdf",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/us-dollar-jumps-against-yen-after-fed-delivers-hawkish-rate-hike/articleshow/136608890.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/kkrs-wood-sees-pig-in-a-python-problem-in-private-equity/articleshow/136608378.cms",
     "https://www.business-standard.com/markets/news/us-stocks-fall-as-us-federal-reserve-signals-two-more-rate-hikes-in-2027-126121000010_1.html",
     "https://www.livemint.com/market/stock-market-news/smallcap-textile-stock-trident-shares-jump-19-in-2-sessions-just-7-away-from-52-week-high-will-the-rally-continue-11796883199910.html",
@@ -499,7 +494,12 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15933-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-service-_106324.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
-    "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-crash-9-despite-buyback-at-21-premium-should-shareholders-hold-or-exit-key-levels-to-watch-11797485737953.html"
+    "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-crash-9-despite-buyback-at-21-premium-should-shareholders-hold-or-exit-key-levels-to-watch-11797485737953.html",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
+    "https://www.business-standard.com/markets/news/nifty-near-key-supports-breach-may-trigger-price-correction-ajit-mishra-126121700095_1.html",
+    "https://www.business-standard.com/markets/news/stocks-to-buy-today-lupin-bhel-pvr-inox-signal-fresh-breakout-on-charts-jatin-gedia-126121700092_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-17",
   "news_posted": {
