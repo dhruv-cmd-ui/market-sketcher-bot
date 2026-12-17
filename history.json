@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/deepinder-goyal-radhakishan-damani-among-huruns-top-10-self-made-entrepreneurs-who-else-made-it-to-the-list/slideshow/136595070.cms",
@@ -499,15 +498,15 @@
     "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
     "https://www.livemint.com/market/stock-market-news/record-high-mamaearth-shares-117-in-1-year-ghazal-alagh-led-honasa-consumer-up-8-rs-1-636-cr-block-deal-details-11797481619040.html",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
-    "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html"
+    "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html",
+    "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-100-jai-balaji-shares-gain-31-in-2-days-on-rs-10-000-cr-maharashtra-steel-plant-plan-buy-11797484005030.html"
   ],
   "last_fii_dii_post_date": "2026-12-16",
   "news_posted": {
     "date": "2026-12-17",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Small-cap stock under  \u20b910 Salasar Techno Engineering shares jump 12% today, soars 42% in 3 days- What's driving gains?",
     "SBI, PNB, 3 other PSBs zoom up to 27% in Nov; here's what tech analysts say",
     "Market winners: Max Healthcare, Deepak Fertilisers among 10 stocks that surged up to 14% in last week",
     "Bitcoin price crash: \u200bFalls to lowest level in two years - What\u2019s behind plunge of world\u2019s largest cryptocurrency",
@@ -586,7 +585,8 @@
     "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
     "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
     "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% -  \u20b91,636 cr block deal details",
-    "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?"
+    "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?",
+    "Small-cap stock under  \u20b9100 Jai Balaji shares gain 31% in 2 days on  \u20b910,000 cr Maharashtra steel plant plan; Buy?"
   ],
   "reels_posted": {
     "date": "2026-12-16",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797505342.130487,
+    "fetched_at": 1797509489.5045388,
     "symbols": [
       "bls",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797505629.5920763
+  "last_news_post_ts": 1797509602.9303193
 }
