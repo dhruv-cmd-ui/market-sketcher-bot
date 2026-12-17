@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision/articleshow/136608934.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/nse-social-stock-exchange-raises-rs-50-crore-for-19-projects/articleshow/136598110.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/allcargo-logistics-among-5-stocks-with-high-12-month-forward-upside-data-shows/slideshow/136595507.cms",
@@ -499,15 +497,16 @@
     "https://www.business-standard.com/markets/news/data-patterns-surges-7-in-weak-market-what-s-driving-the-defence-stock-126121600265_1.html",
     "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html",
     "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html",
-    "https://www.livemint.com/market/stock-market-news/record-high-mamaearth-shares-117-in-1-year-ghazal-alagh-led-honasa-consumer-up-8-rs-1-636-cr-block-deal-details-11797481619040.html"
+    "https://www.livemint.com/market/stock-market-news/record-high-mamaearth-shares-117-in-1-year-ghazal-alagh-led-honasa-consumer-up-8-rs-1-636-cr-block-deal-details-11797481619040.html",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
+    "https://www.business-standard.com/markets/news/patanjali-shares-tumble-9-to-52-week-low-despite-965-crore-buyback-plan-126121700341_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-16",
   "news_posted": {
     "date": "2026-12-17",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "PNB vs Canara Bank: Which PSU bank is a better stock to buy Nifty Bank at record high, and why? Experts' views, targets",
     "Small-cap stock under  \u20b910 Salasar Techno Engineering shares jump 12% today, soars 42% in 3 days- What's driving gains?",
     "SBI, PNB, 3 other PSBs zoom up to 27% in Nov; here's what tech analysts say",
     "Market winners: Max Healthcare, Deepak Fertilisers among 10 stocks that surged up to 14% in last week",
@@ -586,7 +585,8 @@
     "Swiggy's $1 billion rally needs profit proof to sustain its revival",
     "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
     "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
-    "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% -  \u20b91,636 cr block deal details"
+    "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% -  \u20b91,636 cr block deal details",
+    "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?"
   ],
   "reels_posted": {
     "date": "2026-12-16",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797485435.3952663,
+    "fetched_at": 1797505342.130487,
     "symbols": [
       "bls",
       "dharan",
+      "easemytrip",
       "fibe",
       "himatseide",
-      "honasa",
       "idea",
       "incrdfin",
       "inoxwind",
       "jaibalaji",
       "jppower",
-      "lalbaba",
-      "mahabank",
       "olaelec",
+      "orientelec",
       "patanjali",
       "pcjeweller",
+      "suzlon",
       "swiggy",
       "tatagold",
       "tatsilv",
-      "wakefit",
+      "vmm",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797485586.019163
+  "last_news_post_ts": 1797505629.5920763
 }
