@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html",
     "https://www.business-standard.com/markets/news/earnings-growth-fii-flows-can-see-nifty-50-hit-29-000-in-2027-macquarie-126121000527_1.html",
     "https://www.business-standard.com/markets/news/us-fed-turns-hawkish-for-2027-projections-restricts-upside-in-commodities-126121000480_1.html",
     "https://www.business-standard.com/markets/mutual-fund/spicejet-trading-suspension-indian-mutual-funds-exposure-sat-appeal-bse-126121000475_1.html",
@@ -499,15 +498,15 @@
     "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html",
     "https://www.business-standard.com/markets/news/nse-extends-rally-to-8th-straight-day-hits-new-high-up-45-from-ipo-price-126121700269_1.html",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms"
   ],
   "last_fii_dii_post_date": "2026-12-17",
   "news_posted": {
     "date": "2026-12-18",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Top defence stocks to buy: Apollo Micro Systems, BEL, Data Patterns, GRSE, Zen Technologies - check Choice's top picks",
     "Tata Steel share price: What should investors do after APL Apollo Tubes  \u20b95,825 crore deal; buy, sell or hold?",
     "Sebi looking into Tata Steel-APL Apollo deal, says minority interests key",
     "Top stocks to watch on Monday, Nov 30: Suzlon, Zee, Tata Group stocks, KEC, Bosch, APL Apollo, among 10 shares in focus",
@@ -586,7 +585,8 @@
     "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
     "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
     "Rupee rises 12 paise to 92.15 against US dollar in early trade",
-    "BSE overhauls transaction and MPS charges from January 2027. All you need to know"
+    "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
+    "Rupee slips to one-week low on dollar rally, debt outflows"
   ],
   "reels_posted": {
     "date": "2026-12-17",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797569732.2775729,
+    "fetched_at": 1797595574.987187,
     "symbols": [
       "atomberg",
-      "bls",
       "dharan",
+      "gmrairport",
       "groww",
       "idea",
-      "ifci",
-      "jppower",
-      "kwil",
+      "incrdfin",
       "nfl",
       "olaelec",
-      "paradeep",
       "pcjeweller",
       "prismoyo",
-      "rcf",
+      "shriramfin",
+      "sigachi",
       "suzlon",
       "swiggy",
-      "syncomf",
-      "tatsilv",
+      "tatagold",
+      "vaml",
+      "vedpower",
       "vmm",
+      "vogl",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797591858.809507
+  "last_news_post_ts": 1797595628.3949304
 }
