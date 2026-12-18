@@ -1,9 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/earnings-growth-fii-flows-can-see-nifty-50-hit-29-000-in-2027-macquarie-126121000527_1.html",
-    "https://www.business-standard.com/markets/news/us-fed-turns-hawkish-for-2027-projections-restricts-upside-in-commodities-126121000480_1.html",
-    "https://www.business-standard.com/markets/mutual-fund/spicejet-trading-suspension-indian-mutual-funds-exposure-sat-appeal-bse-126121000475_1.html",
-    "https://www.business-standard.com/markets/news/fibe-ipo-subscription-open-should-you-subscribe-or-avoid-review-risk-126121000420_1.html",
     "https://www.business-standard.com/markets/news/nifty-psu-bank-index-gains-1-central-bank-iob-union-bank-zoom-up-to-6-126121000391_1.html",
     "https://www.business-standard.com/markets/news/reits-or-mutual-funds-compare-income-taxes-costs-and-exit-options-126121000371_1.html",
     "https://www.business-standard.com/markets/mutual-fund/equity-mutual-fund-inflows-plunge-79-to-6-929-crore-in-november-126121000347_1.html",
@@ -499,15 +495,18 @@
     "https://www.business-standard.com/markets/news/nse-extends-rally-to-8th-straight-day-hits-new-high-up-45-from-ipo-price-126121700269_1.html",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms"
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
+    "https://www.business-standard.com/markets/news/stellar-listing-atomberg-technologies-shares-debut-at-31-premium-126121800174_1.html"
   ],
-  "last_fii_dii_post_date": "2026-12-17",
+  "last_fii_dii_post_date": "2026-12-18",
   "news_posted": {
     "date": "2026-12-18",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "Tata Steel share price: What should investors do after APL Apollo Tubes  \u20b95,825 crore deal; buy, sell or hold?",
     "Sebi looking into Tata Steel-APL Apollo deal, says minority interests key",
     "Top stocks to watch on Monday, Nov 30: Suzlon, Zee, Tata Group stocks, KEC, Bosch, APL Apollo, among 10 shares in focus",
     "Suzlon Energy shares: Down 36% in 6 months! Will it rebound after winning wind repowering project from Tata Group?",
@@ -586,10 +585,11 @@
     "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
     "Rupee rises 12 paise to 92.15 against US dollar in early trade",
     "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
-    "Rupee slips to one-week low on dollar rally, debt outflows"
+    "Rupee slips to one-week low on dollar rally, debt outflows",
+    "Stellar listing! Atomberg Technologies shares debut at 31% premium"
   ],
   "reels_posted": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-18",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797595574.987187,
+    "fetched_at": 1797599680.7531848,
     "symbols": [
       "atomberg",
       "dharan",
@@ -654,8 +654,8 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 2,
+  "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797595628.3949304
+  "last_news_post_ts": 1797599813.7238688
 }
