@@ -1,16 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/up-21-in-6-months-icici-securities-sees-47-more-gain-in-this-real-estate-stock-should-you-buy-target-price-11796976549323.html",
-    "https://www.livemint.com/market/stock-market-news/want-fixed-income-with-interest-rates-more-than-fixed-deposits-bonds-with-over-9-returns-calculator-payout-amount-11796978060695.html",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-28-000-or-30-000-in-2027-icicidirect-jpmorgan-nomura-goldman-sachs-what-top-brokerages-expect-11796976213246.html",
-    "https://www.livemint.com/market/stock-market-news/kwality-wall-share-price-jumps-6-on-go-zero-acquisition-buzz-stock-surges-20-in-6-months-what-lies-ahead-11796974877821.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html",
-    "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html",
-    "https://www.livemint.com/market/stock-market-news/highway-infrastructure-shares-in-top-lane-after-rs-108-crore-order-win-up-85-in-6-months-should-you-buy-11796970100963.html",
-    "https://www.livemint.com/market/stock-market-news/15-stock-split-bonanza-midcap-chemical-stock-announces-first-ever-split-should-you-buy-record-date-yet-to-be-declared-11796970223327.html",
-    "https://www.livemint.com/market/stock-market-news/tmc-transformers-d-tmc-transformers-vs-integris-medtech-vs-travelstack-tech-check-gains-discount-vs-share-price-band-11796964671196.html",
-    "https://www.livemint.com/market/mark-to-market/coforge-wants-ai-to-rewrite-its-growth-story-can-it-deliver-11796966171951.html",
-    "https://www.livemint.com/market/stock-market-news/indigo-shares-close-to-52-week-high-despite-spicejet-crisis-is-airbus-expansion-behind-this-rally-target-stoploss-11796968442457.html",
     "https://www.livemint.com/market/mark-to-market/can-star-health-s-underwriting-discipline-proprietary-distribution-back-its-rs-36-000-crore-fy30-premium-aspiration-11796965661150.html",
     "https://www.livemint.com/market/commodities/gold-silver-prices-today-11-dec-2026-mcx-gold-rate-down-to-rs-1-25-lakh-silver-falls-3-5-should-you-buy-the-dip-11796965318857.html",
     "https://www.livemint.com/market/stock-market-news/carborundum-universal-shares-soar-15-on-rs-1-200-cr-infineon-deal-high-volume-should-you-buy-murugappa-group-stock-11796966949346.html",
@@ -499,15 +488,25 @@
     "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html",
     "https://www.business-standard.com/markets/news/options-repricing-boost-bse-shares-zoom-6-mofsl-ups-target-price-nse-hits-new-high-126121800163_1.html",
     "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html"
+    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
+    "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
+    "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
+    "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+    "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
+    "https://www.livemint.com/market/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-11797619401327.html",
+    "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
+    "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html",
+    "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
+    "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
   ],
   "last_fii_dii_post_date": "2026-12-18",
   "news_posted": {
     "date": "2026-12-19",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Assam, Chhattisgarh, Haryana, Gujarat weigh listing their power utilities",
     "Should you buy Tata Steel, APL Apollo Tubes shares? Stocks jump ahead of important board meeting amid SEBI review news",
     "Exemption Order in the matter of Kirloskar Industries Limited",
     "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
@@ -586,7 +585,8 @@
     "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
     "Common Advertisement Code for Specified SEBI Regulated Entities",
     "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-    "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries"
+    "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+    "Nifty stuck in 25,000-26,100 range; consolidation may likely continue"
   ],
   "reels_posted": {
     "date": "2026-12-18",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797655665.0220683,
+    "fetched_at": 1797676540.3675714,
     "symbols": [
       "atomberg",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797655732.5271683
+  "last_news_post_ts": 1797676632.4320297
 }
