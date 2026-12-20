@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/content/press-releases-ani/wazirx-on-crypto-sliding-after-fed-hike-despite-etf-inflows-126121101083_1.html",
-    "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
-    "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/retail-investors-give-sail-ofs-a-miss-issue-subscribed-16-5/articleshow/136672203.cms",
     "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
@@ -499,15 +496,17 @@
     "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-nestle-india-tech-mahindra-lt-by-sumeet-bagadia-target-price-stop-loss-market-outlook-11797650147974.html",
     "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html",
     "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-this-week-dec-21-25-psu-gail-bambino-to-reward-investors-check-record-date-amount-payment-date-11797738311755.html"
+    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-this-week-dec-21-25-psu-gail-bambino-to-reward-investors-check-record-date-amount-payment-date-11797738311755.html",
+    "https://www.livemint.com/market/china-national-team-changes-stock-buying-strategy-citic-says-11797716105552.html",
+    "https://www.livemint.com/market/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-11797711918179.html",
+    "https://www.business-standard.com/markets/stock-market-news/oil-fii-trading-us-gdp-inflation-data-likely-to-drive-market-this-week-126122000320_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-18",
   "news_posted": {
     "date": "2026-12-20",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December",
     "Natural gas remains range-bound despite seasonal demand surge",
     "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
     "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
@@ -586,7 +585,8 @@
     "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
     "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
     "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-    "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date"
+    "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date",
+    "Oil, FII trading, US GDP, inflation data likely to drive market this week"
   ],
   "reels_posted": {
     "date": "2026-12-18",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797741436.7969375,
+    "fetched_at": 1797762176.5998762,
     "symbols": [
       "atomberg",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797741495.3864727
+  "last_news_post_ts": 1797762213.8070748
 }
