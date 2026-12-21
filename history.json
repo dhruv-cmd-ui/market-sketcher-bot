@@ -1,15 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/commodities/gold-silver-rates-today-12-december-2026-mcx-gold-falls-2-silver-tanks-5-this-week-where-are-prices-headed-11797051830263.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-bonus-issue-and-reverse-stock-split-record-dates-next-week-dec-14-18-shreeji-global-and-mittal-lifestyle-11797047874651.html",
-    "https://www.livemint.com/market/commodities/greed-and-fear-report-chris-wood-of-jefferies-prefers-gold-over-bitcoin-sees-yellow-metal-bottoming-out-soon-11797048868665.html",
-    "https://www.livemint.com/market/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle-11797048704874.html",
-    "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
-    "https://www.business-standard.com/markets/news/india-s-814-billion-stock-market-comeback-faces-fresh-tests-in-2027-126121300194_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/tvs-motor-company-among-3-stocks-showing-rsi-trending-up/slideshow/136714816.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
     "https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms",
     "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-g-sec-yield-may-ease-to-7-1-by-december-end-6-75-7-by-march-2027-sbi/articleshow/136695013.cms",
@@ -499,15 +489,24 @@
     "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-hit-fresh-52-week-low-as-rs-965-crore-buyback-put-on-hold-check-next-board-meeting-date-11797830091507.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-    "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
+    "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html"
   ],
   "last_fii_dii_post_date": "2026-12-21",
   "news_posted": {
     "date": "2026-12-21",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "India bonds seen rising as Treasury yields dip on weak US data",
     "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
     "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
     "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
@@ -586,7 +585,8 @@
     "India's largest power discom MSEDCL plans \u20b910,000 crore IPO in March",
     "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
     "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-    "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition"
+    "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
+    "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate"
   ],
   "reels_posted": {
     "date": "2026-12-21",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797854870.7115624
+  "last_news_post_ts": 1797858799.4565358
 }
