@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
     "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html"
   ],
-  "last_fii_dii_post_date": "2026-12-18",
+  "last_fii_dii_post_date": "2026-12-21",
   "news_posted": {
     "date": "2026-12-21",
     "count": 3
@@ -589,7 +589,7 @@
     "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition"
   ],
   "reels_posted": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-21",
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 0,
+  "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1797854870.7115624
