@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/gold-outlook-2027-can-the-yellow-metal-bounce-back-after-a-disappointing-2026-/slideshow/136725843.cms",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
-    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
-    "https://www.business-standard.com/markets/news/mcx-to-launch-natural-gas-lite-futures-on-dec-21-expand-energy-offerings-126121401060_1.html",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
@@ -499,15 +492,21 @@
     "https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html",
     "https://www.business-standard.com/companies/news/pernod-ricard-s-indian-subsidiary-confidentially-files-for-ipo-with-sebi-126122100043_1.html",
     "https://www.business-standard.com/markets/news/fds-offer-7-8-equities-promise-8-17-where-should-you-put-money-in-2027-126122000627_1.html",
-    "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html"
+    "https://www.business-standard.com/markets/news/nabard-raises-7-524-crore-at-8-49-sidbi-to-tap-bond-market-on-tuesday-126122101062_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-today-hal-alembic-pharma-dr-reddy-s-lenskart-lupin-126122100064_1.html",
+    "https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms"
   ],
   "last_fii_dii_post_date": "2026-12-21",
   "news_posted": {
     "date": "2026-12-21",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "PC Jeweller shares: Up 72% in 6 months! Stock jumps 5%: Gold prices rebound; Q2 profit surge in focus | Buy or sell?",
     "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
     "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?",
     "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
@@ -586,7 +585,8 @@
     "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
     "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
     "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-    "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday"
+    "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
+    "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes"
   ],
   "reels_posted": {
     "date": "2026-12-21",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797862588.5964131,
+    "fetched_at": 1797866512.875331,
     "symbols": [
       "adanient",
       "atomberg",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797862875.7035027
+  "last_news_post_ts": 1797866528.5160313
 }
