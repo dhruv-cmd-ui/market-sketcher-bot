@@ -1,11 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions/articleshow/136713597.cms",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-rebounds-from-one-week-low-fed-rate-outlook-in-spotlight/articleshow/136713545.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-banks-see-more-gains-ahead-for-emerging-market-bonds/articleshow/136713382.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms",
-    "https://www.business-standard.com/markets/news/stock-market-outlook-nifty-remains-range-bound-as-tug-of-war-for-control-persists-angel-one-126121400091_1.html",
-    "https://www.business-standard.com/markets/news/stock-market-live-december-14-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-oyo-ipo-today-126121400075_1.html",
     "https://www.business-standard.com/markets/news/consistent-gainers-9-nifty-stocks-that-have-risen-every-year-since-2022-126121400006_1.html",
     "https://www.business-standard.com/markets/news/sebi-explores-pre-ipo-trading-framework-to-safeguard-public-listings-126121400742_1.html",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
@@ -499,15 +493,20 @@
     "https://www.business-standard.com/markets/news/nifty-trend-remains-indecisive-angel-one-bullish-on-these-3-stocks-126122100059_1.html",
     "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
     "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms"
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
+    "https://www.business-standard.com/markets/news/drl-falls-4-as-usfda-issues-crl-for-abatacept-emkay-sees-minor-setback-126122100136_1.html",
+    "https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1a-s-iaf-induction-126122100132_1.html",
+    "https://www.livemint.com/market/stock-market-news/nazara-technologies-shares-jump-9-defying-stock-market-trend-whats-driving-the-rally-check-stock-returns-11797834903277.html"
   ],
   "last_fii_dii_post_date": "2026-12-21",
   "news_posted": {
     "date": "2026-12-21",
-    "count": 6
+    "count": 7
   },
   "recent_titles": [
-    "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
     "Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested?",
     "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
@@ -586,7 +585,8 @@
     "Belrise zooms 14% as Aercal's acquisition could boost aerospace ambition",
     "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
     "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
-    "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes"
+    "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes",
+    "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns"
   ],
   "reels_posted": {
     "date": "2026-12-21",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797866512.875331,
+    "fetched_at": 1797870406.192117,
     "symbols": [
       "adanient",
       "atomberg",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797866528.5160313
+  "last_news_post_ts": 1797870704.1316605
 }
