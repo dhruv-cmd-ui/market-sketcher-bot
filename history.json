@@ -1,19 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-ipo-buzz-how-eternal-swiggy-and-5-other-new-age-stocks-fared-since-listing/slideshow/136677261.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/slideshow/136676617.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/gold-bitcoin-nvidia-amp-more-what-jefferies-chris-wood-said-in-his-latest-greed-amp-fear-report/slideshow/136676067.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/omnitech-engineering-shadowfax-technologies-among-top-5-stocks-to-rally-up-to-187-after-weak-ipo-listings-in-2026/slideshow/136675905.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/6-themes-20-multibagger-stocks-with-gains-of-up-to-410-in-2026-do-you-own-any/slideshow/136674706.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week/articleshow/136671883.cms",
-    "https://www.livemint.com/market/commodities/golds-2026-roller-coaster-prices-fall-31-from-peak-how-often-has-gold-crashed-but-still-ended-year-with-gains-11797091092423.html",
-    "https://www.livemint.com/market/stock-market-news/motilal-oswal-sees-56-upside-on-this-technical-textile-stock-up-13-from-its-ipo-price-do-you-own-check-target-11797086403311.html",
-    "https://www.livemint.com/market/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out-11797086258646.html",
-    "https://www.livemint.com/market/stock-market-news/cmr-green-technologies-share-price-down-20-in-six-months-choice-sees-39-upside-potential-check-target-rationale-11797074204088.html",
-    "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html",
-    "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html",
-    "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html",
-    "https://www.livemint.com/market/stock-market-news/airtel-sbi-icici-bank-l-t-to-sun-pharma-10-stocks-that-turned-into-biggest-wealth-creators-over-five-years-11797067185531.html",
     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-sudarshan-chemical-itc-hotels-sbi-more-icici-direct-picks-9-shares-with-up-to-27-potential-gains-11797063159094.html",
     "https://www.livemint.com/market/stock-market-news/dividend-growth-streak-six-stocks-that-raised-dps-for-3-years-in-row-itc-wipro-nmdc-pfc-to-cybertech-11797060527611.html",
     "https://www.livemint.com/market/cryptocurrency/bitcoin-down-for-second-straight-day-at-47-511-key-things-to-watch-for-amid-ai-and-security-concerns-11797052486575.html",
@@ -499,15 +485,28 @@
     "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html",
     "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-central-bank-of-india-bajaj-housing-finance-gmr-airports-by-sumeet-bagadia-target-price-11797680380444.html",
     "https://www.livemint.com/market/japan-lays-groundwork-for-revival-of-its-tiny-options-market-11797726398620.html",
-    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+    "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
+    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html",
+    "https://www.livemint.com/market/stock-market-news/bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of-baroda-which-bank-paid-the-biggest-dividend-in-2026-11797768344469.html",
+    "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recommends-poly-medicure-aci-and-union-bank-shares-targets-11797774921706.html",
+    "https://www.livemint.com/market/stock-market-news/best-hotel-stock-to-buy-yes-securities-sees-42-upside-on-ventive-hospitality-stock-despite-29-fall-in-2026-11797771159989.html",
+    "https://www.livemint.com/market/stock-market-news/demerger-impact-emkay-recommends-buy-rating-on-stock-within-month-of-business-split-do-you-own-11797772042971.html",
+    "https://www.livemint.com/market/stock-market-news/stock-to-buy-this-week-physicswallah-shares-up-25-in-six-months-sbi-securities-sees-further-gains-should-you-buy-11797769982393.html",
+    "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-after-buyback-setback-why-rs-965-crore-share-repurchase-hit-roadblock-whats-next-11797767557758.html",
+    "https://www.livemint.com/market/stock-market-news/top-defense-stock-to-buy-120-up-in-2026-mofsl-sees-further-upside-in-this-aerospace-share-unimech-aerospace-11797764718087.html",
+    "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html",
+    "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-patanjali-foods-nse-kotak-mahindra-shares-in-focus-on-monday-dec-21-full-list-here-11797817022807.html"
   ],
   "last_fii_dii_post_date": "2026-12-18",
   "news_posted": {
-    "date": "2026-12-20",
-    "count": 3
+    "date": "2026-12-21",
+    "count": 1
   },
   "recent_titles": [
-    "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
     "Top dividend yield stocks to buy in December 2026: ONGC, Coal India among 10 shares paying highest dividend | Full list",
     "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
     "India bonds seen rising as Treasury yields dip on weak US data",
@@ -586,13 +585,14 @@
     "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
     "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date",
     "Oil, FII trading, US GDP, inflation data likely to drive market this week",
-    "India's largest power discom MSEDCL plans \u20b910,000 crore IPO in March"
+    "India's largest power discom MSEDCL plans \u20b910,000 crore IPO in March",
+    "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here"
   ],
   "reels_posted": {
     "date": "2026-12-18",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-20",
+  "meta_token_checked_on": "2026-12-21",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-12-10",
@@ -629,26 +629,26 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797781649.0049763,
+    "fetched_at": 1797829345.8181891,
     "symbols": [
+      "adanient",
       "atomberg",
+      "belrise",
       "dharan",
-      "gmrairport",
-      "groww",
+      "fcl",
+      "gtlinfra",
       "idea",
-      "incrdfin",
-      "nfl",
+      "jppower",
+      "mahabank",
+      "nazara",
+      "nhpc",
       "olaelec",
+      "patanjali",
       "pcjeweller",
       "prismoyo",
-      "shriramfin",
-      "sigachi",
       "suzlon",
       "swiggy",
-      "tatagold",
-      "vaml",
-      "vedpower",
-      "vmm",
+      "tatsilv",
       "vogl",
       "yesbank"
     ]
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797781823.5732946
+  "last_news_post_ts": 1797829693.3981035
 }
