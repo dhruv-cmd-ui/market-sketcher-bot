@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-edge-lower-on-ai-jitters-bonds-climb/articleshow/136743608.cms",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
@@ -499,15 +497,16 @@
     "https://www.business-standard.com/markets/news/sjvn-shares-jump-over-18-here-s-what-triggered-the-surge-in-psu-stock-126122200436_1.html",
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms"
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+    "https://www.livemint.com/market/stock-market-news/psu-stock-under-rs-100-jumps-13-sjvn-share-price-surges-on-heavy-volumes-navratna-stock-falls-23-in-2026-buy-11797917947408.html"
   ],
   "last_fii_dii_post_date": "2026-12-22",
   "news_posted": {
     "date": "2026-12-22",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
     "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
     "Tata Steel's  \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
     "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
@@ -586,7 +585,8 @@
     "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
     "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows",
     "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows",
-    "SJVN shares jump over 18%; here's what triggered the surge in PSU stock"
+    "SJVN shares jump over 18%; here's what triggered the surge in PSU stock",
+    "PSU stock under  \u20b9100 jumps 13%: SJVN share price surges on heavy volumes; Navratna stock falls 23% in 2026 | Buy?"
   ],
   "reels_posted": {
     "date": "2026-12-22",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797941628.2318037
+  "last_news_post_ts": 1797947101.111888
 }
