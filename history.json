@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html",
-    "https://www.livemint.com/market/stock-market-news/swiggy-share-price-jumps-22-in-5-sessions-will-this-rally-continue-expert-view-target-price-stoploss-11797319859373.html",
-    "https://www.livemint.com/market/stock-market-news/why-is-rico-auto-industries-share-price-rising-today-auto-ancillary-stock-zooms-12-check-technical-targets-outlook-11797326599937.html",
     "https://www.business-standard.com/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
@@ -499,7 +496,10 @@
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html",
     "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
     "https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html",
-    "https://www.business-standard.com/markets/news/sjvn-shares-jump-over-18-here-s-what-triggered-the-surge-in-psu-stock-126122200436_1.html"
+    "https://www.business-standard.com/markets/news/sjvn-shares-jump-over-18-here-s-what-triggered-the-surge-in-psu-stock-126122200436_1.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms"
   ],
   "last_fii_dii_post_date": "2026-12-22",
   "news_posted": {
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797941516.107224,
+    "fetched_at": 1797945412.5451837,
     "symbols": [
       "ashokley",
       "atomberg",
