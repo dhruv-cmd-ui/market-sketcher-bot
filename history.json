@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/articleshow/136745695.cms",
-    "https://www.business-standard.com/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html",
-    "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
-    "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
-    "https://www.business-standard.com/markets/news/motilal-oswal-sector-of-the-week-capital-markets-top-pick-nuvama-wealth-126121500185_1.html",
-    "https://www.business-standard.com/markets/news/asian-stocks-near-3-week-low-as-oracle-results-fail-to-ease-ai-concerns-126121500119_1.html",
     "https://www.livemint.com/market/commodities/gold-price-outlook-2027-kotak-neo-sees-yellow-metal-rising-to-4-450-what-its-3-scenarios-mean-for-investors-11797346194616.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
@@ -499,15 +492,21 @@
     "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html",
     "https://www.business-standard.com/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
     "https://www.business-standard.com/markets/news/can-indian-stock-market-see-a-santa-claus-rally-in-2026-analysts-weigh-in-126122101097_1.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html"
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/136937562.cms",
+    "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
+    "https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html",
+    "https://www.business-standard.com/markets/news/kotak-neo-raises-hal-target-price-buy-rating-on-alivus-life-here-s-why-126122200094_1.html",
+    "https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html"
   ],
   "last_fii_dii_post_date": "2026-12-22",
   "news_posted": {
     "date": "2026-12-22",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Tata Steel's  \u20b916,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
     "This beaten-down stock under  \u20b950 bags orders from HDFC Bank, Kanakia; should investors take note?",
     "Adani Power shares: Up 26% in 2026 | Bernstein remains bullish with \u2018outperform\u2019 rating | Here's what it said",
     "Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?",
@@ -586,7 +585,8 @@
     "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows",
     "SJVN shares jump over 18%; here's what triggered the surge in PSU stock",
     "PSU stock under  \u20b9100 jumps 13%: SJVN share price surges on heavy volumes; Navratna stock falls 23% in 2026 | Buy?",
-    "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026"
+    "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+    "Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns"
   ],
   "reels_posted": {
     "date": "2026-12-22",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797950801.8712604,
+    "fetched_at": 1797954484.2721925,
     "symbols": [
       "ashokley",
       "atomberg",
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797950849.5905807
+  "last_news_post_ts": 1797954503.856199
 }
