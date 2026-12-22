@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-15-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797295300686.html",
-    "https://www.business-standard.com/technology/artificial-intelligence/anthropic-ceo-dario-amodei-says-none-of-its-models-too-risky-to-release-126121400219_1.html",
-    "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html",
     "https://www.business-standard.com/markets/news/sebi-looks-to-ease-friction-in-mf-distribution-widen-scope-of-products-126121401206_1.html",
     "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html",
     "https://www.livemint.com/market/stock-market-news/swiggy-share-price-jumps-22-in-5-sessions-will-this-rally-continue-expert-view-target-price-stoploss-11797319859373.html",
@@ -499,15 +496,17 @@
     "https://www.business-standard.com/markets/news/category-iii-aif-record-inflows-sifs-emerging-competition-126122100375_1.html",
     "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html",
     "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
-    "https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html"
+    "https://www.business-standard.com/markets/news/cement-stocks-acc-ambuja-heidelbergcement-india-cements-hit-52-week-lows-126122200241_1.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html",
+    "https://www.business-standard.com/markets/news/mcx-revives-bullion-index-futures-offering-exposure-to-gold-and-silver-126122101114_1.html",
+    "https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-21",
   "news_posted": {
     "date": "2026-12-22",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount: What should investors watch now?",
     "Titan, Kalyan Jewellers, PC Jeweller to Thangamayil: Jewellery stocks rise ahead of US Fed meeting; should you buy?",
     "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
@@ -586,7 +585,8 @@
     "Nabard raises \u20b97,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
     "Dow Jones Live Updates: US stocks open higher as megacaps boost year-end rally hopes",
     "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
-    "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows"
+    "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows",
+    "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows"
   ],
   "reels_posted": {
     "date": "2026-12-21",
@@ -629,8 +629,9 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1797920501.3655612,
+    "fetched_at": 1797937331.8391106,
     "symbols": [
+      "ashokley",
       "atomberg",
       "belrise",
       "bharatcoal",
@@ -639,17 +640,16 @@
       "idea",
       "jppower",
       "mahabank",
+      "motisons",
       "olaelec",
       "pcjeweller",
       "prismoyo",
       "sci",
       "shalpaints",
-      "shukramed",
       "sjvn",
       "suzlon",
-      "syncomf",
       "tatagold",
-      "vikran",
+      "tatsilv",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1797920528.2282126
+  "last_news_post_ts": 1797937665.9180546
 }
