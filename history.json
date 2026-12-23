@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/india-us-trade-deal-could-fuel-further-gains-for-rupee-says-analyst-126121500282_1.html",
     "https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136967246.cms",
-    "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html"
+    "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
+    "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html"
   ],
   "last_fii_dii_post_date": "2026-12-22",
   "news_posted": {
     "date": "2026-12-23",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?",
     "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
     "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
     "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
@@ -586,7 +585,8 @@
     "Santa Rally 2026: SAIL, YES Bank, BHEL, REC among 8 stocks with at least 90% probability to deliver positive returns",
     "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
     "Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
-    "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?"
+    "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
+    "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?"
   ],
   "reels_posted": {
     "date": "2026-12-22",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798023737.0180576,
+    "fetched_at": 1798027616.1307025,
     "symbols": [
       "cgcl",
       "dharan",
@@ -640,6 +640,7 @@
       "jppower",
       "mahabank",
       "motisons",
+      "network18",
       "olaelec",
       "pcjeweller",
       "prismoyo",
@@ -648,7 +649,6 @@
       "sjvn",
       "suzlon",
       "svatantra",
-      "tatagold",
       "vogl",
       "yesbank"
     ]
@@ -657,5 +657,5 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798023790.1618488
+  "last_news_post_ts": 1798027773.7148128
 }
