@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
-    "https://www.business-standard.com/markets/mutual-fund/growthcap-ventures-launches-1-000-crore-fund-for-deep-tech-ai-fintech-126121501272_1.html",
-    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms",
-    "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ahead-of-ipo/articleshow/136775219.cms",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
     "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-rangebound-hcl-tech-coromandel-among-breakout-stocks-hdfc-securities-126121600096_1.html",
     "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
@@ -499,15 +492,21 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
-    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html"
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/articleshow/136967003.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-to-overhaul-compliance-says-ceo-jensen-huang/articleshow/136966904.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-ground-ahead-of-us-inflation-data/articleshow/136966961.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
+    "https://www.business-standard.com/markets/news/svatantra-microfin-shares-see-muted-debut-list-at-nearly-2-premium-126122300156_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-23",
   "news_posted": {
     "date": "2026-12-23",
-    "count": 4
+    "count": 5
   },
   "recent_titles": [
-    "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
     "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
     "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
     "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
@@ -586,7 +585,8 @@
     "Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
     "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
     "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
-    "Framework for deployment of funds by Clearing Corporations"
+    "Framework for deployment of funds by Clearing Corporations",
+    "Svatantra Microfin shares see muted debut, list at nearly 2% premium"
   ],
   "reels_posted": {
     "date": "2026-12-23",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798031500.4306073,
+    "fetched_at": 1798035409.478521,
     "symbols": [
       "cgcl",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798031761.3111784
+  "last_news_post_ts": 1798035456.4060242
 }
