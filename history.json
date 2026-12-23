@@ -1,13 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
-    "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
-    "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
-    "https://www.business-standard.com/markets/news/jai-balaji-inds-jumps-21-on-10k-cr-mou-with-maha-govt-for-steel-plant-126121600688_1.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
-    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms",
     "https://www.business-standard.com/markets/mutual-fund/growthcap-ventures-launches-1-000-crore-fund-for-deep-tech-ai-fintech-126121501272_1.html",
@@ -499,15 +491,22 @@
     "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136967246.cms",
     "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html",
-    "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html"
+    "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-rebound-from-52-week-low-but-down-40-in-2026-should-you-buy-the-dip-or-wait-for-turnaround-11798014085856.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html"
   ],
   "last_fii_dii_post_date": "2026-12-23",
   "news_posted": {
     "date": "2026-12-23",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
     "Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?",
     "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
     "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
@@ -586,7 +585,8 @@
     "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
     "Ratnaveer, Hubtown, AGI Infra, Motisons tank 20% for second straight day",
     "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
-    "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?"
+    "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
+    "Framework for deployment of funds by Clearing Corporations"
   ],
   "reels_posted": {
     "date": "2026-12-23",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798027616.1307025,
+    "fetched_at": 1798031500.4306073,
     "symbols": [
       "cgcl",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798027773.7148128
+  "last_news_post_ts": 1798031761.3111784
 }
