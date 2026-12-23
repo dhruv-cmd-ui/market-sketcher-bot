@@ -1,11 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
-    "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html",
-    "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-lupin-allied-blenders-among-5-stocks-to-buy-on-thursday-for-strong-returns/slideshow/136797122.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
     "https://www.business-standard.com/markets/news/larsen-toubro-gains-2-stock-nears-record-high-after-20-rally-in-2-months-126121600193_1.html",
     "https://www.business-standard.com/markets/news/india-earnings-to-outpace-em-jefferies-sees-nifty-at-29-500-by-dec-27-126121600188_1.html",
@@ -499,15 +493,20 @@
     "https://www.business-standard.com/markets/news/some-investors-are-taking-more-risk-than-they-realise-swarup-mohanty-126122201602_1.html",
     "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
     "https://www.business-standard.com/markets/news/25-820-key-resistance-for-nifty-says-vinay-rajani-shares-2-stock-ideas-126122300087_1.html",
-    "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html"
+    "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
+    "https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
   ],
   "last_fii_dii_post_date": "2026-12-23",
   "news_posted": {
     "date": "2026-12-23",
-    "count": 6
+    "count": 7
   },
   "recent_titles": [
-    "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
     "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
     "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
     "Swiggy, Eternal rally: is quick commerce finally turning a corner?",
@@ -586,7 +585,8 @@
     "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
     "Framework for deployment of funds by Clearing Corporations",
     "Svatantra Microfin shares see muted debut, list at nearly 2% premium",
-    "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE"
+    "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
+    "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know"
   ],
   "reels_posted": {
     "date": "2026-12-23",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798039655.89544,
+    "fetched_at": 1798043528.5077229,
     "symbols": [
       "cgcl",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798039844.7357883
+  "last_news_post_ts": 1798043711.697047
 }
