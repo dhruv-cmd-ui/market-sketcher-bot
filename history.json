@@ -1,13 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
-    "https://www.business-standard.com/markets/news/stocks-to-buy-today-nifty-rangebound-hcl-tech-coromandel-among-breakout-stocks-hdfc-securities-126121600096_1.html",
-    "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
-    "https://www.business-standard.com/companies/news/swiggy-s-1-billion-rally-needs-profit-proof-to-sustain-its-revival-126121600169_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
-    "https://www.business-standard.com/markets/news/sillverton-industries-ipo-here-s-what-analysts-recommend-on-425-cr-offer-126121600143_1.html",
-    "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
     "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
     "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html",
     "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html",
@@ -499,15 +491,22 @@
     "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-ground-ahead-of-us-inflation-data/articleshow/136966961.cms",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026/liveblog/136966536.cms",
     "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-could-see-more-pain-even-after-a-65-plunge/articleshow/136966270.cms",
-    "https://www.business-standard.com/markets/news/svatantra-microfin-shares-see-muted-debut-list-at-nearly-2-premium-126122300156_1.html"
+    "https://www.business-standard.com/markets/news/svatantra-microfin-shares-see-muted-debut-list-at-nearly-2-premium-126122300156_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/136967853.cms",
+    "https://www.business-standard.com/markets/news/divi-s-labs-acutaas-data-patterns-chadan-taparia-is-bullish-on-3-stocks-126122300095_1.html",
+    "https://www.business-standard.com/markets/commodities/oil-prices-fall-slightly-after-trump-says-no-immediate-plan-to-attack-iran-126122300083_1.html",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-nbcc-l-t-bls-international-vedanta-aluminium-cupid-126122300091_1.html",
+    "https://www.business-standard.com/markets/news/some-investors-are-taking-more-risk-than-they-realise-swarup-mohanty-126122201602_1.html",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html",
+    "https://www.business-standard.com/markets/news/25-820-key-resistance-for-nifty-says-vinay-rajani-shares-2-stock-ideas-126122300087_1.html",
+    "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-23",
   "news_posted": {
     "date": "2026-12-23",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
     "Market Trading Guide: Eternal, Ather among 4 stocks to buy on Thursday for healthy returns",
     "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
     "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -586,7 +585,8 @@
     "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
     "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
     "Framework for deployment of funds by Clearing Corporations",
-    "Svatantra Microfin shares see muted debut, list at nearly 2% premium"
+    "Svatantra Microfin shares see muted debut, list at nearly 2% premium",
+    "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE"
   ],
   "reels_posted": {
     "date": "2026-12-23",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798035409.478521,
+    "fetched_at": 1798039655.89544,
     "symbols": [
       "cgcl",
       "dharan",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798035456.4060242
+  "last_news_post_ts": 1798039844.7357883
 }
