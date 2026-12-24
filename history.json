@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/brent-may-slide-towards-80-as-supply-returns-and-iran-risk-premium-fades-126121600521_1.html",
-    "https://www.business-standard.com/markets/news/sensex-tanks-880-pts-intraday-nifty-below-25-700-top-factors-behind-fall-126121600518_1.html",
-    "https://www.business-standard.com/markets/news/sun-pharma-market-cap-nears-5-trillion-stock-hits-new-high-gains-2-126121600455_1.html",
     "https://www.business-standard.com/markets/interviews/2027-to-be-better-for-indian-markets-strong-fii-flows-likely-krishna-sanghavi-126121600469_1.html",
     "https://www.business-standard.com/markets/news/nifty-it-index-plunges-2-5-all-stocks-in-red-what-s-weighing-on-sector-126121600362_1.html",
     "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slide-3-boi-ubi-bob-central-bank-down-up-to-5-126121600349_1.html",
@@ -499,15 +496,17 @@
     "https://www.business-standard.com/markets/news/poly-medicure-rallies-28-in-9-days-motilal-oswal-initiates-buy-rating-126122300237_1.html",
     "https://www.business-standard.com/markets/news/maruti-suzuki-shares-dip-as-fire-incident-may-hurt-production-by-35k-units-126122300222_1.html",
     "https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html",
-    "https://www.livemint.com/market/stock-market-news/why-state-run-mmtc-stock-surged-13-today-after-17-fall-in-2026-so-far-what-should-investors-do-buy-sell-or-hold-11798087410611.html"
+    "https://www.livemint.com/market/stock-market-news/why-state-run-mmtc-stock-surged-13-today-after-17-fall-in-2026-so-far-what-should-investors-do-buy-sell-or-hold-11798087410611.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+    "https://www.business-standard.com/markets/news/shalimar-paints-hubtown-ratnaveer-agi-infra-tank-up-to-42-in-3-days-126122400375_1.html",
+    "https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html"
   ],
   "last_fii_dii_post_date": "2026-12-23",
   "news_posted": {
     "date": "2026-12-24",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
     "Swiggy, Eternal rally: is quick commerce finally turning a corner?",
     "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
     "List of Properties of Pancard Clubs Limited group",
@@ -586,7 +585,8 @@
     "Svatantra Microfin shares see muted debut, list at nearly 2% premium",
     "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
     "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-    "Why state-run MMTC stock surged 13% today after 17% fall in 2026 so far | What should investors do? Buy, sell or hold?"
+    "Why state-run MMTC stock surged 13% today after 17% fall in 2026 so far | What should investors do? Buy, sell or hold?",
+    "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross  \u20b920: What's behind the rally?"
   ],
   "reels_posted": {
     "date": "2026-12-23",
@@ -629,24 +629,24 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798091082.4623847,
+    "fetched_at": 1798110122.903122,
     "symbols": [
       "adanipower",
       "carlindia",
       "cgcl",
       "dharan",
       "gmdcltd",
+      "gtlinfra",
+      "hcc",
       "idea",
       "inoxwind",
-      "jublingrea",
       "mmtc",
       "motisons",
+      "olaelec",
       "pcjeweller",
       "prismoyo",
       "sagility",
       "shalpaints",
-      "shukramed",
-      "sjvn",
       "suzlon",
       "tvsscs",
       "ujinpharma",
@@ -657,5 +657,5 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798091305.4900568
+  "last_news_post_ts": 1798110234.7312078
 }
