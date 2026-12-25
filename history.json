@@ -1,11 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
-    "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html",
-    "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
     "https://www.business-standard.com/markets/news/zydus-life-coromandel-international-central-mine-planning-among-breakout-stocks-axis-direct-126121800068_1.html",
     "https://www.business-standard.com/markets/news/asian-stocks-edge-higher-after-us-tech-rally-yen-awaits-boj-rate-call-126121800061_1.html",
     "https://www.business-standard.com/markets/news/tech-picks-indiabulls-securities-favours-dlf-sun-pharma-data-patterns-here-s-why-126121800060_1.html",
@@ -499,15 +493,20 @@
     "https://www.livemint.com/market/stock-market-news/ashish-kacholia-portfolio-ace-investor-adds-4-new-stocks-in-2026-asian-energy-to-esds-check-returns-holdings-11798203151947.html",
     "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
     "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html",
-    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+    "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
+    "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html",
+    "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html",
+    "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html",
+    "https://www.livemint.com/market/stock-market-news/stock-market-holidays-in-2027-no-extra-day-off-for-investors-as-9-trading-holidays-fall-on-weekends-check-full-list-11798209590273.html"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
     "date": "2026-12-25",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?",
     "Swiggy shares deliver blockbuster rally! Up 21% in week- What's fuelling the surge? More upside left? Check target price",
     "Quick Heal share price surges 66% in 8 sessions, up 5% today: What's driving the sudden rally in AI cybersecurity stock?",
     "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
@@ -586,7 +585,8 @@
     "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank \u2014 experts see up to 20% gain in 2027",
     "456% return in 1 year: Sterlite Tech bags  \u20b9906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
     "Ashish Kacholia portfolio: Ace investor adds 4 new stocks in 2026 - Asian Energy to ESDS- Check returns, holdings",
-    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday"
+    "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
+    "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list"
   ],
   "reels_posted": {
     "date": "2026-12-24",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798208504.6364093,
+    "fetched_at": 1798212392.3173401,
     "symbols": [
       "adanipower",
       "cgcl",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798208758.9556165
+  "last_news_post_ts": 1798212585.571863
 }
