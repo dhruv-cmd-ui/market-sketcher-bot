@@ -23,6 +23,8 @@ import gemini_client
 import history_store
 import image_render
 import reel_render
+import stock_media
+from tasks import fii_dii_style
 from multi_publish import post_card_to_telegram, post_reel_to_meta, post_video_to_youtube
 
 logger = logging.getLogger(__name__)
@@ -66,14 +68,17 @@ def _flow(net: float) -> str:
 
 
 def _youtube_metadata(content: dict, values: dict, report_date: datetime.date, hook_stat: str,
-                      hook_question: str, cta: str) -> tuple[str, str, list[str]]:
+                      hook_question: str, cta: str, style: dict) -> tuple[str, str, list[str]]:
     """Search-optimised YouTube title/description/tags built from the real NSE figures.
     Deterministic on purpose so title, description Topics line and tags always match each
     other; Gemini's youtube_tags are only appended as extras if there is room."""
     date_str = report_date.strftime("%d %b %Y")
     fii, dii = values["fii"], values["dii"]
 
-    title = f"FII DII Data Today – {date_str}"
+    # Title template and takeaway lines rotate daily (see tasks/fii_dii_style.py) so uploads
+    # aren't flagged as repetitious; every variant is keyword-first with the real figures.
+    title = fii_dii_style.youtube_title(report_date, values, style)
+    takeaways = style["insights"]
 
     def _line(name: str, v: dict) -> str:
         return (f"{name} {_flow(v['net'])} ₹{abs(v['net']):,.0f} Cr "
@@ -83,6 +88,7 @@ def _youtube_metadata(content: dict, values: dict, report_date: datetime.date, h
         f"FII DII data today ({date_str}): {_line('FII', fii)}; {_line('DII', dii)} "
         f"(provisional NSE data). Dekhiye FII DII data analysis aur Nifty 50 par iska asar.\n\n"
         f"{hook_question}\n\n"
+        "Aaj ke key takeaways:\n" + "".join(f"• {t}\n" for t in takeaways) + "\n"
         "FII DII kya hai? FII yaani foreign institutional investors aur DII yaani domestic "
         "institutional investors. Inki buying selling se Indian stock market ka trend samajhne "
         "mein madad milti hai.\n\n"
@@ -230,8 +236,11 @@ def run() -> None:
     logger.info("FII/DII Monitor: social_caption:\n%s", social_caption)
 
     reel_path = None
+    style = fii_dii_style.daily_style(report_date, values)
+    logger.info("FII/DII Monitor: today's style %s", style)
+    stock_video = stock_media.fetch_background(style["stock_query"], style["total"] + 1)
     try:
-        reel_path = reel_render.render_fii_dii_reel(report_date, values, hook_question)
+        reel_path = reel_render.render_fii_dii_reel(report_date, values, hook_question, style, stock_video)
         logger.info("FII/DII Monitor: reel rendered at %s", reel_path)
         post_reel_to_meta(reel_path, social_caption, kind="fii")
     except Exception:
@@ -243,8 +252,16 @@ def run() -> None:
     else:
         try:
             yt_title, yt_description, yt_tags = _youtube_metadata(
-                content, values, report_date, hook_stat, hook_question, cta)
+                content, values, report_date, hook_stat, hook_question, cta, style)
             logger.info("FII/DII Monitor: YouTube title=%r tags=%s", yt_title, yt_tags)
             post_video_to_youtube(reel_path, yt_title, yt_description, yt_tags, thumbnail_path=local_path)
         except Exception:
             logger.warning("FII/DII Monitor: YouTube post failed.", exc_info=True)
+
+    # Log today's nets (for streak / trend takeaways) and move to the next look, even if a
+    # publish failed, so tomorrow never repeats today's design.
+    try:
+        fii_dii_style.record_day(report_date, values)
+        fii_dii_style.advance(style)
+    except Exception:
+        logger.warning("FII/DII Monitor: could not update style history.", exc_info=True)

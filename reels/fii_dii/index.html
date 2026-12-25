@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="en" data-resolution="portrait" data-composition-variables='[
   {"id":"handle","type":"string","label":"Social handle","default":"@marketsketchbook"},
-  {"id":"hook_stat","type":"string","label":"Hook stat line","default":"DII NET SELL ₹3,661 Cr"},
+  {"id":"hook_stat","type":"string","label":"Hook stat line","default":"FII NET SELL ₹3,661 Cr"},
   {"id":"hook_sentiment","type":"string","label":"Hook sentiment (pos/neg)","default":"neg"},
-  {"id":"hook_question","type":"string","label":"Hook question line","default":"Who Is Really Driving The Market?"},
-  {"id":"date_label","type":"string","label":"Date label","default":"Friday, 16 Oct 2026"},
+  {"id":"hook_question","type":"string","label":"Hook question line","default":"Who Is Really Driving The Market Today?"},
+  {"id":"date_label","type":"string","label":"Date label","default":"Thursday, 24 Dec 2026"},
   {"id":"fii_buy","type":"number","label":"FII buy (Cr)","default":19951.59},
-  {"id":"fii_sell","type":"number","label":"FII sell (Cr)","default":18785.67},
-  {"id":"fii_net","type":"number","label":"FII net (Cr)","default":1165.92},
-  {"id":"dii_buy","type":"number","label":"DII buy (Cr)","default":17201.80},
-  {"id":"dii_sell","type":"number","label":"DII sell (Cr)","default":20863.08},
-  {"id":"dii_net","type":"number","label":"DII net (Cr)","default":-3661.28}
+  {"id":"fii_sell","type":"number","label":"FII sell (Cr)","default":23612.87},
+  {"id":"fii_net","type":"number","label":"FII net (Cr)","default":-3661.28},
+  {"id":"dii_buy","type":"number","label":"DII buy (Cr)","default":20863.08},
+  {"id":"dii_sell","type":"number","label":"DII sell (Cr)","default":18401.80},
+  {"id":"dii_net","type":"number","label":"DII net (Cr)","default":2461.28},
+  {"id":"plan","type":"string","label":"Daily plan JSON from tasks/fii_dii_style.py (empty = built-in sample)","default":""}
 ]'>
   <head>
     <meta charset="UTF-8" />
@@ -18,187 +19,600 @@
     <script src="assets/gsap.min.js"></script>
     <style>
       @font-face { font-family: "InterLocal"; src: url("assets/Inter.ttf"); font-weight: 100 900; }
+      @font-face { font-family: "Bebas"; src: url("assets/fonts/BebasNeue-Regular.ttf"); }
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf"); }
+      @font-face { font-family: "Oswald"; src: url("assets/fonts/Oswald-VF.ttf"); font-weight: 200 700; }
+      @font-face { font-family: "Archivo"; src: url("assets/fonts/ArchivoBlack-Regular.ttf"); }
+      @font-face { font-family: "SpaceG"; src: url("assets/fonts/SpaceGrotesk-VF.ttf"); font-weight: 300 700; }
+      @font-face { font-family: "PoppinsL"; src: url("assets/fonts/Poppins-Medium.ttf"); font-weight: 500; }
+      @font-face { font-family: "PoppinsL"; src: url("assets/fonts/Poppins-ExtraBold.ttf"); font-weight: 800; }
+      @font-face { font-family: "Playfair"; src: url("assets/fonts/PlayfairDisplay-VF.ttf"); font-weight: 400 900; }
+      @font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat.ttf"); font-weight: 100 900; }
+
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0b1730; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
       #root {
-        position: relative; width: 1080px; height: 1920px; overflow: hidden;
-        font-family: "InterLocal", sans-serif; color: #f5f7fa;
-        background: radial-gradient(1200px 900px at 85% 0%, #16306a 0%, rgba(11,23,48,0) 60%),
-                    radial-gradient(900px 900px at 0% 100%, #0f2a4d 0%, rgba(11,23,48,0) 60%), #0b1730;
+        --bg: #0a1530; --bg2: #13306b; --accent: #4f8bff; --accent2: #7dd3fc; --ink: #f5f7fa; --muted: #93a4c3;
+        --pos: #22c55e; --neg: #ef4444; --veil: rgba(0,0,0,0.55);
+        --display: "Bebas", "InterLocal", sans-serif; --body: "InterLocal", sans-serif;
+        --sx: 50%; --sy: 40%;
+        position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--bg);
+        font-family: var(--body); color: var(--ink);
       }
-      .accent-bar { position: absolute; left: 0; top: 0; width: 1080px; height: 12px; background: #5b8def; transform-origin: left; }
-      .header { position: absolute; left: 80px; top: 170px; width: 920px; }
-      .eyebrow { font-size: 30px; font-weight: 600; letter-spacing: 0.12em; color: #5b8def; }
-      .title { font-size: 104px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; margin-top: 18px; }
-      .subtitle { font-size: 34px; color: #8a9bb8; margin-top: 22px; }
-      .panel {
-        position: absolute; left: 80px; width: 920px; height: 430px; border-radius: 36px;
-        background: rgba(19,34,63,0.92); padding: 44px 48px; box-shadow: 0 30px 80px rgba(0,0,0,0.35);
-      }
-      #fii-panel { top: 540px; }
-      #dii-panel { top: 1000px; }
-      .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
-      .panel-head > div:first-child { flex: 1 1 auto; min-width: 0; }
-      .panel-head > div:last-child { flex: 0 0 auto; }
-      .name { font-size: 56px; font-weight: 800; }
-      .full { font-size: 28px; color: #8a9bb8; margin-top: 8px; }
-      .net { font-size: 64px; font-weight: 800; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-      .pill {
-        display: inline-flex; align-items: center; gap: 12px; margin-top: 14px; float: right;
-        font-size: 26px; font-weight: 800; padding: 10px 24px; border-radius: 999px;
-      }
-      .pos { color: #22c55e; } .neg { color: #ef4444; }
-      .pill.pos { background: rgba(34,197,94,0.16); } .pill.neg { background: rgba(239,68,68,0.16); }
-      .rows { position: absolute; left: 48px; right: 48px; bottom: 44px; }
-      .row { display: flex; align-items: center; height: 40px; margin-top: 26px; }
-      .row-label { width: 110px; font-size: 30px; font-weight: 500; color: #8a9bb8; }
-      .track { flex: 1; height: 30px; border-radius: 15px; background: #1e2f52; overflow: hidden; }
-      .fill { height: 100%; border-radius: 15px; transform-origin: left; }
-      .fill.buy { background: #22c55e; } .fill.sell { background: #ef4444; }
-      .row-value { width: 270px; text-align: right; font-size: 32px; font-weight: 600; font-variant-numeric: tabular-nums; }
-      .summary {
-        position: absolute; left: 80px; top: 1470px; width: 920px; border-radius: 36px; padding: 36px 48px;
-        border: 2px solid rgba(91,141,239,0.45); background: rgba(91,141,239,0.10);
-      }
-      .summary-label { font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #8a9bb8; }
-      .summary-value { font-size: 72px; font-weight: 800; margin-top: 10px; font-variant-numeric: tabular-nums; }
-      .footer {
-        position: absolute; left: 80px; top: 1730px; width: 920px; padding-top: 28px;
-        border-top: 2px solid #1e2f52; display: flex; justify-content: space-between; font-size: 30px;
-      }
-      .footer .src { color: #8a9bb8; } .footer .handle { color: #5b8def; font-weight: 600; }
-      .hook-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 50; }
-      .hook-box {
-        width: 940px; padding: 64px 56px; border-radius: 40px; text-align: center;
-        background: rgba(5,12,28,0.82); box-shadow: 0 40px 100px rgba(0,0,0,0.5);
-      }
-      .hook-stat { font-size: 92px; font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-      .hook-stat.pos { color: #22c55e; } .hook-stat.neg { color: #ef4444; }
-      .hook-question { font-size: 48px; font-weight: 700; color: #f5f7fa; margin-top: 28px; line-height: 1.25; }
+      #scene, #bg, #bgfx, #tint, #light, #stage, #hud, #flash, #grain, #vignette { position: absolute; inset: 0; }
+      #bg { overflow: hidden; }
+      #bg video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.65) brightness(0.8) contrast(1.05); }
+      #bgfx, #light, #flash, #grain, #vignette, #tint { pointer-events: none; }
+      #tint { background: linear-gradient(180deg, var(--veil) 0%, transparent 35%, transparent 60%, var(--veil) 100%); }
+      /* Stock footage is graded into the day's theme and darkened so text stays readable. */
+      .has-video #tint { background: linear-gradient(180deg, var(--bg) 0%, transparent 32%, transparent 70%, var(--bg) 100%),
+                                     color-mix(in srgb, var(--bg) 64%, transparent); }
+      #flash { background: #fff; opacity: 0; }
+      #grain { opacity: 0.07; mix-blend-mode: overlay; }
+      #vignette { background: radial-gradient(ellipse 90% 70% at 50% 45%, transparent 55%, rgba(0,0,0,0.55) 100%); }
+      .light-mode #vignette { background: radial-gradient(ellipse 90% 70% at 50% 45%, transparent 60%, rgba(60,40,10,0.18) 100%); }
+      .light-mode #grain { opacity: 0.05; mix-blend-mode: multiply; }
+
+      .blob { position: absolute; border-radius: 50%; filter: blur(120px); }
+      .band { position: absolute; top: -400px; width: 260px; height: 2800px; transform: rotate(18deg);
+              background: linear-gradient(90deg, transparent, rgba(255,255,255,0.22), transparent); mix-blend-mode: screen; }
+      .leak { position: absolute; border-radius: 50%; filter: blur(110px); mix-blend-mode: screen; opacity: 0; }
+      .flare { position: absolute; width: 520px; height: 520px; border-radius: 50%; mix-blend-mode: screen; opacity: 0;
+               background: radial-gradient(circle, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.12) 25%, transparent 65%); }
+      .streak { position: absolute; height: 6px; width: 1400px; left: -160px; mix-blend-mode: screen; opacity: 0;
+                background: linear-gradient(90deg, transparent, rgba(255,255,255,0.65), transparent); filter: blur(2px); }
+      .spot { position: absolute; inset: 0; background: radial-gradient(circle 760px at var(--sx) var(--sy), transparent 0%, rgba(0,0,0,0.5) 100%); }
+      .light-mode .spot { background: radial-gradient(circle 760px at var(--sx) var(--sy), transparent 0%, rgba(80,60,20,0.16) 100%); }
+
+      .scn { position: absolute; inset: 0; visibility: hidden; }
+      .cam, .shake { position: absolute; inset: 0; transform-style: preserve-3d; }
+      .abs { position: absolute; }
+      .disp { font-family: var(--display); line-height: 0.95; }
+      .upper { text-transform: uppercase; }
+      .ts-gradient { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .ts-outline { color: transparent; -webkit-text-stroke: 3px var(--ink); }
+      .ts-neon { color: var(--ink); text-shadow: 0 0 22px var(--accent), 0 0 60px var(--accent); }
+      .ts-marker { display: inline; background: var(--accent); color: var(--bg); padding: 0 18px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+      .ts-solid { color: var(--ink); }
+      .pos { color: var(--pos); } .neg { color: var(--neg); }
+      .num { font-family: var(--display); white-space: nowrap; font-variant-numeric: tabular-nums; line-height: 1; }
+      .num.glow.pos { text-shadow: 0 0 30px rgba(34,197,94,0.55); } .num.glow.neg { text-shadow: 0 0 30px rgba(239,68,68,0.55); }
+      .num.boxed { color: #fff; padding: 10px 26px; border-radius: 18px; } .num.boxed.pos { background: var(--pos); } .num.boxed.neg { background: var(--neg); }
+      .pill { display: inline-block; font-weight: 800; font-size: 34px; padding: 12px 30px; border-radius: 999px; letter-spacing: 0.06em; }
+      .pill.pos { background: rgba(34,197,94,0.18); } .pill.neg { background: rgba(239,68,68,0.18); }
+      .kicker { font-size: 30px; font-weight: 700; letter-spacing: 0.16em; color: var(--accent); text-transform: uppercase; }
+      .muted { color: var(--muted); }
+      .bigword { position: absolute; white-space: nowrap; font-family: var(--display); color: transparent;
+                 -webkit-text-stroke: 3px var(--ink); opacity: 0.09; line-height: 1; }
+      .card { background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.10); border-radius: 36px; backdrop-filter: blur(6px); }
+      .light-mode .card { background: rgba(255,255,255,0.65); border-color: rgba(0,0,0,0.08); }
+      .center-col { position: absolute; left: 80px; right: 80px; top: 0; bottom: 260px; display: flex; flex-direction: column; justify-content: center; }
+      .legend { position: absolute; left: 80px; right: 80px; display: flex; justify-content: space-between; font-size: 40px; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .legend span { font-size: 26px; letter-spacing: 0.12em; display: block; margin-bottom: 6px; color: var(--muted); font-weight: 600; }
+      .word { display: inline-block; white-space: pre; }
+      .chip { display: inline-block; align-self: flex-start; font-size: 30px; font-weight: 700; letter-spacing: 0.14em; padding: 12px 26px; border-radius: 12px; border: 2px solid var(--accent); color: var(--accent); }
+      .bar-v { position: absolute; bottom: 0; border-radius: 22px 22px 8px 8px; transform-origin: 50% 100%; }
+      .sq { position: absolute; width: 40px; height: 40px; border-radius: 8px; }
+      #progress { position: absolute; left: 0; top: 0; height: 10px; width: 1080px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transform-origin: left; }
+      #tag { position: absolute; left: 60px; top: 70px; display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 700; letter-spacing: 0.14em; color: var(--ink); opacity: 0.85; }
+      #tag i { width: 16px; height: 16px; border-radius: 8px; background: var(--neg); display: block; }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="11.6" data-width="1080" data-height="1920">
-      <div id="scene" class="clip" data-start="0" data-duration="11.6" data-track-index="0" style="position:absolute;inset:0">
-        <div class="hook-overlay" id="hook-overlay">
-          <div class="hook-box">
-            <div class="hook-stat" id="hook-stat"></div>
-            <div class="hook-question" id="hook-question"></div>
-          </div>
-        </div>
-        <div class="accent-bar" id="accent"></div>
-
-        <div class="header" id="header">
-          <div class="eyebrow">INSTITUTIONAL FLOWS</div>
-          <div class="title">FII / DII<br />Activity</div>
-          <div class="subtitle" id="subtitle"></div>
-        </div>
-
-        <div class="panel" id="fii-panel">
-          <div class="panel-head">
-            <div><div class="name">FII / FPI</div><div class="full">Foreign Institutional Investors</div></div>
-            <div><div class="net" id="fii-net"></div><div class="pill" id="fii-pill"></div></div>
-          </div>
-          <div class="rows">
-            <div class="row"><div class="row-label">Buy</div><div class="track"><div class="fill buy" id="fii-buy-bar"></div></div><div class="row-value" id="fii-buy"></div></div>
-            <div class="row"><div class="row-label">Sell</div><div class="track"><div class="fill sell" id="fii-sell-bar"></div></div><div class="row-value" id="fii-sell"></div></div>
-          </div>
-        </div>
-
-        <div class="panel" id="dii-panel">
-          <div class="panel-head">
-            <div><div class="name">DII</div><div class="full">Domestic Institutional Investors</div></div>
-            <div><div class="net" id="dii-net"></div><div class="pill" id="dii-pill"></div></div>
-          </div>
-          <div class="rows">
-            <div class="row"><div class="row-label">Buy</div><div class="track"><div class="fill buy" id="dii-buy-bar"></div></div><div class="row-value" id="dii-buy"></div></div>
-            <div class="row"><div class="row-label">Sell</div><div class="track"><div class="fill sell" id="dii-sell-bar"></div></div><div class="row-value" id="dii-sell"></div></div>
-          </div>
-        </div>
-
-        <div class="summary" id="summary">
-          <div class="summary-label">COMBINED INSTITUTIONAL NET FLOW</div>
-          <div class="summary-value" id="combined"></div>
-        </div>
-
-        <div class="footer" id="footer">
-          <div class="src">Source: NSE &middot; Provisional &middot; &#8377; Crore</div>
-          <div class="handle"></div>
-        </div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="16" data-width="1080" data-height="1920">
+      <div id="scene" class="clip" data-start="0" data-duration="16" data-track-index="0" style="position:absolute;inset:0">
+        <div id="bg"><!-- STOCK_VIDEO --></div>
+        <div id="bgfx"></div>
+        <div id="tint"></div>
+        <div id="light"></div>
+        <div id="stage"></div>
+        <div id="hud"><div id="progress"></div><div id="tag"><i></i><b>LIVE DATA · NSE</b></div></div>
+        <div id="flash"></div>
+        <div id="grain"></div>
+        <div id="vignette"></div>
       </div>
-      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="11.6" data-volume="0.5" data-fade-out="1.0"></audio>
-      <audio id="sfx-hook-in" class="clip" src="assets/audio/impact.wav" data-start="0" data-duration="1.0" data-volume="0.85"></audio>
-      <audio id="sfx-hook-out" class="clip" src="assets/audio/whoosh.wav" data-start="2.2" data-duration="0.6" data-volume="0.6"></audio>
-      <audio id="sfx-whoosh-1" class="clip" src="assets/audio/whoosh.wav" data-start="2.6" data-duration="0.75" data-volume="0.6"></audio>
-      <audio id="sfx-whoosh-2" class="clip" src="assets/audio/whoosh.wav" data-start="3.35" data-duration="0.75" data-volume="0.6"></audio>
-      <audio id="sfx-pop-1" class="clip" src="assets/audio/pop.wav" data-start="4.6" data-duration="0.18" data-volume="0.8"></audio>
-      <audio id="sfx-whoosh-3" class="clip" src="assets/audio/whoosh.wav" data-start="4.65" data-duration="0.75" data-volume="0.6"></audio>
-      <audio id="sfx-pop-2" class="clip" src="assets/audio/pop.wav" data-start="5.9" data-duration="0.18" data-volume="0.8"></audio>
-      <audio id="sfx-impact" class="clip" src="assets/audio/impact.wav" data-start="6.2" data-duration="1.2" data-volume="0.8"></audio>
+      <!-- Music + SFX are written per render by reel_render.py from the day's scene plan; these are the sample's. -->
+      <audio id="music" class="clip" src="assets/audio/music.wav" data-start="0" data-duration="16" data-volume="0.5" data-fade-out="1.2"></audio>
+      <audio id="sfx-0" class="clip" src="assets/audio/impact.wav" data-start="0" data-duration="1.0" data-volume="0.85"></audio>
+      <!-- SFX_END -->
     </div>
     <script>
       const v = window.__hyperframes.getVariables();
+      const $ = (id) => document.getElementById(id);
+      const root = $("root");
+      const SVGNS = "http://www.w3.org/2000/svg";
+
+      // Sample plan (used only when previewing the project on its own).
+      const DEFAULT_PLAN = {
+        theme: { name: "navy", mode: "dark", bg: "#0a1530", bg2: "#13306b", accent: "#4f8bff", accent2: "#7dd3fc", ink: "#f5f7fa", muted: "#93a4c3" },
+        fonts: { display: "Bebas", body: "InterLocal", upper: true, scale: 1.0 },
+        text_style: "gradient", num_style: "glow", bg: { kind: "candles" }, lighting: "sweep", total: 16,
+        takeaway_label: "KEY TAKEAWAY",
+        scenes: [
+          { type: "hook", start: 0, dur: 2.6, style: "slam", camera: "pushin" },
+          { type: "side", who: "fii", viz: "bars", start: 2.6, dur: 3.3, camera: "panL", transition: "whip" },
+          { type: "side", who: "dii", viz: "meter", start: 5.9, dur: 3.3, camera: "tilt", transition: "zoom" },
+          { type: "faceoff", viz: "diverge", start: 9.2, dur: 3.0, camera: "orbit", transition: "flip" },
+          { type: "takeaway", idx: 1, text: "DII bought back 67% of FII selling", icon: "bulb", of: 1, start: 12.2, dur: 2.0, camera: "pullout", transition: "iris" },
+          { type: "outro", start: 14.2, dur: 1.8, camera: "pushin", transition: "slide" },
+        ],
+      };
+      let P = DEFAULT_PLAN;
+      try { if (v.plan) P = JSON.parse(v.plan); } catch (e) { P = DEFAULT_PLAN; }
+      const TOTAL = parseFloat(root.dataset.duration);
+
+      // ---------- theme ----------
+      const T = P.theme, LIGHT = T.mode === "light";
+      const POS = LIGHT ? "#15803d" : "#22c55e", NEG = LIGHT ? "#b91c1c" : "#ef4444";
+      const css = { "--bg": T.bg, "--bg2": T.bg2, "--accent": T.accent, "--accent2": T.accent2, "--ink": T.ink,
+        "--muted": T.muted, "--pos": POS, "--neg": NEG, "--veil": LIGHT ? "rgba(243,238,228,0.55)" : "rgba(0,0,0,0.55)",
+        "--display": '"' + P.fonts.display + '", "InterLocal", sans-serif', "--body": '"' + P.fonts.body + '", "InterLocal", sans-serif' };
+      Object.keys(css).forEach((k) => root.style.setProperty(k, css[k]));
+      if (LIGHT) root.classList.add("light-mode");
+      if (P.bg && P.bg.kind === "video") root.classList.add("has-video");
+      const UP = !!P.fonts.upper, SCALE = P.fonts.scale || 1;
+      // Rough em-width per character, used to keep big text inside 920px without measuring.
+      const K = { Bebas: 0.43, Anton: 0.5, Oswald: 0.52, Archivo: 0.76, PoppinsL: 0.72, Playfair: 0.6, Montserrat: 0.72, InterLocal: 0.62, SpaceG: 0.62 };
+      const fit = (text, maxW, base, font) => Math.round(Math.min(base * SCALE, maxW / (Math.max(1, String(text).length) * (K[font || P.fonts.display] || 0.6))));
+
       const fmt = (n) => "₹" + Math.abs(n).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " Cr";
       const signed = (n) => (n >= 0 ? "+" : "−") + fmt(n);
-      const $ = (id) => document.getElementById(id);
-      document.querySelectorAll(".handle, .cta-handle").forEach((el) => { el.textContent = v.handle; });
+      const sent = (n) => (n >= 0 ? "pos" : "neg");
 
-      $("hook-stat").textContent = v.hook_stat;
-      $("hook-stat").classList.add(v.hook_sentiment === "pos" ? "pos" : "neg");
-      $("hook-question").textContent = v.hook_question;
+      // Deterministic pseudo-random, seeded from today's figures.
+      let seed = (Math.floor(Math.abs(v.fii_net * 100 + v.dii_net * 7 + v.fii_buy)) % 2147483646) + 1;
+      const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 
-      $("subtitle").textContent = "Cash Market · " + v.date_label;
-      const scaleMax = Math.max(v.fii_buy, v.fii_sell, v.dii_buy, v.dii_sell) || 1;
-
-      function setupPanel(prefix, buy, sell, net) {
-        const cls = net >= 0 ? "pos" : "neg";
-        $(prefix + "-net").classList.add(cls);
-        const pill = $(prefix + "-pill");
-        pill.classList.add(cls);
-        pill.textContent = (net >= 0 ? "▲ NET BUY" : "▼ NET SELL");
-        $(prefix + "-buy").textContent = fmt(buy);
-        $(prefix + "-sell").textContent = fmt(sell);
-        $(prefix + "-buy-bar").style.width = (100 * buy / scaleMax) + "%";
-        $(prefix + "-sell-bar").style.width = (100 * sell / scaleMax) + "%";
+      function el(tag, cls, parent, text) {
+        const e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text !== undefined) e.textContent = text;
+        if (parent) parent.appendChild(e);
+        return e;
       }
-      setupPanel("fii", v.fii_buy, v.fii_sell, v.fii_net);
-      setupPanel("dii", v.dii_buy, v.dii_sell, v.dii_net);
-      const combinedNet = v.fii_net + v.dii_net;
-      $("combined").classList.add(combinedNet >= 0 ? "pos" : "neg");
+      function sv(tag, attrs, parent) {
+        const e = document.createElementNS(SVGNS, tag);
+        Object.keys(attrs || {}).forEach((k) => e.setAttribute(k, attrs[k]));
+        if (parent) parent.appendChild(e);
+        return e;
+      }
+      const UNITLESS = { lineHeight: 1, fontWeight: 1, opacity: 1, zIndex: 1, flex: 1 };
+      function place(e, s) { Object.keys(s).forEach((k) => { e.style[k] = typeof s[k] === "number" && !UNITLESS[k] ? s[k] + "px" : s[k]; }); return e; }
+      const styled = (e) => { e.classList.add("ts-" + P.text_style); if (UP) e.classList.add("upper"); return e; };
+      function heading(parent, text, size, extra) {
+        const h = el("div", "disp", parent);
+        const inner = el("span", "", h, UP ? String(text).toUpperCase() : text);
+        styled(inner);
+        h.style.fontSize = fit(text, 920, size) + "px";
+        if (extra) place(h, extra);
+        return h;
+      }
+      function numEl(parent, value, size) {
+        const n = el("div", "num " + sent(value), parent, signed(0));
+        if (P.num_style === "glow") n.classList.add("glow");
+        if (P.num_style === "boxed") n.classList.add("boxed");
+        n.style.fontSize = fit(signed(value), 900, size) + "px";
+        n.style.alignSelf = "flex-start";
+        return n;
+      }
 
-      const counters = { fii: 0, dii: 0, combined: 0 };
-      const paint = () => {
-        $("fii-net").textContent = signed(counters.fii);
-        $("dii-net").textContent = signed(counters.dii);
-        $("combined").textContent = signed(counters.combined);
-      };
-      paint();
-
-      const HOOK = 2.6; // seconds the opening hook (first-3-seconds scroll-stopper) holds the screen
+      // ---------- icons (simple geometric SVG, accent coloured) ----------
+      function icon(kind, parent, size) {
+        const s = sv("svg", { width: size, height: size, viewBox: "0 0 100 100", fill: "none", stroke: "currentColor", "stroke-width": 6, "stroke-linecap": "round", "stroke-linejoin": "round" }, parent);
+        s.style.color = T.accent;
+        const P_ = (d) => sv("path", { d }, s);
+        if (kind === "globe") { sv("circle", { cx: 50, cy: 50, r: 40 }, s); P_("M10 50h80M50 10c-16 18-16 62 0 80M50 10c16 18 16 62 0 80"); }
+        else if (kind === "bank") { P_("M12 38L50 14l38 24H12zM20 44v34M38 44v34M62 44v34M80 44v34M10 86h80"); }
+        else if (kind === "bulb") { P_("M36 70h28M40 82h20M50 12a26 26 0 0 0-16 46c4 4 4 8 4 12h24c0-4 0-8 4-12a26 26 0 0 0-16-46z"); }
+        else if (kind === "chart") { P_("M14 86V14M14 86h74M24 66l18-20 14 12 26-30"); }
+        else if (kind === "flag") { P_("M22 90V12M22 16h52l-10 16 10 16H22"); }
+        else if (kind === "clock") { sv("circle", { cx: 50, cy: 50, r: 38 }, s); P_("M50 26v26l16 10"); }
+        else if (kind === "bell") { P_("M26 70V46a24 24 0 0 1 48 0v24l8 8H18zM42 86a8 8 0 0 0 16 0"); }
+        else { sv("circle", { cx: 50, cy: 50, r: 36 }, s); }
+        return s;
+      }
 
       const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+      const shake = (node, t, amp) => {
+        const a = amp || 14;
+        tl.to(node, { keyframes: [{ x: a, y: -a * 0.6, duration: 0.04 }, { x: -a * 0.8, y: a * 0.4, duration: 0.04 },
+          { x: a * 0.5, y: -a * 0.3, duration: 0.04 }, { x: -a * 0.25, y: a * 0.15, duration: 0.04 }, { x: 0, y: 0, duration: 0.05 }] }, t);
+      };
+      const countUp = (node, value, t, dur) => {
+        const c = { n: 0 };
+        tl.to(c, { n: value, duration: dur || 1.1, ease: "power2.out", onUpdate: () => { node.textContent = signed(c.n); } }, t);
+      };
 
-      tl.fromTo("#hook-overlay", { opacity: 0, scale: 0.92 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 0);
-      tl.from("#hook-question", { opacity: 0, y: 20, duration: 0.4 }, 0.35);
-      tl.to("#hook-overlay", { opacity: 0, scale: 1.04, duration: 0.4, ease: "power2.in" }, HOOK - 0.35);
+      // ---------- background (stock video is inserted statically into #bg by reel_render.py) ----------
+      const bgfx = $("bgfx");
+      const blobs = [[T.accent, 760, 820, -120, LIGHT ? 0.18 : 0.30], [T.accent2, 680, -160, 1250, LIGHT ? 0.16 : 0.22], [T.bg2, 900, 300, 600, 0.55]];
+      blobs.forEach(([c, size, x, y, o], i) => {
+        const b = place(el("div", "blob", bgfx), { width: size, height: size, left: x, top: y, background: c, opacity: o });
+        tl.fromTo(b, { x: 0, y: 0, scale: 1 }, { x: (i % 2 ? 1 : -1) * 220, y: (i - 1) * 180, scale: 1.25, duration: TOTAL, ease: "sine.inOut" }, 0);
+      });
+      const kind = P.bg ? P.bg.kind : "glow";
+      if (kind === "candles") {
+        const s = sv("svg", { width: 2400, height: 1920 }, bgfx);
+        s.style.position = "absolute"; s.style.left = "0"; s.style.top = "0"; s.style.opacity = LIGHT ? "0.18" : "0.22";
+        let y = 1100;
+        for (let x = 30; x < 2400; x += 64) {
+          const o = y, c = y + (rnd() - 0.5) * 160, hi = Math.min(o, c) - rnd() * 70, lo = Math.max(o, c) + rnd() * 70;
+          const col = c < o ? POS : NEG;
+          sv("line", { x1: x, x2: x, y1: hi, y2: lo, stroke: col, "stroke-width": 5 }, s);
+          sv("rect", { x: x - 18, y: Math.min(o, c), width: 36, height: Math.max(8, Math.abs(c - o)), rx: 5, fill: col }, s);
+          y = Math.max(700, Math.min(1500, c));
+        }
+        tl.fromTo(s, { x: 0 }, { x: -1300, duration: TOTAL, ease: "none" }, 0);
+      } else if (kind === "particles") {
+        for (let i = 0; i < 70; i++) {
+          const size = 4 + rnd() * 10;
+          const p = place(el("div", "", bgfx), { position: "absolute", width: size, height: size, borderRadius: "50%",
+            left: rnd() * 1080, top: 300 + rnd() * 1700, background: i % 3 ? T.accent : T.accent2, opacity: 0.2 + rnd() * 0.45 });
+          tl.fromTo(p, { y: 0 }, { y: -(500 + rnd() * 900), x: (rnd() - 0.5) * 160, duration: TOTAL, ease: "none" }, 0);
+        }
+      } else if (kind === "waves") {
+        const s = sv("svg", { width: 2160, height: 1920 }, bgfx);
+        s.style.position = "absolute"; s.style.left = "0"; s.style.top = "0";
+        for (let w = 0; w < 5; w++) {
+          let d = "M0 " + (1200 + w * 70);
+          for (let x = 0; x <= 2160; x += 60) d += " L" + x + " " + (1200 + w * 70 + Math.sin(x / 172 + w) * (60 + w * 16)).toFixed(1);
+          sv("path", { d, fill: "none", stroke: w % 2 ? T.accent2 : T.accent, "stroke-width": 4, "stroke-opacity": (0.35 - w * 0.05).toFixed(2) }, s);
+        }
+        tl.fromTo(s, { x: 0 }, { x: -1080, duration: TOTAL, ease: "none" }, 0);
+      } else if (kind === "grid3d") {
+        const plane = place(el("div", "", bgfx), { position: "absolute", left: -900, top: 900, width: 2880, height: 1800,
+          backgroundImage: "linear-gradient(" + T.accent + "55 3px, transparent 3px), linear-gradient(90deg, " + T.accent + "55 3px, transparent 3px)",
+          backgroundSize: "120px 120px", transform: "perspective(900px) rotateX(68deg)", transformOrigin: "50% 0%" });
+        tl.fromTo(plane, { backgroundPosition: "0px 0px" }, { backgroundPosition: "0px " + Math.round(TOTAL * 120) + "px", duration: TOTAL, ease: "none" }, 0);
+        place(el("div", "", bgfx), { position: "absolute", left: 0, right: 0, top: 820, height: 320, background: "linear-gradient(" + T.bg + ", transparent)" });
+      } else if (kind === "bokeh") {
+        for (let i = 0; i < 16; i++) {
+          const size = 80 + rnd() * 220;
+          const b = place(el("div", "", bgfx), { position: "absolute", width: size, height: size, borderRadius: "50%",
+            left: rnd() * 1080 - 100, top: rnd() * 1920, background: i % 2 ? T.accent : T.accent2, opacity: 0.08 + rnd() * 0.14, filter: "blur(" + Math.round(6 + rnd() * 16) + "px)" });
+          tl.fromTo(b, { y: 0, scale: 1 }, { y: (rnd() - 0.5) * 500, x: (rnd() - 0.5) * 300, scale: 1 + rnd() * 0.5, duration: TOTAL, ease: "sine.inOut" }, 0);
+        }
+      } else if (kind === "rays") {
+        const s = sv("svg", { width: 2200, height: 2200, viewBox: "-1100 -1100 2200 2200" }, bgfx);
+        s.style.position = "absolute"; s.style.left = "-560px"; s.style.top = "-140px"; s.style.opacity = LIGHT ? "0.10" : "0.13";
+        for (let a = 0; a < 360; a += 15) {
+          const r1 = (a * Math.PI) / 180, r2 = ((a + 6) * Math.PI) / 180;
+          sv("path", { d: "M0 0 L" + (1500 * Math.cos(r1)).toFixed(0) + " " + (1500 * Math.sin(r1)).toFixed(0) + " L" + (1500 * Math.cos(r2)).toFixed(0) + " " + (1500 * Math.sin(r2)).toFixed(0) + "Z", fill: T.accent }, s);
+        }
+        tl.fromTo(s, { rotation: 0 }, { rotation: 40, duration: TOTAL, ease: "none", transformOrigin: "50% 50%" }, 0);
+      }
+      // Ken Burns on the stock footage layer.
+      if (kind === "video") tl.fromTo("#bg", { scale: 1.08, x: -30 }, { scale: 1.24, x: 30, duration: TOTAL, ease: "sine.inOut" }, 0);
 
-      tl.from("#accent", { scaleX: 0, duration: 0.8 }, HOOK + 0);
-      tl.from("#header", { opacity: 0, y: 50, duration: 0.8 }, HOOK + 0.1);
+      // Film grain: seeded noise tile, stepped so it flickers like real grain.
+      (function () {
+        const c = document.createElement("canvas"); c.width = 256; c.height = 256;
+        const g = c.getContext("2d"), img = g.createImageData(256, 256);
+        for (let i = 0; i < img.data.length; i += 4) { const n = Math.floor(rnd() * 255); img.data[i] = img.data[i + 1] = img.data[i + 2] = n; img.data[i + 3] = 255; }
+        g.putImageData(img, 0, 0);
+        $("grain").style.backgroundImage = "url(" + c.toDataURL() + ")";
+        tl.fromTo("#grain", { backgroundPosition: "0px 0px" }, { backgroundPosition: "1792px 2816px", duration: TOTAL, ease: "steps(" + Math.round(TOTAL * 12) + ")" }, 0);
+      })();
 
-      tl.from("#fii-panel", { opacity: 0, y: 80, duration: 0.7 }, HOOK + 0.8);
-      tl.from(["#fii-buy-bar", "#fii-sell-bar"], { scaleX: 0, duration: 1.0, stagger: 0.15 }, HOOK + 1.2);
-      tl.from("#fii-pill", { opacity: 0, scale: 0.7, duration: 0.4 }, HOOK + 2.0);
-      tl.to(counters, { fii: v.fii_net, duration: 1.2, ease: "power2.out", onUpdate: paint }, HOOK + 1.1);
+      // ---------- lighting ----------
+      const lightEl = $("light");
+      const lightFx = [];
+      if (P.lighting === "sweep") {
+        const b = el("div", "band", lightEl);
+        lightFx.push((t) => tl.fromTo(b, { x: -700 }, { x: 1500, duration: 1.0, ease: "power2.inOut" }, t));
+      } else if (P.lighting === "leaks") {
+        const cols = [T.accent, "#ff8a3d", T.accent2];
+        cols.forEach((c, i) => {
+          const l = place(el("div", "leak", lightEl), { width: 700, height: 700, left: i * 380 - 300, top: 200 + i * 520, background: c });
+          tl.to(l, { keyframes: [{ opacity: 0.55, x: 160, duration: TOTAL * 0.3 }, { opacity: 0.15, x: 320, duration: TOTAL * 0.3 }, { opacity: 0.45, x: 120, duration: TOTAL * 0.4 }], ease: "sine.inOut" }, i * 0.4);
+        });
+      } else if (P.lighting === "flare") {
+        const f = place(el("div", "flare", lightEl), { left: 640, top: 60 });
+        const st = place(el("div", "streak", lightEl), { top: 316 });
+        lightFx.push((t) => {
+          tl.fromTo(f, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1.2, duration: 0.35, ease: "power2.out" }, t);
+          tl.to(f, { opacity: 0.25, scale: 1, duration: 0.9 }, t + 0.35);
+          tl.fromTo(st, { opacity: 0, scaleX: 0.3 }, { opacity: 0.9, scaleX: 1, duration: 0.3 }, t);
+          tl.to(st, { opacity: 0, duration: 0.7 }, t + 0.3);
+        });
+      } else if (P.lighting === "spot") {
+        el("div", "spot", lightEl);
+        const pts = [["30%", "30%"], ["70%", "45%"], ["45%", "60%"], ["60%", "35%"], ["40%", "50%"]];
+        P.scenes.forEach((s, i) => tl.to(root, { "--sx": pts[i % 5][0], "--sy": pts[i % 5][1], duration: Math.min(1.2, s.dur), ease: "power2.inOut" }, s.start));
+      }
 
-      tl.from("#dii-panel", { opacity: 0, y: 80, duration: 0.7 }, HOOK + 2.1);
-      tl.from(["#dii-buy-bar", "#dii-sell-bar"], { scaleX: 0, duration: 1.0, stagger: 0.15 }, HOOK + 2.5);
-      tl.from("#dii-pill", { opacity: 0, scale: 0.7, duration: 0.4 }, HOOK + 3.3);
-      tl.to(counters, { dii: v.dii_net, duration: 1.2, ease: "power2.out", onUpdate: paint }, HOOK + 2.4);
+      // ---------- scenes ----------
+      const stage = $("stage");
+      const NAMES = { fii: ["FII / FPI", "Foreign Institutional Investors", "globe"], dii: ["DII", "Domestic Institutional Investors", "bank"] };
 
-      tl.from("#summary", { opacity: 0, y: 60, duration: 0.7 }, HOOK + 3.6);
-      tl.to(counters, { combined: combinedNet, duration: 1.0, ease: "power2.out", onUpdate: paint }, HOOK + 3.8);
-      tl.from("#footer", { opacity: 0, duration: 0.6 }, HOOK + 4.4);
-      tl.to({}, { duration: 0.01 }, HOOK + 8.99);
+      function shell(i) {
+        const s = el("section", "scn", stage); s.id = "scn-" + i;
+        const cam = el("div", "cam", s), shk = el("div", "shake", cam);
+        return { s, cam, shk };
+      }
+
+      function buildHook(sc, node) {
+        const col = el("div", "center-col", node.shk);
+        col.style.gap = "34px";
+        el("div", "chip", col, String(v.date_label).toUpperCase());
+        const stat = String(v.hook_stat);
+        const cut = stat.indexOf("₹");
+        const lines = cut > 0 ? [stat.slice(0, cut).trim(), stat.slice(cut).trim()] : [stat];
+        const box = el("div", "disp", col);
+        const lineEls = lines.map((t, i) => {
+          const l = el("div", "num " + (v.hook_sentiment === "pos" ? "pos" : "neg"), box);
+          l.style.fontSize = fit(t, 920, 200) + "px"; l.style.lineHeight = "1.02";
+          if (sc.style === "type") t.split("").forEach((ch) => el("span", "word", l, ch)); else l.textContent = t;
+          return l;
+        });
+        const q = el("div", "", col, v.hook_question);
+        place(q, { fontSize: 60, fontWeight: 800, lineHeight: 1.2, fontFamily: "var(--body)" });
+        q.style.borderLeft = "10px solid " + T.accent; q.style.paddingLeft = "28px";
+        return (t) => {
+          if (sc.style === "slam") {
+            tl.fromTo(box, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.38, ease: "power4.in" }, t + 0.05);
+            shake(node.shk, t + 0.43, 18);
+            tl.to("#flash", { keyframes: [{ opacity: 0.35, duration: 0.04 }, { opacity: 0, duration: 0.3 }] }, t + 0.43);
+          } else if (sc.style === "type") {
+            lineEls.forEach((l, i) => tl.from(l.children, { opacity: 0, y: 30, duration: 0.12, stagger: 0.04 }, t + 0.1 + i * 0.45));
+          } else if (sc.style === "split") {
+            lineEls.forEach((l, i) => tl.from(l, { x: i % 2 ? 1150 : -1150, duration: 0.6, ease: "expo.out" }, t + 0.08 + i * 0.12));
+          } else {
+            // glitch: RGB-split ghosts jitter, then lock in
+            lineEls.forEach((l) => {
+              [T.accent, T.accent2].forEach((c, k) => {
+                const g = l.cloneNode(true); g.className = "num abs"; g.style.color = c; g.style.left = "0"; g.style.top = l.offsetTop + "px";
+                g.style.mixBlendMode = LIGHT ? "multiply" : "screen"; box.style.position = "relative"; box.appendChild(g);
+                const d = k ? -1 : 1;
+                tl.fromTo(g, { opacity: 0.9, x: 0 }, { keyframes: [{ x: 18 * d, duration: 0.06 }, { x: -10 * d, duration: 0.06 }, { x: 26 * d, duration: 0.05 }, { x: -6 * d, duration: 0.06 }, { x: 0, opacity: 0, duration: 0.12 }] }, t + 0.05);
+              });
+            });
+            tl.fromTo(box, { opacity: 0 }, { opacity: 1, duration: 0.05, repeat: 4, yoyo: true }, t + 0.05); // odd repeat count ends visible
+          }
+          tl.from(col.children[0], { opacity: 0, y: -40, duration: 0.5 }, t + 0.15);
+          tl.from(q, { opacity: 0, x: -60, duration: 0.5 }, t + 0.7);
+        };
+      }
+
+      function buildViz(kindV, parent, buy, sell, top) {
+        const share = buy / ((buy + sell) || 1);
+        const wrap = place(el("div", "abs", parent), { left: 80, top, width: 920, height: 500 });
+        if (kindV === "bars") {
+          const max = Math.max(buy, sell) || 1;
+          const bars = [[buy, POS, "BUY"], [sell, NEG, "SELL"]].map(([val, c, lab], i) => {
+            const x = 150 + i * 360;
+            const h = 360 * (val / max);
+            const b = place(el("div", "bar-v", wrap), { left: x, width: 260, height: h, bottom: 70, background: c });
+            const t = place(el("div", "abs", wrap, fmt(val)), { left: x - 50, width: 360, textAlign: "center", bottom: 90 + h, fontSize: 44, fontWeight: 800 });
+            place(el("div", "abs muted", wrap, lab), { left: x, width: 260, textAlign: "center", bottom: 10, fontSize: 30, fontWeight: 700, letterSpacing: "0.14em" });
+            return [b, t];
+          });
+          return (t) => { bars.forEach(([b, txt], i) => { tl.from(b, { scaleY: 0, duration: 0.9, ease: "power4.out" }, t + i * 0.18); tl.from(txt, { opacity: 0, y: 30, duration: 0.4 }, t + 0.5 + i * 0.18); }); };
+        }
+        if (kindV === "donut") {
+          const s = sv("svg", { width: 440, height: 440, viewBox: "0 0 440 440" }, wrap);
+          s.style.position = "absolute"; s.style.left = "0"; s.style.top = "20px";
+          const r = 180, circ = 2 * Math.PI * r;
+          sv("circle", { cx: 220, cy: 220, r, fill: "none", stroke: NEG, "stroke-width": 48, "stroke-opacity": 0.9 }, s);
+          const arc = sv("circle", { cx: 220, cy: 220, r, fill: "none", stroke: POS, "stroke-width": 48, "stroke-linecap": "round", transform: "rotate(-90 220 220)", "stroke-dasharray": (circ * share).toFixed(1) + " " + circ.toFixed(1) }, s);
+          const pct = place(el("div", "abs disp", wrap, Math.round(share * 100) + "%"), { left: 0, top: 160, width: 440, textAlign: "center", fontSize: 130 });
+          place(el("div", "abs muted", wrap, "BUY SHARE"), { left: 0, top: 300, width: 440, textAlign: "center", fontSize: 26, fontWeight: 700, letterSpacing: "0.14em" });
+          const leg = place(el("div", "abs", wrap), { left: 500, top: 110, width: 420 });
+          [["BUY", buy, "pos"], ["SELL", sell, "neg"]].forEach(([l, val, c]) => {
+            const row = el("div", "", leg); row.style.marginBottom = "34px";
+            place(el("div", "muted", row, l), { fontSize: 26, fontWeight: 700, letterSpacing: "0.14em" });
+            place(el("div", c, row, fmt(val)), { fontSize: 52, fontWeight: 800 });
+          });
+          return (t) => {
+            tl.from(arc, { attr: { "stroke-dasharray": "0 " + circ.toFixed(1) }, duration: 1.2, ease: "power2.inOut" }, t);
+            tl.from(s, { rotation: -120, scale: 0.6, opacity: 0, duration: 0.8, ease: "back.out(1.5)", transformOrigin: "50% 50%" }, t);
+            tl.from([pct, leg], { opacity: 0, y: 30, duration: 0.5, stagger: 0.15 }, t + 0.6);
+          };
+        }
+        if (kindV === "meter") {
+          const s = sv("svg", { width: 920, height: 520, viewBox: "0 0 920 520" }, wrap);
+          s.style.position = "absolute"; s.style.left = "0"; s.style.top = "0";
+          const defs = sv("defs", {}, s);
+          const lg = sv("linearGradient", { id: "mg", x1: "0", x2: "1", y1: "0", y2: "0" }, defs);
+          sv("stop", { offset: "0", "stop-color": NEG }, lg); sv("stop", { offset: "0.5", "stop-color": T.muted }, lg); sv("stop", { offset: "1", "stop-color": POS }, lg);
+          sv("path", { d: "M110 440 A350 350 0 0 1 810 440", fill: "none", stroke: "url(#mg)", "stroke-width": 54, "stroke-linecap": "round" }, s);
+          for (let i = 0; i <= 10; i++) {
+            const a = Math.PI - (i / 10) * Math.PI;
+            sv("line", { x1: 460 + 290 * Math.cos(a), y1: 440 - 290 * Math.sin(a), x2: 460 + 262 * Math.cos(a), y2: 440 - 262 * Math.sin(a), stroke: T.ink, "stroke-width": i % 5 ? 3 : 6, "stroke-opacity": 0.6 }, s);
+          }
+          const needle = sv("g", { transform: "rotate(-90 460 440)" }, s);
+          sv("line", { x1: 460, y1: 440, x2: 460, y2: 150, stroke: T.ink, "stroke-width": 12, "stroke-linecap": "round" }, needle);
+          sv("circle", { cx: 460, cy: 440, r: 26, fill: T.accent }, s);
+          const label = place(el("div", "abs", wrap), { left: 0, top: 470, width: 920, textAlign: "center" });
+          place(el("span", "disp " + (share >= 0.5 ? "pos" : "neg"), label, Math.round(share * 100) + "% "), { fontSize: 76 });
+          place(el("span", "muted", label, "OF TURNOVER WAS BUYING"), { fontSize: 28, fontWeight: 700, letterSpacing: "0.12em" });
+          place(el("div", "abs muted", wrap, "SELL"), { left: 60, top: 400, fontSize: 26, fontWeight: 700 });
+          place(el("div", "abs muted", wrap, "BUY"), { left: 800, top: 400, fontSize: 26, fontWeight: 700 });
+          return (t) => {
+            const ang = { a: -90 };
+            tl.to(ang, { a: -90 + 180 * share, duration: 1.4, ease: "elastic.out(1, 0.55)", onUpdate: () => needle.setAttribute("transform", "rotate(" + ang.a.toFixed(2) + " 460 440)") }, t + 0.1);
+            tl.from(s, { opacity: 0, y: 60, duration: 0.5 }, t);
+            tl.from(label, { opacity: 0, y: 30, duration: 0.5 }, t + 0.8);
+          };
+        }
+        // waffle: 100 squares, green = buy share of turnover
+        const greens = Math.round(share * 100), sqs = [];
+        for (let i = 0; i < 100; i++) {
+          const q = place(el("div", "sq", wrap), { left: 10 + (i % 10) * 48, top: 10 + Math.floor(i / 10) * 48, background: i < greens ? POS : NEG, opacity: i < greens ? 1 : 0.75 });
+          sqs.push(q);
+        }
+        const side = place(el("div", "abs", wrap), { left: 540, top: 60, width: 380 });
+        place(el("div", "disp pos", side, greens + "%"), { fontSize: 120 });
+        place(el("div", "muted", side, "OF EVERY ₹100 TRADED WAS BUYING"), { fontSize: 26, fontWeight: 700, letterSpacing: "0.08em", lineHeight: 1.4, marginTop: 10 });
+        return (t) => {
+          tl.from(sqs, { scale: 0, duration: 0.25, ease: "back.out(2)", stagger: { each: 0.008, from: "start", grid: [10, 10] } }, t);
+          tl.from(side, { opacity: 0, x: 60, duration: 0.5 }, t + 0.6);
+        };
+      }
+
+      function buildSide(sc, node) {
+        const who = sc.who, buy = v[who + "_buy"], sell = v[who + "_sell"], net = v[who + "_net"];
+        const [name, full, ic] = NAMES[who];
+        const big = place(el("div", "bigword", node.shk, net >= 0 ? "BOUGHT" : "SOLD"), { left: -40, top: 100, fontSize: 430 });
+        const head = place(el("div", "abs", node.shk), { left: 80, top: 230, width: 920 });
+        const row = el("div", "", head); row.style.display = "flex"; row.style.alignItems = "center"; row.style.gap = "22px";
+        icon(ic, row, 84);
+        el("div", "kicker", row, full);
+        const h = heading(head, name, 230); h.style.marginTop = "18px";
+        const nb = place(el("div", "abs", node.shk), { left: 80, top: 610, width: 920 });
+        const n = numEl(nb, net, 150);
+        const pill = el("div", "pill " + sent(net), nb, net >= 0 ? "▲ NET BUYERS" : "▼ NET SELLERS"); pill.style.marginTop = "22px";
+        const animViz = buildViz(sc.viz, node.shk, buy, sell, 930);
+        return (t) => {
+          tl.fromTo(big, { x: 120 }, { x: -160, duration: sc.dur, ease: "none" }, t);
+          tl.from(row, { opacity: 0, x: -50, duration: 0.5 }, t + 0.15);
+          tl.from(h, { opacity: 0, y: 80, duration: 0.6, ease: "expo.out" }, t + 0.25);
+          tl.from(n, { opacity: 0, scale: 0.7, duration: 0.45, ease: "back.out(1.8)", transformOrigin: "0% 50%" }, t + 0.5);
+          countUp(n, net, t + 0.5, 1.1);
+          shake(node.shk, t + 1.6, 9);
+          tl.from(pill, { opacity: 0, scale: 0.5, duration: 0.4, ease: "back.out(2)" }, t + 1.55);
+          animViz(t + 0.9);
+        };
+      }
+
+      function buildFaceoff(sc, node) {
+        const head = heading(node.shk, "FII vs DII", 210, { position: "absolute", left: 80, top: 250 });
+        const comb = v.fii_net + v.dii_net;
+        const maxAbs = Math.max(Math.abs(v.fii_net), Math.abs(v.dii_net), Math.abs(comb)) || 1;
+        let anim;
+        if (sc.viz === "bubbles") {
+          const items = [["FII", v.fii_net, 290], ["DII", v.dii_net, 790]].map(([lab, val, cx]) => {
+            const r = 90 + 150 * Math.sqrt(Math.abs(val) / maxAbs);
+            const c = place(el("div", "abs", node.shk), { left: cx - r, top: 850 - r, width: 2 * r, height: 2 * r, borderRadius: "50%",
+              background: (val >= 0 ? POS : NEG) + "33", border: "6px solid " + (val >= 0 ? POS : NEG), display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" });
+            place(el("div", "disp", c, lab), { fontSize: 90 });
+            place(el("div", sent(val), c, signed(val)), { fontSize: Math.min(40, (2 * r - 40) / 9), fontWeight: 800, whiteSpace: "nowrap" });
+            return c;
+          });
+          const vs = place(el("div", "abs disp", node.shk, "VS"), { left: 470, top: 800, width: 140, textAlign: "center", fontSize: 90, color: T.accent });
+          anim = (t) => { tl.from(items, { scale: 0, duration: 0.6, ease: "back.out(1.7)", stagger: 0.2 }, t + 0.3); tl.from(vs, { scale: 3, opacity: 0, duration: 0.35, ease: "power4.in" }, t + 0.8); shake(node.shk, t + 1.15, 12); };
+        } else {
+          const axis = place(el("div", "abs", node.shk), { left: 538, top: 560, width: 4, height: 700, background: T.muted, opacity: 0.6 });
+          const rows = [["FII", v.fii_net], ["DII", v.dii_net], ["COMBINED", comb]].map(([lab, val], i) => {
+            const y = 600 + i * 230, w = 440 * Math.abs(val) / maxAbs;
+            const txt = place(el("div", "abs", node.shk), { left: 80, top: y, width: 920, textAlign: "center", fontSize: 40, fontWeight: 800 });
+            el("span", "muted", txt, lab + "  ");
+            el("span", sent(val), txt, signed(val));
+            const b = place(el("div", "abs", node.shk), { top: y + 70, height: 80, width: w, borderRadius: 16,
+              left: val >= 0 ? 540 : 540 - w, background: i === 2 ? "linear-gradient(90deg," + T.accent + "," + T.accent2 + ")" : (val >= 0 ? POS : NEG), transformOrigin: val >= 0 ? "0% 50%" : "100% 50%" });
+            return [txt, b];
+          });
+          anim = (t) => { tl.from(axis, { scaleY: 0, duration: 0.5 }, t + 0.2); rows.forEach(([txt, b], i) => { tl.from(b, { scaleX: 0, duration: 0.8, ease: "power4.out" }, t + 0.4 + i * 0.3); tl.from(txt, { opacity: 0, y: 20, duration: 0.4 }, t + 0.35 + i * 0.3); }); };
+        }
+        let combEl = null;
+        if (sc.viz === "bubbles") {
+          combEl = place(el("div", "abs card", node.shk), { left: 80, top: 1200, width: 920, padding: "34px 44px" });
+          place(el("div", "muted", combEl, "COMBINED INSTITUTIONAL NET"), { fontSize: 28, fontWeight: 700, letterSpacing: "0.12em" });
+          const cn = numEl(combEl, comb, 96);
+          countUp(cn, comb, sc.start + 1.2, 0.9);
+        }
+        return (t) => {
+          tl.from(head, { opacity: 0, scale: 1.4, duration: 0.5, ease: "expo.out" }, t + 0.05);
+          anim(t);
+          if (combEl) tl.from(combEl, { opacity: 0, y: 60, duration: 0.5 }, t + 1.1);
+        };
+      }
+
+      function buildTakeaway(sc, node) {
+        const idx = place(el("div", "bigword", node.shk, "0" + sc.idx), { left: 30, top: 140, fontSize: 560, opacity: 0.12 });
+        const box = place(el("div", "abs", node.shk), { left: 80, top: 470, width: 920 });
+        const ic = icon(sc.icon, box, 130);
+        place(el("div", "kicker", box, (P.takeaway_label || "KEY TAKEAWAY") + " · " + sc.idx + "/" + sc.of), { marginTop: 36 });
+        const txt = el("div", "", box);
+        const base = sc.text.length > 34 ? 84 : 100;
+        place(txt, { marginTop: 24, fontSize: Math.round(base * (P.fonts.body === "PoppinsL" ? 0.92 : 1)), fontWeight: 800, lineHeight: 1.12, fontFamily: "var(--body)" });
+        const words = sc.text.split(" ").map((w, i) => {
+          const s = el("span", "word", txt, w + " ");
+          if (/[₹%\d]/.test(w)) { s.style.color = T.accent; }
+          return s;
+        });
+        const line = place(el("div", "", box), { marginTop: 36, width: 320, height: 12, borderRadius: 6, background: "linear-gradient(90deg," + T.accent + "," + T.accent2 + ")", transformOrigin: "0% 50%" });
+        return (t) => {
+          tl.fromTo(idx, { y: 80, opacity: 0 }, { y: -40, opacity: 0.12, duration: sc.dur, ease: "none" }, t);
+          tl.from(ic, { scale: 0, rotation: -40, duration: 0.5, ease: "back.out(2)", transformOrigin: "50% 50%" }, t + 0.1);
+          tl.from(box.children[1], { opacity: 0, x: -40, duration: 0.4 }, t + 0.2);
+          tl.from(words, { opacity: 0, y: 40, duration: 0.35, stagger: 0.07 }, t + 0.35);
+          tl.from(line, { scaleX: 0, duration: 0.6 }, t + 0.35 + words.length * 0.07);
+        };
+      }
+
+      function buildOutro(sc, node) {
+        const col = el("div", "center-col", node.shk);
+        col.style.alignItems = "center"; col.style.textAlign = "center"; col.style.gap = "30px";
+        const bell = icon("bell", col, 150);
+        const h = heading(col, "Daily FII / DII Data", 150);
+        const pill = place(el("div", "pill", col, "FOLLOW  " + v.handle), { background: T.accent, color: T.bg, fontSize: 44, padding: "20px 44px" });
+        place(el("div", "muted", col, "Source: NSE provisional data · Not investment advice"), { fontSize: 28 });
+        return (t) => {
+          tl.from(bell, { scale: 0, duration: 0.5, ease: "back.out(2)", transformOrigin: "50% 20%" }, t + 0.1);
+          tl.to(bell, { keyframes: [{ rotation: 18, duration: 0.1 }, { rotation: -14, duration: 0.1 }, { rotation: 10, duration: 0.1 }, { rotation: -6, duration: 0.1 }, { rotation: 0, duration: 0.1 }], transformOrigin: "50% 10%" }, t + 0.6);
+          tl.from(h, { opacity: 0, y: 60, duration: 0.5 }, t + 0.25);
+          tl.from(pill, { opacity: 0, scale: 0.6, duration: 0.45, ease: "back.out(2)" }, t + 0.5);
+          tl.from(col.lastChild, { opacity: 0, duration: 0.4 }, t + 0.8);
+        };
+      }
+
+      // ---------- camera moves (one per scene) ----------
+      function camera(kindC, cam, t, dur) {
+        const e = "sine.inOut";
+        if (kindC === "pushin") tl.fromTo(cam, { scale: 1 }, { scale: 1.1, duration: dur, ease: e }, t);
+        else if (kindC === "pullout") tl.fromTo(cam, { scale: 1.14 }, { scale: 1, duration: dur, ease: e }, t);
+        else if (kindC === "panL") tl.fromTo(cam, { x: 50, scale: 1.05 }, { x: -50, scale: 1.05, duration: dur, ease: e }, t);
+        else if (kindC === "panR") tl.fromTo(cam, { x: -50, scale: 1.05 }, { x: 50, scale: 1.05, duration: dur, ease: e }, t);
+        else if (kindC === "tilt") tl.fromTo(cam, { rotationX: 16, y: 60, transformPerspective: 1400 }, { rotationX: 0, y: 0, transformPerspective: 1400, duration: dur * 0.7, ease: "power2.out" }, t);
+        else if (kindC === "orbit") tl.fromTo(cam, { rotationY: -14, transformPerspective: 1600, scale: 1.04 }, { rotationY: 8, transformPerspective: 1600, scale: 1.04, duration: dur, ease: e }, t);
+        else if (kindC === "dutch") tl.fromTo(cam, { rotation: -3, scale: 1.08 }, { rotation: 1.5, scale: 1.04, duration: dur, ease: e }, t);
+        else if (kindC === "crane") tl.fromTo(cam, { y: 90, scale: 1.06 }, { y: -40, scale: 1.06, duration: dur, ease: e }, t);
+      }
+
+      // ---------- transitions between scenes ----------
+      function transition(kindT, prev, next, t) {
+        const D = 0.5;
+        tl.set(next.s, { visibility: "visible" }, t);
+        if (kindT === "whip") {
+          tl.fromTo(prev.s, { x: 0, filter: "blur(0px)" }, { x: -1080, filter: "blur(16px)", duration: D, ease: "power3.in", immediateRender: false }, t);
+          tl.fromTo(next.s, { x: 1080, filter: "blur(16px)" }, { x: 0, filter: "blur(0px)", duration: D, ease: "power3.out", immediateRender: false }, t + 0.15);
+        } else if (kindT === "zoom") {
+          tl.fromTo(prev.s, { scale: 1, opacity: 1 }, { scale: 2.2, opacity: 0, duration: D, ease: "power2.in", immediateRender: false }, t);
+          tl.fromTo(next.s, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: D + 0.1, ease: "power3.out", immediateRender: false }, t + 0.15);
+        } else if (kindT === "slide") {
+          tl.fromTo(prev.s, { y: 0 }, { y: -1920, duration: D + 0.1, ease: "power3.inOut", immediateRender: false }, t);
+          tl.fromTo(next.s, { y: 1920 }, { y: 0, duration: D + 0.1, ease: "power3.inOut", immediateRender: false }, t);
+        } else if (kindT === "flip") {
+          tl.fromTo(prev.s, { rotationY: 0, transformPerspective: 1800 }, { rotationY: -90, transformPerspective: 1800, duration: 0.28, ease: "power2.in", immediateRender: false }, t);
+          tl.fromTo(next.s, { rotationY: 90, transformPerspective: 1800 }, { rotationY: 0, transformPerspective: 1800, duration: 0.32, ease: "power2.out", immediateRender: false }, t + 0.28);
+          tl.set(next.s, { visibility: "hidden" }, t); tl.set(next.s, { visibility: "visible" }, t + 0.28);
+        } else if (kindT === "iris") {
+          tl.fromTo(next.s, { clipPath: "circle(0% at 50% 45%)" }, { clipPath: "circle(120% at 50% 45%)", duration: D + 0.2, ease: "power2.inOut", immediateRender: false }, t);
+        } else { // flash cut
+          tl.to("#flash", { keyframes: [{ opacity: LIGHT ? 0.3 : 0.42, duration: 0.05 }, { opacity: 0, duration: 0.3 }] }, t);
+        }
+        tl.set(prev.s, { visibility: "hidden" }, kindT === "cut" ? t : t + D + 0.2);
+      }
+
+      const builders = { hook: buildHook, side: buildSide, faceoff: buildFaceoff, takeaway: buildTakeaway, outro: buildOutro };
+      const nodes = [];
+      P.scenes.forEach((sc, i) => {
+        const node = shell(i);
+        nodes.push(node);
+        const animIn = builders[sc.type](sc, node);
+        const t = sc.start;
+        if (i === 0) tl.set(node.s, { visibility: "visible" }, 0);
+        else transition(sc.transition, nodes[i - 1], node, t);
+        camera(sc.camera, node.cam, t, sc.dur + 0.6);
+        animIn(i === 0 ? t : t + 0.2);
+        lightFx.forEach((fx) => fx(t));
+      });
+
+      // HUD
+      tl.fromTo("#progress", { scaleX: 0 }, { scaleX: 1, duration: TOTAL, ease: "none" }, 0);
+      tl.to("#tag i", { opacity: 0.2, duration: 0.5, repeat: Math.max(0, Math.floor(TOTAL / 0.5) - 1), yoyo: true, ease: "sine.inOut" }, 0);
+      tl.to({}, { duration: 0.01 }, TOTAL - 0.01);
 
       window.__timelines = window.__timelines || {};
       window.__timelines["main"] = tl;

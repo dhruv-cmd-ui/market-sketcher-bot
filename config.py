@@ -46,6 +46,11 @@ YOUTUBE_PRIVACY_STATUS = os.getenv("YOUTUBE_PRIVACY_STATUS", "public")
 YOUTUBE_CATEGORY_ID = os.getenv("YOUTUBE_CATEGORY_ID", "25")  # News & Politics
 YOUTUBE_CHANNEL_TAG = os.getenv("YOUTUBE_CHANNEL_TAG", "Market Sketch Book")  # added to every Short
 
+# Stock-footage backgrounds for the FII/DII Short (all optional; see stock_media.py).
+# Without any of them the Short uses its animated backgrounds.
+PIXABAY_API_KEY = os.getenv("PIXABAY_API_KEY", "")  # https://pixabay.com/api/docs/
+PEXELS_API_KEY = os.getenv("PEXELS_API_KEY", "")    # https://www.pexels.com/api/
+
 # --- Branding ---
 # Telegram cards point to the Telegram channel; Reels go to Instagram/Facebook.
 CARD_HANDLE = os.getenv("CARD_HANDLE", "@wealthandworkflow")

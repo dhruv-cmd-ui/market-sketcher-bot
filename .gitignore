@@ -12,3 +12,7 @@ reels/*/renders/
 reels/*/assets/bg_*.jpg
 *.log.*
 scripts/__pycache__/
+
+# Stock clips are licensed for use, not redistribution: never commit them (repo is public)
+assets/stock_footage/*
+!assets/stock_footage/README.txt
