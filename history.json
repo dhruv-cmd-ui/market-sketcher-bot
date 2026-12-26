@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-december-21-experts-see-pullback-towards-26-000-lupin-l-t-top-stocks-to-buy-11797610327893.html",
-    "https://www.livemint.com/market/micron-shares-crash-11-after-sales-outlook-fails-to-impress-investors-why-are-nvidia-amd-and-other-ai-stocks-falling-11797608025612.html",
     "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-snap-2-week-winning-streak-as-crude-prices-rise-can-2026-returns-turn-positive-11797601340414.html",
     "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
     "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-trade-deal-lifts-exporters-but-benchmarks-post-weekly-loss-11797596200371.html",
@@ -499,15 +497,16 @@
     "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
     "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
     "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
-    "Lu Wang"
+    "Lu Wang",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+    "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-chola-finance-hindustan-zinc-divis-lab-by-sumeet-bagadia-targets-stop-loss-market-prediction-11798283018799.html"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
     "date": "2026-12-26",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Indian investors feel the heat of Wall Street's AI reversal amid selloff",
     "Best 3 stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
     "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
     "India's $814 billion stock market comeback faces fresh tests in 2027",
@@ -586,7 +585,8 @@
     "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
     "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
     "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-    "A year of market shocks leaves Wall Street split on 2027 trades"
+    "A year of market shocks leaves Wall Street split on 2027 trades",
+    "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction"
   ],
   "reels_posted": {
     "date": "2026-12-24",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798263025.3015585,
+    "fetched_at": 1798286048.3059604,
     "symbols": [
       "adanipower",
       "cgcl",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798263407.7176309
+  "last_news_post_ts": 1798286096.6601546
 }
