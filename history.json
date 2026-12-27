@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/national-fertilizers-shares-spike-13-on-10-382-cr-capex-plan-for-new-unit-126121800266_1.html",
-    "https://www.business-standard.com/markets/news/ashish-kacholia-portfolio-stock-shaily-engineering-soars-6-here-s-why-126121800214_1.html",
     "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
     "https://www.business-standard.com/markets/news/crude-oil-outlook-oversold-signals-trigger-recovery-despite-bearish-fundamentals-126121800227_1.html",
     "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html",
@@ -499,15 +497,16 @@
     "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
     "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
     "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+    "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
     "date": "2026-12-27",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Retail investors give SAIL OFS a miss; issue subscribed 16.5%",
     "India's $814 billion stock market comeback faces fresh tests in 2027",
     "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss",
     "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
@@ -586,7 +585,8 @@
     "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
     "A year of market shocks leaves Wall Street split on 2027 trades",
     "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
-    "Flat market, wild year: The lesson 2026 offers for 2027"
+    "Flat market, wild year: The lesson 2026 offers for 2027",
+    "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027"
   ],
   "reels_posted": {
     "date": "2026-12-24",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798348750.366098,
+    "fetched_at": 1798372786.6044638,
     "symbols": [
       "adanipower",
       "cgcl",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798349067.024111
+  "last_news_post_ts": 1798373105.1869783
 }
