@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
     "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html"
   ],
-  "last_fii_dii_post_date": "2026-12-24",
+  "last_fii_dii_post_date": "2026-12-28",
   "news_posted": {
     "date": "2026-12-28",
     "count": 3
@@ -589,13 +589,13 @@
     "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December"
   ],
   "reels_posted": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-28",
   "nse_holidays": {
     "year": 2026,
-    "fetched_on": "2026-12-10",
+    "fetched_on": "2026-12-25",
     "source": "NSE",
     "dates": [
       "2026-01-15",
@@ -654,8 +654,72 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 1,
+  "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798459983.4419723
+  "last_news_post_ts": 1798459983.4419723,
+  "fii_dii_log": [
+    {
+      "date": "2026-12-28",
+      "fii_net": 1297.94,
+      "dii_net": -441.85
+    }
+  ],
+  "fii_variant_index": 1,
+  "fii_last_style": {
+    "theme": [
+      "sunset",
+      null
+    ],
+    "font": [
+      3,
+      null
+    ],
+    "n_takeaways": [
+      2
+    ],
+    "order": [
+      "fii"
+    ],
+    "viz_a": [
+      "donut"
+    ],
+    "faceoff_pos": [
+      "before_outro"
+    ],
+    "hook": [
+      "slam"
+    ],
+    "faceoff_viz": [
+      "bubbles"
+    ],
+    "camera0": [
+      "panL"
+    ],
+    "music": [
+      "music_2.wav",
+      null
+    ],
+    "text_style": [
+      "marker",
+      null
+    ],
+    "num_style": [
+      "glow"
+    ],
+    "bg": [
+      "bokeh",
+      null
+    ],
+    "lighting": [
+      "spot",
+      null
+    ],
+    "takeaway_label": [
+      "DATA POINT"
+    ],
+    "stock_query": [
+      "money counting"
+    ]
+  }
 }
