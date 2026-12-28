@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
     "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms",
@@ -499,15 +497,16 @@
     "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
     "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
-    "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html"
+    "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+    "https://www.business-standard.com/markets/news/auto-ancillary-stocks-lumax-sharda-motor-gabriel-india-rally-up-to-9-126122800494_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-28",
   "news_posted": {
     "date": "2026-12-28",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
     "Sebi explores pre-IPO trading framework to safeguard public listings",
     "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
     "MCX gold prices in India fall for third day, down  \u20b92,000 per 10 grams. Is  \u20b91.23 lakh the next crucial support?",
@@ -586,7 +585,8 @@
     "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
     "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
     "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
-    "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December"
+    "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
+    "Auto ancillary stocks Lumax, Sharda Motor, Gabriel India rally up to 9%"
   ],
   "reels_posted": {
     "date": "2026-12-28",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798459921.8892362,
+    "fetched_at": 1798463806.9955842,
     "symbols": [
       "acevector",
       "canbk",
@@ -657,7 +657,7 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798459983.4419723,
+  "last_news_post_ts": 1798464169.4626617,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
