@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
-    "https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html",
-    "https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html",
-    "https://www.livemint.com/market/stock-market-news/ril-shareholding-did-you-know-mukesh-ambani-nita-ambani-children-own-just-0-12-stake-each-in-reliance-industries-11797682688793.html",
-    "https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html",
-    "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html",
     "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html",
     "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html",
     "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html",
@@ -499,15 +492,21 @@
     "https://www.business-standard.com/markets/news/global-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow-126122800058_1.html",
     "https://www.business-standard.com/markets/news/stocks-to-buy-lic-housing-hyundai-choice-broking-s-sachin-gupta-shares-3-trading-ideas-126122800069_1.html",
     "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
-    "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html"
+    "https://www.business-standard.com/markets/news/bank-of-india-shares-fall-5-after-cyber-incident-bank-flags-data-breach-126122800496_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
+    "https://www.business-standard.com/markets/commodities/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions-126122800078_1.html",
+    "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+    "https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html",
+    "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms"
   ],
   "last_fii_dii_post_date": "2026-12-28",
   "news_posted": {
     "date": "2026-12-28",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
     "MCX gold prices in India fall for third day, down  \u20b92,000 per 10 grams. Is  \u20b91.23 lakh the next crucial support?",
     "Swiggy share price jumps 22% in 5 sessions; will this rally continue? Expert view, target price, stop-loss",
     "Why is Rico Auto Industries share price rising today? Auto ancillary stock zooms 12% - Check technical targets, outlook",
@@ -586,7 +585,8 @@
     "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
     "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
     "Auto ancillary stocks Lumax, Sharda Motor, Gabriel India rally up to 9%",
-    "Bank of India shares fall 5% after cyber incident after likely data breach"
+    "Bank of India shares fall 5% after cyber incident after likely data breach",
+    "Contra funds: Smart contrarian bet or value trap? 6 things to know"
   ],
   "reels_posted": {
     "date": "2026-12-28",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798468066.20032,
+    "fetched_at": 1798471938.4440613,
     "symbols": [
       "acevector",
       "canbk",
@@ -657,7 +657,7 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798468278.835426,
+  "last_news_post_ts": 1798471964.6648839,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
