@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
     "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
     "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms",
@@ -499,15 +498,15 @@
     "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
     "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
-    "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms"
+    "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+    "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
     "date": "2026-12-28",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
     "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
     "Sebi explores pre-IPO trading framework to safeguard public listings",
     "MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here",
@@ -586,7 +585,8 @@
     "Flat market, wild year: The lesson 2026 offers for 2027",
     "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
     "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
-    "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock"
+    "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
+    "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December"
   ],
   "reels_posted": {
     "date": "2026-12-24",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798455728.2622392,
+    "fetched_at": 1798459921.8892362,
     "symbols": [
       "acevector",
       "canbk",
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798456057.8812745
+  "last_news_post_ts": 1798459983.4419723
 }
