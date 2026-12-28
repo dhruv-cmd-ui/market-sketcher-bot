@@ -1,24 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/sensex-at-100-000-nifty-at-30-000-in-2027-possible-says-icici-direct-126121800241_1.html",
-    "https://www.business-standard.com/markets/news/crude-oil-outlook-oversold-signals-trigger-recovery-despite-bearish-fundamentals-126121800227_1.html",
-    "https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html",
-    "https://www.business-standard.com/markets/news/options-repricing-boost-bse-shares-zoom-6-mofsl-ups-target-price-nse-hits-new-high-126121800163_1.html",
-    "https://www.business-standard.com/markets/news/oyo-shares-off-to-a-steady-start-list-at-nearly-4-premium-over-ipo-price-126121800168_1.html",
-    "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-    "https://www.livemint.com/market/clo-mixes-private-credit-syndicated-debt-in-first-for-us-market-11797624715400.html",
-    "https://www.livemint.com/market/wall-st-rises-as-megacaps-financials-offset-micron-warning-impact-11797622250549.html",
-    "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
-    "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
-    "https://www.livemint.com/market/russia-says-trading-curbs-will-limit-impact-of-us-banks-share-sales-11797619401327.html",
-    "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html",
-    "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html",
-    "https://www.livemint.com/market/stock-market-news/lt-finance-stock-up-247-in-5-yrs-icici-securities-sees-39-upside-in-this-nbfc-stock-should-you-buy-target-pri-11797612694716.html",
-    "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
-    "https://www.livemint.com/market/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan-11797648796041.html",
-    "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html",
     "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
     "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
     "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
@@ -499,15 +480,33 @@
     "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
     "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-rvnl-ireda-shares-in-focus-on-monday-dec-28-full-list-here-11798421352980.html",
+    "https://www.livemint.com/market/stock-market-news/not-the-us-korea-or-taiwan-bulgarias-sofix-surges-95-to-become-the-worlds-best-performing-stock-index-11798384110484.html",
+    "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+    "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html",
+    "https://www.livemint.com/market/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-11798380076788.html",
+    "https://www.livemint.com/market/stock-market-news/indusind-bank-shares-jump-17-in-2026-set-to-end-2-year-slump-whats-driving-recovery-and-how-much-upside-ahead-11798374136677.html",
+    "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html",
+    "https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html",
+    "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
+    "https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html",
+    "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
+    "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
+    "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
+    "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
-    "date": "2026-12-27",
-    "count": 2
+    "date": "2026-12-28",
+    "count": 1
   },
   "recent_titles": [
-    "India's $814 billion stock market comeback faces fresh tests in 2027",
     "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss",
     "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
     "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
@@ -586,13 +585,14 @@
     "A year of market shocks leaves Wall Street split on 2027 trades",
     "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
     "Flat market, wild year: The lesson 2026 offers for 2027",
-    "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027"
+    "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+    "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz"
   ],
   "reels_posted": {
     "date": "2026-12-24",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-27",
+  "meta_token_checked_on": "2026-12-28",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-12-10",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798372786.6044638,
+    "fetched_at": 1798436998.6764758,
     "symbols": [
-      "adanipower",
-      "cgcl",
+      "acevector",
+      "anjalilab",
+      "canbk",
       "dharan",
-      "gmdcltd",
+      "elitecon",
+      "gatech",
       "gtlinfra",
-      "hcc",
       "idea",
       "inoxwind",
-      "jublingrea",
-      "mmtc",
+      "jppower",
+      "moneyview",
       "motisons",
+      "navkarurb",
       "olaelec",
       "pcjeweller",
       "prismoyo",
-      "sagility",
-      "shalpaints",
       "suzlon",
-      "tatsilv",
-      "tvsscs",
+      "swiggy",
+      "tatagold",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798373105.1869783
+  "last_news_post_ts": 1798437195.6778603
 }
