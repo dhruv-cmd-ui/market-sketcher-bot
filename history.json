@@ -1,7 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html",
-    "https://www.livemint.com/market/wall-street-regulator-scraps-equities-trade-through-rule-11797638701533.html",
     "https://www.business-standard.com/markets/cryptocurrency/fake-startup-cita-lab-linked-to-record-6-3-billion-binance-crypto-heist-126121900091_1.html",
     "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms",
@@ -499,15 +497,16 @@
     "https://www.business-standard.com/world-news/coinbase-hit-by-hack-as-attackers-steal-small-amount-of-corporate-cash-126122700094_1.html",
     "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
     "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html",
-    "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html"
+    "https://www.business-standard.com/markets/news/yes-bank-share-price-spikes-5-as-lender-weighs-fundraise-amid-smbc-stake-hike-buzz-126122800176_1.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+    "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms"
   ],
   "last_fii_dii_post_date": "2026-12-24",
   "news_posted": {
     "date": "2026-12-28",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Swiggy shares dip 4% after three straight sessions of gains; opportunity to buy? Experts' views, target price, stop-loss",
     "Gold outlook 2027: Can the yellow metal bounce back after a disappointing 2026?",
     "MCX to launch Natural Gas Lite futures on Dec 21, expand energy offerings",
     "Sebi explores pre-IPO trading framework to safeguard public listings",
@@ -586,7 +585,8 @@
     "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
     "Flat market, wild year: The lesson 2026 offers for 2027",
     "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-    "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz"
+    "YES Bank spikes 5% as lender weighs fundraise amid SMBC stake hike buzz",
+    "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock"
   ],
   "reels_posted": {
     "date": "2026-12-24",
@@ -629,27 +629,27 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798436998.6764758,
+    "fetched_at": 1798455728.2622392,
     "symbols": [
       "acevector",
-      "anjalilab",
       "canbk",
-      "dharan",
       "elitecon",
       "gatech",
       "gtlinfra",
       "idea",
       "inoxwind",
       "jppower",
+      "mkjewels",
       "moneyview",
       "motisons",
-      "navkarurb",
       "olaelec",
       "pcjeweller",
       "prismoyo",
+      "sadhnaniq",
       "suzlon",
       "swiggy",
       "tatagold",
+      "tennind",
       "yesbank"
     ]
   },
@@ -657,5 +657,5 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-12",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798437195.6778603
+  "last_news_post_ts": 1798456057.8812745
 }
