@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
@@ -499,15 +498,15 @@
     "https://economictimes.indiatimes.com/markets/stocks/dalal-street-bets-big-on-cybersecurity-but-is-the-rally-running-ahead-of-reality/videoshow/137111732.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-motors-ola-electric-nykaa-rvnl-shares-in-focus-on-tuesday-dec-29-full-list-here-11798507956402.html",
-    "https://www.livemint.com/market/stock-market-news/down-59-in-2026-inox-wind-shares-fall-6-today-on-profit-booking-what-should-investors-do-11798522956249.html"
+    "https://www.livemint.com/market/stock-market-news/down-59-in-2026-inox-wind-shares-fall-6-today-on-profit-booking-what-should-investors-do-11798522956249.html",
+    "https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-jumps-after-the-announcement-of-floor-price-for-qip-issue-check-relevant-date-other-details-11798526649177.html"
   ],
   "last_fii_dii_post_date": "2026-12-28",
   "news_posted": {
     "date": "2026-12-29",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Stocks to watch: Textile stocks, Vodafone Idea, Petronet LNG, UltraTech",
     "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
     "SJVN share price zooms 12% on heavy volumes, clocks biggest single-day rally in months; time to buy or book profit?",
     "Review of Periodic Reporting format for Credit Rating Agencies",
@@ -586,7 +585,8 @@
     "Contra funds: Smart contrarian bet or value trap? 6 things to know",
     "Suzlon Energy share price jumps 7%; renewable energy stock down 40% in 2026: Should you buy or sell? Outlook for 2027",
     "Gold inches higher as investors await Fed minutes for rate clues",
-    "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?"
+    "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
+    "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details"
   ],
   "reels_posted": {
     "date": "2026-12-29",
@@ -629,14 +629,13 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798531272.6483705,
+    "fetched_at": 1798542154.676946,
     "symbols": [
+      "ashokley",
       "bandhanbnk",
       "cupid",
-      "gtlinfra",
       "hcc",
       "hubtown",
-      "hudco",
       "idea",
       "inoxwind",
       "jppower",
@@ -647,9 +646,10 @@
       "pcjeweller",
       "prismoyo",
       "sagility",
+      "sail",
+      "skyways",
       "suzlon",
       "syncomf",
-      "tatsilv",
       "yesbank"
     ]
   },
@@ -657,7 +657,7 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798531353.2523541,
+  "last_news_post_ts": 1798542172.8462946,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
