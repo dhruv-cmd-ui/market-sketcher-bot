@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hcl-tech-adani-ent-nazara-tech-shares-in-focus-on-tuesday-dec-22-full-list-here-11797903283415.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-22-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797900363560.html",
-    "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
     "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-shares-in-focus-as-board-considers-bonus-issue-shares-rebound-over-50-from-march-lows-11797865503422.html",
     "https://www.livemint.com/market/nvidia-gpu-rental-rates-fall-7-4-in-december-blackwell-prices-could-decline-another-48-in-2027-says-jefferies-11797863613769.html",
     "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
@@ -499,15 +496,17 @@
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
-    "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
+    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-shares-struggle-to-stage-year-end-rebound-down-24-in-2026-whats-weighing-on-the-chip-stock-11798556064935.html"
   ],
   "last_fii_dii_post_date": "2026-12-29",
   "news_posted": {
     "date": "2026-12-29",
-    "count": 7
+    "count": 8
   },
   "recent_titles": [
-    "Nifty's next bull run? ICICI Direct flags key signals for 2027",
     "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
     "Jai Balaji Inds jumps 21% on \u20b910K-cr MoU with Maha govt for steel plant",
     "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
@@ -586,7 +585,8 @@
     "Tata Group's 2026 roller coaster:  \u20b93 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
     "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
     "India bonds slide as US debt selloff compounds supply pain",
-    "Advertisement Code for Online Bond Platform Providers (OBPPs)"
+    "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+    "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?"
   ],
   "reels_posted": {
     "date": "2026-12-29",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798558505.798228,
+    "fetched_at": 1798562192.2630484,
     "symbols": [
       "ashokley",
       "bandhanbnk",
@@ -657,7 +657,7 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798558590.8454733,
+  "last_news_post_ts": 1798562457.8055775,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
