@@ -1,9 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
@@ -499,15 +495,18 @@
     "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
-    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html"
+    "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
   ],
   "last_fii_dii_post_date": "2026-12-28",
   "news_posted": {
     "date": "2026-12-29",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Review of Periodic Reporting format for Credit Rating Agencies",
     "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 \u2014 what its 3 scenarios mean for investors",
     "Nifty's next bull run? ICICI Direct flags key signals for 2027",
     "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
@@ -586,7 +585,8 @@
     "Down 59% in 2026! Inox Wind shares fall 6% today on profit booking | What should investors do?",
     "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
     "Tata Group's 2026 roller coaster:  \u20b93 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
-    "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling"
+    "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
+    "India bonds slide as US debt selloff compounds supply pain"
   ],
   "reels_posted": {
     "date": "2026-12-29",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798549883.4507353,
+    "fetched_at": 1798554675.1032667,
     "symbols": [
       "ashokley",
       "bandhanbnk",
@@ -657,7 +657,7 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798549970.9442492,
+  "last_news_post_ts": 1798554872.9381404,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
