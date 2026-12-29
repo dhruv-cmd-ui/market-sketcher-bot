@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
     "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
   ],
-  "last_fii_dii_post_date": "2026-12-28",
+  "last_fii_dii_post_date": "2026-12-29",
   "news_posted": {
     "date": "2026-12-29",
     "count": 6
@@ -590,7 +590,7 @@
   ],
   "reels_posted": {
     "date": "2026-12-29",
-    "count": 1
+    "count": 2
   },
   "meta_token_checked_on": "2026-12-29",
   "nse_holidays": {
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 2,
+  "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1798554872.9381404,
@@ -663,63 +663,71 @@
       "date": "2026-12-28",
       "fii_net": 1297.94,
       "dii_net": -441.85
+    },
+    {
+      "date": "2026-12-29",
+      "fii_net": 4731.02,
+      "dii_net": -2094.09
     }
   ],
-  "fii_variant_index": 1,
+  "fii_variant_index": 2,
   "fii_last_style": {
     "theme": [
+      "violet",
       "sunset",
       null
     ],
     "font": [
+      6,
       3,
       null
     ],
     "n_takeaways": [
-      2
+      1
     ],
     "order": [
-      "fii"
+      "dii"
     ],
     "viz_a": [
-      "donut"
+      "meter"
     ],
     "faceoff_pos": [
-      "before_outro"
+      "after_sides"
     ],
     "hook": [
-      "slam"
+      "type"
     ],
     "faceoff_viz": [
-      "bubbles"
+      "diverge"
     ],
     "camera0": [
-      "panL"
+      "tilt"
     ],
     "music": [
-      "music_2.wav",
-      null
+      "music_3.wav",
+      "music_2.wav"
     ],
     "text_style": [
-      "marker",
-      null
+      "solid",
+      "marker"
     ],
     "num_style": [
-      "glow"
+      "plain"
     ],
     "bg": [
+      "grid3d",
       "bokeh",
       null
     ],
     "lighting": [
-      "spot",
-      null
+      "sweep",
+      "spot"
     ],
     "takeaway_label": [
-      "DATA POINT"
+      "NOTE THIS"
     ],
     "stock_query": [
-      "money counting"
+      "data numbers screen"
     ]
   }
 }
