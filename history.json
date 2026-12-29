@@ -1,8 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hcl-tech-adani-ent-nazara-tech-shares-in-focus-on-tuesday-dec-22-full-list-here-11797903283415.html",
     "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-22-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797900363560.html",
     "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
@@ -499,15 +496,17 @@
     "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
+    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
   ],
   "last_fii_dii_post_date": "2026-12-29",
   "news_posted": {
     "date": "2026-12-29",
-    "count": 6
+    "count": 7
   },
   "recent_titles": [
-    "Gold price outlook 2027: Kotak Neo sees yellow metal rising to $4,450 \u2014 what its 3 scenarios mean for investors",
     "Nifty's next bull run? ICICI Direct flags key signals for 2027",
     "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
     "Jai Balaji Inds jumps 21% on \u20b910K-cr MoU with Maha govt for steel plant",
@@ -586,7 +585,8 @@
     "PC Jeweller share price jumps after the announcement of floor price for QIP issue; check relevant date, other details",
     "Tata Group's 2026 roller coaster:  \u20b93 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
     "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
-    "India bonds slide as US debt selloff compounds supply pain"
+    "India bonds slide as US debt selloff compounds supply pain",
+    "Advertisement Code for Online Bond Platform Providers (OBPPs)"
   ],
   "reels_posted": {
     "date": "2026-12-29",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798554675.1032667,
+    "fetched_at": 1798558505.798228,
     "symbols": [
       "ashokley",
       "bandhanbnk",
@@ -657,7 +657,7 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798554872.9381404,
+  "last_news_post_ts": 1798558590.8454733,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
