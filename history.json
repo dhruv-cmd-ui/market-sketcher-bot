@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
     "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html"
   ],
-  "last_fii_dii_post_date": "2026-12-29",
+  "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-30",
     "count": 3
@@ -589,8 +589,8 @@
     "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what\u2019s next for investors? Decoded"
   ],
   "reels_posted": {
-    "date": "2026-12-29",
-    "count": 2
+    "date": "2026-12-30",
+    "count": 1
   },
   "meta_token_checked_on": "2026-12-30",
   "nse_holidays": {
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 0,
+  "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1798633137.3505945,
@@ -668,66 +668,71 @@
       "date": "2026-12-29",
       "fii_net": 4731.02,
       "dii_net": -2094.09
+    },
+    {
+      "date": "2026-12-30",
+      "fii_net": -369.08,
+      "dii_net": 2479.38
     }
   ],
-  "fii_variant_index": 2,
+  "fii_variant_index": 3,
   "fii_last_style": {
     "theme": [
+      "neon",
       "violet",
-      "sunset",
-      null
+      "sunset"
     ],
     "font": [
+      2,
       6,
-      3,
-      null
+      3
     ],
     "n_takeaways": [
-      1
+      2
     ],
     "order": [
-      "dii"
+      "fii"
     ],
     "viz_a": [
-      "meter"
+      "bars"
     ],
     "faceoff_pos": [
-      "after_sides"
+      "before_outro"
     ],
     "hook": [
-      "type"
+      "split"
     ],
     "faceoff_viz": [
-      "diverge"
+      "bubbles"
     ],
     "camera0": [
-      "tilt"
+      "crane"
     ],
     "music": [
-      "music_3.wav",
-      "music_2.wav"
+      "music_0.wav",
+      "music_3.wav"
     ],
     "text_style": [
-      "solid",
-      "marker"
+      "gradient",
+      "solid"
     ],
     "num_style": [
-      "plain"
+      "boxed"
     ],
     "bg": [
+      "waves",
       "grid3d",
-      "bokeh",
-      null
+      "bokeh"
     ],
     "lighting": [
-      "sweep",
-      "spot"
+      "leaks",
+      "sweep"
     ],
     "takeaway_label": [
-      "NOTE THIS"
+      "KEY TAKEAWAY"
     ],
     "stock_query": [
-      "data numbers screen"
+      "stock chart monitor"
     ]
   }
 }
