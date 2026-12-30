@@ -1,10 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/stock-ideas-engineers-india-nam-india-among-top-bets-by-anand-james-of-geojit-126122200078_1.html",
-    "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html",
-    "https://www.business-standard.com/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html",
-    "https://www.business-standard.com/markets/news/can-indian-stock-market-see-a-santa-claus-rally-in-2026-analysts-weigh-in-126122101097_1.html",
-    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/136937562.cms",
@@ -499,15 +494,19 @@
     "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
-    "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html"
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-30",
-    "count": 4
+    "count": 5
   },
   "recent_titles": [
-    "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
     "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
     "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% -  \u20b91,636 cr block deal details",
     "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?",
@@ -586,7 +585,8 @@
     "Ashoka Buildcon share price jumps 9% on  \u20b92,758 crore order win, but stock down 37% in 2026 | experts decode key levels",
     "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to  \u20b953,180 cr - Stock up 2.4%",
     "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what\u2019s next for investors? Decoded",
-    "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?"
+    "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+    "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026"
   ],
   "reels_posted": {
     "date": "2026-12-30",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798638417.1285899,
+    "fetched_at": 1798643041.3899474,
     "symbols": [
       "cupid",
       "gtlinfra",
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798638778.5399396,
+  "last_news_post_ts": 1798643193.7995892,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
