@@ -1,11 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-cyient-beml-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/136956195.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/136937562.cms",
-    "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
-    "https://www.business-standard.com/markets/news/motilal-oswal-bullish-on-hospitality-prefers-indian-hotels-lemon-tree-126122200101_1.html",
-    "https://www.business-standard.com/markets/news/kotak-neo-raises-hal-target-price-buy-rating-on-alivus-life-here-s-why-126122200094_1.html",
     "https://www.livemint.com/market/stock-market-news/santa-rally-2026-sail-yes-bank-bhel-rec-among-8-stocks-with-at-least-90-probability-to-deliver-positive-returns-11797930396612.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
     "https://www.business-standard.com/markets/news/welspun-living-shares-fall-5-after-company-reports-cybersecurity-incident-126122200202_1.html",
@@ -499,15 +493,20 @@
     "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
     "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html"
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+    "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+    "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+    "https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-30",
-    "count": 5
+    "count": 6
   },
   "recent_titles": [
-    "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
     "Record high! Mamaearth shares 117% in 1 year: Ghazal Alagh-led Honasa Consumer up 8% -  \u20b91,636 cr block deal details",
     "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?",
     "Small-cap stock under  \u20b9100 Jai Balaji shares gain 31% in 2 days on  \u20b910,000 cr Maharashtra steel plant plan; Buy?",
@@ -586,7 +585,8 @@
     "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to  \u20b953,180 cr - Stock up 2.4%",
     "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what\u2019s next for investors? Decoded",
     "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
-    "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026"
+    "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+    "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT  \u20b91,080 cr, zooms 65% Y-o-Y"
   ],
   "reels_posted": {
     "date": "2026-12-30",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798643041.3899474,
+    "fetched_at": 1798647127.6853292,
     "symbols": [
       "cupid",
       "gtlinfra",
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798643193.7995892,
+  "last_news_post_ts": 1798647219.4561331,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
