@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
     "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
     "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
     "https://www.business-standard.com/markets/news/iifl-finance-shares-shed-15-in-two-days-jpmorgan-downgrades-the-stock-126122201198_1.html",
@@ -499,15 +498,15 @@
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
-    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html"
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-31",
-    "count": 2
+    "count": 3
   },
   "recent_titles": [
-    "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
     "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
     "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
     "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
@@ -586,7 +585,8 @@
     "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT  \u20b91,080 cr, zooms 65% Y-o-Y",
     "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
     "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
-    "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026"
+    "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+    "CUPID shares crash:  \u20b928,550 crore gone in a month! 5 lessons for investors after a multibagger rally"
   ],
   "reels_posted": {
     "date": "2026-12-30",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798714932.0664425,
+    "fetched_at": 1798718810.688913,
     "symbols": [
       "ashokley",
       "filatfash",
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798715006.8874977,
+  "last_news_post_ts": 1798718934.7365353,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
