@@ -1,24 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
-    "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
-    "https://www.business-standard.com/markets/news/iifl-finance-shares-shed-15-in-two-days-jpmorgan-downgrades-the-stock-126122201198_1.html",
-    "https://www.business-standard.com/markets/news/sebi-cuts-minimum-sme-ipo-application-size-to-1-lakh-from-2-lakh-126122201034_1.html",
-    "https://www.business-standard.com/markets/news/shalimar-paints-hovers-near-20-lower-band-despite-denying-ed-raid-claims-126122200664_1.html",
-    "https://www.business-standard.com/markets/news/hubtown-ratnaveer-precision-agi-infra-marson-freeze-at-20-lower-circuit-126122200595_1.html",
-    "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html",
-    "https://www.business-standard.com/markets/news/buying-a-house-amid-ai-uncertainty-stress-test-your-finances-first-126122200533_1.html",
-    "https://www.business-standard.com/markets/news/travelstack-tech-shares-dip-6-as-first-post-listing-earnings-disappoint-126122200509_1.html",
-    "https://www.business-standard.com/markets/news/indian-equities-in-a-rare-sweet-spot-for-2027-baroda-bnp-paribas-mf-126122200433_1.html",
-    "https://www.business-standard.com/markets/news/market-crash-sensex-tanks-1125-pts-intraday-nifty-below-25-300-4-factors-126122200425_1.html",
-    "https://www.business-standard.com/markets/news/1-share-of-bosch-to-become-20-after-split-3-1-bonus-record-date-tomorrow-126122200389_1.html",
-    "https://www.business-standard.com/markets/news/tonbo-imaging-surges-12-zooms-176-against-issue-price-in-two-months-126122200338_1.html",
-    "https://www.business-standard.com/markets/news/what-does-a-likely-9292-cr-tax-demand-mean-for-iifl-finance-mofsl-decodes-126122200351_1.html",
-    "https://www.business-standard.com/companies/news/bandhan-financial-services-eyes-ipo-in-2027-after-shelving-stake-sale-plans-126122200088_1.html",
-    "https://www.business-standard.com/markets/news/tata-group-stocks-strong-on-charts-jatin-gedia-picks-trent-voltas-indian-hotels-here-s-why-126122200225_1.html",
-    "https://www.business-standard.com/markets/news/ratnaveer-hubtown-agi-infra-motisons-tank-20-for-second-straight-day-126122300151_1.html",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/global-ma-boom-set-to-continue-into-2027-as-mega-deals-drive-51-trillion-surge/articleshow/136967083.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms",
@@ -499,15 +480,33 @@
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
     "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
-    "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html"
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-crash-rs-28-550-crore-gone-in-a-month-5-lessons-for-investors-after-a-multibagger-rally-11798708028299.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-mr-hemang-shah_106588.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7214-of-2026-filed-by-sushant-kadam_106586.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7213-of-2026-filed-by-tushar-mittal_106584.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7212-of-2026-filed-by-ajay-singh_106583.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7209-of-2026-filed-by-savita-pathak_106581.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7206-of-2026-filed-by-anang-manubhai-shah_106580.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7218-of-2026-filed-by-heera-lal-khatri_106578.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7217-of-2026-filed-by-a-palaniappan_106576.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7216-of-2026-filed-by-pawan-kumar-choudhary_106574.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7211-of-2026-filed-by-shambhunath-yadav_106572.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7210-of-2026-filed-by-shubham-kumar-singh_106571.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7208-of-2026-filed-by-jameel-akhatar_106569.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-post-office-accounts-with-ap-no-15943-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-o-_106591.html",
+    "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
+    "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-31",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
     "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
     "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says",
     "Rupee rises 12 paise to 92.15 against US dollar in early trade",
@@ -586,7 +585,8 @@
     "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
     "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
     "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
-    "CUPID shares crash:  \u20b928,550 crore gone in a month! 5 lessons for investors after a multibagger rally"
+    "CUPID shares crash:  \u20b928,550 crore gone in a month! 5 lessons for investors after a multibagger rally",
+    "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?"
   ],
   "reels_posted": {
     "date": "2026-12-30",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798718810.688913,
+    "fetched_at": 1798722717.1174147,
     "symbols": [
       "ashokley",
       "filatfash",
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798718934.7365353,
+  "last_news_post_ts": 1798722849.9113512,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
