@@ -1,11 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
-    "https://www.livemint.com/market/stock-market-news/sebi-scraps-additional-ownership-disclosure-norms-for-fpis-what-changes-under-the-new-framework-11797947184888.html",
-    "https://www.livemint.com/market/stock-market-news/quick-heal-shares-hit-lower-circuit-after-bulk-deal-cybersecurity-stock-up-88-in-month-buy-the-dip-technical-target-11797945448530.html",
-    "https://www.livemint.com/market/stock-market-news/angel-one-shares-fall-5-on-reported-promoter-stake-sale-plan-worth-up-to-rs-1-400-crore-stock-jumps-over-60-in-2026-11797940088485.html",
-    "https://www.livemint.com/market/sebi-board-fpi-disclosure-mii-governance-sme-ipo-aif-norms-11797856103506.html",
-    "https://www.business-standard.com/markets/news/bosch-shares-jump-5-after-1-5-stock-split-3-1-bonus-issue-adjustment-126122300137_1.html",
     "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
     "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
     "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
@@ -499,15 +493,20 @@
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
     "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
     "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
-    "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html"
+    "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
     "date": "2026-12-31",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Small-cap stock under  \u20b9100 Jai Balaji shares gain 31% in 2 days on  \u20b910,000 cr Maharashtra steel plant plan; Buy?",
     "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
     "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
     "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
@@ -586,7 +585,8 @@
     "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
     "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT  \u20b91,080 cr, zooms 65% Y-o-Y",
     "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
-    "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons"
+    "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
+    "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026"
   ],
   "reels_posted": {
     "date": "2026-12-30",
@@ -629,26 +629,26 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798650997.0234873,
+    "fetched_at": 1798714932.0664425,
     "symbols": [
-      "cupid",
-      "gtlinfra",
+      "ashokley",
+      "filatfash",
+      "goldbees",
+      "hindcopper",
       "idea",
-      "idfcfirstb",
-      "inoxwind",
       "jppower",
-      "motisons",
+      "jsll",
+      "msumi",
       "olaelec",
       "patanjali",
       "pcjeweller",
       "prismoyo",
-      "sail",
-      "sbc",
-      "sde",
+      "shukramed",
       "suzlon",
-      "syncomf",
+      "swiggy",
       "tatagold",
       "tatsilv",
+      "tirumalchm",
       "ujinpharma",
       "yesbank"
     ]
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798696564.7418113,
+  "last_news_post_ts": 1798715006.8874977,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
