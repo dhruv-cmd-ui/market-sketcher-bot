@@ -501,7 +501,7 @@
     "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-dip-in-thin-trading-dollar-steadies/articleshow/137185244.cms",
     "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html"
   ],
-  "last_fii_dii_post_date": "2026-12-30",
+  "last_fii_dii_post_date": "2026-12-31",
   "news_posted": {
     "date": "2026-12-31",
     "count": 4
@@ -589,7 +589,7 @@
     "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?"
   ],
   "reels_posted": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "count": 1
   },
   "meta_token_checked_on": "2026-12-31",
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 1,
+  "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1798722849.9113512,
@@ -673,66 +673,71 @@
       "date": "2026-12-30",
       "fii_net": -369.08,
       "dii_net": 2479.38
+    },
+    {
+      "date": "2026-12-31",
+      "fii_net": 1492.62,
+      "dii_net": 1282.5
     }
   ],
-  "fii_variant_index": 3,
+  "fii_variant_index": 4,
   "fii_last_style": {
     "theme": [
+      "ocean",
       "neon",
-      "violet",
-      "sunset"
+      "violet"
     ],
     "font": [
+      5,
       2,
-      6,
-      3
+      6
     ],
     "n_takeaways": [
-      2
+      3
     ],
     "order": [
-      "fii"
+      "dii"
     ],
     "viz_a": [
-      "bars"
+      "waffle"
     ],
     "faceoff_pos": [
-      "before_outro"
+      "after_sides"
     ],
     "hook": [
-      "split"
+      "type"
     ],
     "faceoff_viz": [
-      "bubbles"
+      "diverge"
     ],
     "camera0": [
-      "crane"
+      "tilt"
     ],
     "music": [
-      "music_0.wav",
-      "music_3.wav"
+      "music_2.wav",
+      "music_0.wav"
     ],
     "text_style": [
-      "gradient",
-      "solid"
+      "neon",
+      "gradient"
     ],
     "num_style": [
-      "boxed"
+      "glow"
     ],
     "bg": [
+      "rays",
       "waves",
-      "grid3d",
-      "bokeh"
+      "grid3d"
     ],
     "lighting": [
-      "leaks",
-      "sweep"
+      "flare",
+      "leaks"
     ],
     "takeaway_label": [
-      "KEY TAKEAWAY"
+      "DATA POINT"
     ],
     "stock_query": [
-      "stock chart monitor"
+      "financial district"
     ]
   }
 }
