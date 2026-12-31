@@ -1,20 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/news/laurus-labs-rallies-5-in-weak-market-jefferies-upgrades-stock-to-buy-126122200182_1.html",
-    "https://www.business-standard.com/markets/news/vijay-kedia-owned-zaggle-share-price-snaps-6-day-losing-run-jumps-8-on-order-win-126122200191_1.html",
-    "https://www.business-standard.com/markets/news/sagar-defence-engineering-ipo-review-why-are-brokerages-mixed-on-the-3-409-crore-offer-126122200164_1.html",
-    "https://www.business-standard.com/markets/news/supreet-chemicals-ipo-opens-today-should-investors-subscribe-126122200155_1.html",
-    "https://www.business-standard.com/markets/news/sebi-board-meeting-december-22-fpi-relief-sme-ipo-reforms-agenda-126122200154_1.html",
-    "https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html",
-    "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
-    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-jio-financial-vedanta-aluminium-bse-shares-in-focus-on-wednesday-dec-23-full-list-here-11797989733769.html",
-    "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-23-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797986657848.html",
-    "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
-    "https://www.livemint.com/market/commodities/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year-11797952246826.html",
-    "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-stock-repurchase-plan-size-per-share-price-and-record-date-full-details-11797955024073.html",
-    "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html",
-    "https://www.livemint.com/market/stock-market-news/voltas-vs-blue-star-vs-lg-electronics-which-stock-to-benefit-from-jan-2027-ac-price-hikes-as-copper-prices-rise-expert-11797950680644.html",
-    "https://www.livemint.com/market/stock-market-news/religares-10-stock-picks-for-2027-m-m-hal-pnb-among-stocks-with-up-to-31-upside-right-time-to-invest-11797950041318.html",
     "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
     "https://www.livemint.com/market/stock-market-news/sebi-scraps-additional-ownership-disclosure-norms-for-fpis-what-changes-under-the-new-framework-11797947184888.html",
     "https://www.livemint.com/market/stock-market-news/quick-heal-shares-hit-lower-circuit-after-bulk-deal-cybersecurity-stock-up-88-in-month-buy-the-dip-technical-target-11797945448530.html",
@@ -499,15 +484,29 @@
     "https://www.livemint.com/market/yes-bank-in-middle-of-a-genuine-core-operating-turnaround-as-q2-fy27-pat-1-080-cr-zooms-65-yoy-11798618850093.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
-    "https://www.livemint.com/market/stock-market-news/newly-listed-stock-ujin-pharma-hits-new-record-high-amid-market-rally-is-it-time-to-book-profits-expert-views-11798618820746.html"
+    "https://www.livemint.com/market/stock-market-news/newly-listed-stock-ujin-pharma-hits-new-record-high-amid-market-rally-is-it-time-to-book-profits-expert-views-11798618820746.html",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+    "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
+    "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
+    "https://economictimes.indiatimes.com/markets/bonds/want-to-rely-less-on-your-monthly-salary-take-the-20-expense-challenge-in-2027/articleshow/137163110.cms",
+    "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
+    "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
+    "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html"
   ],
   "last_fii_dii_post_date": "2026-12-30",
   "news_posted": {
-    "date": "2026-12-30",
-    "count": 7
+    "date": "2026-12-31",
+    "count": 1
   },
   "recent_titles": [
-    "Why did Patanjali shares fall 9% to 52-week low despite \u20b9965-cr buyback?",
     "Small-cap stock under  \u20b9100 Jai Balaji shares gain 31% in 2 days on  \u20b910,000 cr Maharashtra steel plant plan; Buy?",
     "Patanjali Foods shares crash 9% despite buyback at 21% premium; should shareholders hold or exit? Key levels to watch",
     "Nifty prediction for tomorrow, 18 December: Experts eye recovery above 25,800; check support, resistance levels",
@@ -586,13 +585,14 @@
     "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
     "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
     "Yes Bank in middle of a genuine core-operating turnaround as Q2 FY27 PAT  \u20b91,080 cr, zooms 65% Y-o-Y",
-    "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views"
+    "Newly listed stock Ujin Pharma hits new record high amid market rally | Is it time to book profits? Expert views",
+    "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons"
   ],
   "reels_posted": {
     "date": "2026-12-30",
     "count": 1
   },
-  "meta_token_checked_on": "2026-12-30",
+  "meta_token_checked_on": "2026-12-31",
   "nse_holidays": {
     "year": 2026,
     "fetched_on": "2026-12-25",
@@ -657,7 +657,7 @@
   "fii_cta_index": 1,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798651093.9951365,
+  "last_news_post_ts": 1798696564.7418113,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
