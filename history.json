@@ -1,12 +1,5 @@
 {
   "processed_news_urls": [
-    "https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-    "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-    "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
-    "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
-    "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
     "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
@@ -499,15 +492,21 @@
     "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
     "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html",
     "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
-    "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html"
+    "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html",
+    "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+    "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+    "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+    "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+    "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+    "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-surge-38-in-2-days-whats-behind-jump-in-ayurvedic-healthcare-jsll-stock-price-11798793478380.html"
   ],
   "last_fii_dii_post_date": "2027-01-01",
   "news_posted": {
     "date": "2027-01-01",
-    "count": 3
+    "count": 4
   },
   "recent_titles": [
-    "Common Advertisement Code for Specified SEBI Regulated Entities",
     "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
     "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
     "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
@@ -586,7 +585,8 @@
     "Crypto hacks got 80% smaller in 2026 \u2014 but Binance heist pushed losses to a record $9 billion",
     "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days",
     "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
-    "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details"
+    "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details",
+    "Jeena Sikho Lifecare shares surge 38% in 2 days - What's behind jump in ayurvedic healthcare JSLL stock price?"
   ],
   "reels_posted": {
     "date": "2027-01-01",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798805192.7865858,
+    "fetched_at": 1798809098.0510948,
     "symbols": [
       "acevector",
       "bajel",
@@ -657,7 +657,7 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798805238.455732,
+  "last_news_post_ts": 1798809241.7421663,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
