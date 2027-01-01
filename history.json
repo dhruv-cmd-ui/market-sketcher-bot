@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
     "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
     "https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html",
     "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
@@ -499,15 +498,15 @@
     "https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html",
     "https://www.livemint.com/market/stock-market-news/stock-market-open-or-closed-tomorrow-on-1st-day-of-new-year-2027-sensex-nifty-trading-on-or-off-11798717896682.html",
     "https://www.livemint.com/market/stock-market-news/indian-stock-market-ends-decade-long-winning-streak-in-2026-why-nifty-50-sensex-failed-to-extend-rally-into-11th-year-11798715731591.html",
-    "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html"
+    "https://www.livemint.com/market/stock-market-news/cupid-shares-up-7-600-in-5-years-multibagger-stock-crashes-another-15-despite-record-q3-forecast-down-53-in-3-days-11798775171149.html",
+    "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html"
   ],
   "last_fii_dii_post_date": "2026-12-31",
   "news_posted": {
     "date": "2027-01-01",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Stellar listing! Atomberg Technologies shares debut at 31% premium",
     "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
     "Common Advertisement Code for Specified SEBI Regulated Entities",
     "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
@@ -586,7 +585,8 @@
     "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
     "Dollar may wrong-foot bears again in 2027, say investors",
     "Crypto hacks got 80% smaller in 2026 \u2014 but Binance heist pushed losses to a record $9 billion",
-    "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days"
+    "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days",
+    "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know"
   ],
   "reels_posted": {
     "date": "2026-12-31",
@@ -629,23 +629,23 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798784414.1720722,
+    "fetched_at": 1798801330.8283646,
     "symbols": [
       "acevector",
       "bajel",
+      "bharatcoal",
       "cupid",
       "fischer",
       "idea",
-      "jppower",
       "jsll",
+      "kalamandir",
+      "liquidcase",
       "meesho",
-      "moneyview",
       "olaelec",
       "patanjali",
       "pcjeweller",
       "prismoyo",
-      "sbc",
-      "suzlon",
+      "starcement",
       "swiggy",
       "syncomf",
       "ujinpharma",
@@ -657,7 +657,7 @@
   "fii_cta_index": 2,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798784444.8909838,
+  "last_news_post_ts": 1798801508.0118694,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
