@@ -501,7 +501,7 @@
     "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
     "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html"
   ],
-  "last_fii_dii_post_date": "2026-12-31",
+  "last_fii_dii_post_date": "2027-01-01",
   "news_posted": {
     "date": "2027-01-01",
     "count": 3
@@ -589,7 +589,7 @@
     "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details"
   ],
   "reels_posted": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "count": 1
   },
   "meta_token_checked_on": "2027-01-01",
@@ -654,7 +654,7 @@
     ]
   },
   "news_evening_reel_date": "2026-10-25",
-  "fii_cta_index": 2,
+  "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
   "last_news_post_ts": 1798805238.455732,
@@ -678,66 +678,71 @@
       "date": "2026-12-31",
       "fii_net": 1492.62,
       "dii_net": 1282.5
+    },
+    {
+      "date": "2027-01-01",
+      "fii_net": -683.65,
+      "dii_net": -1215.61
     }
   ],
-  "fii_variant_index": 4,
+  "fii_variant_index": 5,
   "fii_last_style": {
     "theme": [
+      "navy",
       "ocean",
-      "neon",
-      "violet"
+      "neon"
     ],
     "font": [
+      3,
       5,
-      2,
-      6
+      2
     ],
     "n_takeaways": [
-      3
+      2
     ],
     "order": [
-      "dii"
+      "fii"
     ],
     "viz_a": [
-      "waffle"
+      "meter"
     ],
     "faceoff_pos": [
-      "after_sides"
+      "before_outro"
     ],
     "hook": [
-      "type"
+      "split"
     ],
     "faceoff_viz": [
-      "diverge"
+      "bubbles"
     ],
     "camera0": [
-      "tilt"
+      "orbit"
     ],
     "music": [
-      "music_2.wav",
-      "music_0.wav"
+      "music_7.wav",
+      "music_2.wav"
     ],
     "text_style": [
-      "neon",
-      "gradient"
+      "marker",
+      "neon"
     ],
     "num_style": [
-      "glow"
+      "boxed"
     ],
     "bg": [
+      "particles",
       "rays",
-      "waves",
-      "grid3d"
+      "waves"
     ],
     "lighting": [
-      "flare",
-      "leaks"
+      "sweep",
+      "flare"
     ],
     "takeaway_label": [
-      "DATA POINT"
+      "KEY TAKEAWAY"
     ],
     "stock_query": [
-      "financial district"
+      "money counting"
     ]
   }
 }
