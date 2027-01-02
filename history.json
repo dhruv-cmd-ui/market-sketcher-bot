@@ -1,6 +1,5 @@
 {
   "processed_news_urls": [
-    "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
     "https://www.business-standard.com/markets/news/itc-exide-industries-hul-jatin-gedia-sees-upside-in-these-3-stocks-126122400082_1.html",
     "https://www.business-standard.com/markets/news/gold-financers-outlook-clouded-amid-weak-bullion-analysts-advise-caution-126122400080_1.html",
     "https://www.business-standard.com/markets/news/just-0-2-of-investors-drive-over-80-of-nse-cash-market-turnover-126122401103_1.html",
@@ -499,15 +498,15 @@
     "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html",
     "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html",
     "https://www.livemint.com/market/shares-of-polycab-have-corrected-25-30-from-recent-peak-what-lies-ahead-for-investors-11798697637947.html",
-    "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms"
+    "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-6-nifty-500-stocks-deliver-double-digit-gains-do-you-own-any/slideshow/137240072.cms",
+    "https://www.livemint.com/market/stock-market-news/merger-news-yes-bank-important-meeting-on-this-date-smbc-merger-capital-infusion-on-agenda-info-for-shareholders-11798887858430.html"
   ],
   "last_fii_dii_post_date": "2027-01-01",
   "news_posted": {
     "date": "2027-01-02",
-    "count": 1
+    "count": 2
   },
   "recent_titles": [
-    "Upcoming dividend this week, Dec 21-25: PSU GAIL, Bambino to reward investors - Check record date, amount, payment date",
     "Oil, FII trading, US GDP, inflation data likely to drive market this week",
     "India's largest power discom MSEDCL plans \u20b910,000 crore IPO in March",
     "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
@@ -586,7 +585,8 @@
     "Small-cap stock under  \u20b9150: Bajel Projects skyrockets 14% on new order worth  \u20b9350 crore | Should you buy sell or hold?",
     "Conviction by the Special Court in the prosecution cases",
     "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
-    "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?"
+    "Weekly Winners! These 6 Nifty 500 stocks deliver double-digit gains; do you own any?",
+    "Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders"
   ],
   "reels_posted": {
     "date": "2027-01-01",
@@ -629,7 +629,7 @@
     "count": 1
   },
   "nse_most_active": {
-    "fetched_at": 1798868696.7943165,
+    "fetched_at": 1798896364.9218864,
     "symbols": [
       "acevector",
       "bajel",
@@ -657,7 +657,7 @@
   "fii_cta_index": 0,
   "news_morning_reel_date": "2026-12-29",
   "news_afternoon_post_date": "2026-10-26",
-  "last_news_post_ts": 1798868718.7483568,
+  "last_news_post_ts": 1798896403.3906753,
   "fii_dii_log": [
     {
       "date": "2026-12-28",
